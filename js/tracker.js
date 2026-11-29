@@ -10,6 +10,7 @@
     usuario: (ses && ses.usuario.correo) || qs.get('u') || 'anonimo',
     nombre: (ses && ses.usuario.nombre) || qs.get('n') || '',
     token: ses && ses.token,
+    preview: qs.get('preview') === '1',   // modo revisión de RH: no registra evidencia
     recurso: qs.get('r') || '',
     endpoint: qs.get('endpoint') || cfg.ENDPOINT || '',
     sesion: Math.random().toString(36).slice(2, 10),
@@ -27,6 +28,7 @@
     };
     const pub = Object.assign({}, evt); delete pub.token;
     try { if (window.parent && window.parent !== window) window.parent.postMessage(pub, '*'); } catch (e) {}
+    if (T.preview) { if (window.console) console.log('[gg-lms · vista previa]', verbo); return evt; }
     if (T.endpoint) {
       try {
         fetch(T.endpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(evt), keepalive: true });
@@ -55,8 +57,8 @@
   window.addEventListener('pagehide', () => enviar('cerrado', { segundosTotales: Math.round((Date.now() - T.inicio) / 1000) }));
 
   // Guardado de progreso para reanudar
-  function guardar(estado) { try { localStorage.setItem('gg-prog-' + T.usuario + '-' + T.recurso, JSON.stringify(estado)); } catch (e) {} }
-  function leer() { try { return JSON.parse(localStorage.getItem('gg-prog-' + T.usuario + '-' + T.recurso) || 'null'); } catch (e) { return null; } }
+  function guardar(estado) { try { if (!T.preview) localStorage.setItem('gg-prog-' + T.usuario + '-' + T.recurso, JSON.stringify(estado)); } catch (e) {} }
+  function leer() { try { return T.preview ? null : JSON.parse(localStorage.getItem('gg-prog-' + T.usuario + '-' + T.recurso) || 'null'); } catch (e) { return null; } }
 
   window.GGT = { T, enviar, guardar, leer };
 })();

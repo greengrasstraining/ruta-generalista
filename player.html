@@ -18,6 +18,7 @@
       document.getElementById('app').innerHTML = '<div class="top"><span class="marca">greengrass.</span></div><div class="panel"><h2>Inicia sesión para continuar</h2><p>Entra a la Ruta del Generalista con tu correo para que tu avance quede registrado.</p><div class="acciones" style="justify-content:flex-start"><a class="btn" href="index.html" target="_top">Ir a iniciar sesión</a></div></div>';
       return;
     }
+    if (new URLSearchParams(location.search).get('preview') === '1') { var bn = document.createElement('div'); bn.textContent = 'Vista previa de RH · sin candados y sin registrar evidencia'; bn.style.cssText = 'background:#EE4129;color:#fff;text-align:center;font-weight:700;padding:6px;font-size:13px'; document.body.insertBefore(bn, document.body.firstChild); }
     ['js/tracker.js?v=4', 'js/engine.js?v=4'].reduce(function (prev, src) {
       return prev.then(function () { return new Promise(function (ok) { var s = document.createElement('script'); s.src = src; s.onload = ok; document.body.appendChild(s); }); });
     }, Promise.resolve());

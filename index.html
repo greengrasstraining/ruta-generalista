@@ -56,7 +56,7 @@
 </head>
 <body>
 <div class="app">
-  <div class="top"><span class="marca">greengrass.</span><span style="display:flex;gap:8px;align-items:center"><button class="salir" id="verIns">Mis insignias</button><button class="salir" id="salir" style="display:none">Salir</button></span></div>
+  <div class="top"><span class="marca">greengrass.</span><span style="display:flex;gap:8px;align-items:center"><a class="salir" id="portal" href="admin.html" style="display:none;text-decoration:none;background:var(--acento);border-color:var(--acento);color:#fff">Portal RH</a><button class="salir" id="verIns">Mis insignias</button><button class="salir" id="salir" style="display:none">Salir</button></span></div>
   <div id="login" style="display:none"></div>
   <div id="ruta" style="display:none">
   <div class="campo" id="campoU" style="display:none"><label>Usuario de prueba</label><input id="u" value="prueba@greengrass.mx"></div>
@@ -195,6 +195,7 @@ function mostrarRuta(){
   login.style.display='none'; ruta.style.display='block';
   if(CONECTADO){
         document.getElementById('salir').style.display='';
+    if(((GGS.leer()||{}).usuario||{}).admin) document.getElementById('portal').style.display='';
   } else document.getElementById('campoU').style.display='';
   pinta();
 }
@@ -223,7 +224,7 @@ function pedirCodigo(correo, msg){
     <div class="acciones" style="justify-content:flex-start"><button class="btn" id="kbtn">Entrar</button><button class="btn sec" id="kotro">Usar otro correo</button></div><p class="aviso" id="kmsg"></p></div>`;
   const go=async()=>{ const b=document.getElementById('kbtn'); b.disabled=true; b.textContent='Revisando…';
     const d=await GGS.api('verificarCodigo',{correo, codigo:document.getElementById('lk').value}).catch(()=>({ok:false,mensaje:'No hay conexión. Intenta de nuevo.'}));
-    if(d.ok){ GGS.guardar({token:d.token, usuario:d.usuario}); await refrescar(); revisarInsignias(); }
+    if(d.ok){ GGS.guardar({token:d.token, usuario:d.usuario}); if(new URLSearchParams(location.search).get('volver')==='admin' && d.usuario.admin){ location.href='admin.html'; return; } await refrescar(); revisarInsignias(); }
     else { document.getElementById('kmsg').textContent=d.mensaje; b.disabled=false; b.textContent='Entrar'; } };
   document.getElementById('kbtn').onclick=go; document.getElementById('lk').onkeydown=e=>{ if(e.key==='Enter') go(); };
   document.getElementById('kotro').onclick=()=>pedirCorreo('',correo);

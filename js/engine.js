@@ -68,7 +68,7 @@
       $('#sig').onclick = () => { if (i === cards.length - 1) { fin(); } else { i++; guardar({ i }); pinta(); } };
       if (!esP) {
         const t0 = Date.now();
-        let rest = vistas.has(i) ? 0 : (c.minSeg || Math.min(45, Math.max(6, Math.round(palabras(c.html) / 4))));
+        let rest = (vistas.has(i) || window.GGT && GGT.T.preview) ? 0 : (c.minSeg || Math.min(45, Math.max(6, Math.round(palabras(c.html) / 4))));
         const tick = () => {
           if (rest <= 0) { $('#sig').disabled = false; $('#espera').textContent = ''; clearInterval(timer); if (!vistas.has(i)) { vistas.add(i); enviar('vio_tarjeta', { tarjeta: i + 1, titulo: c.titulo || '', segundos: Math.round((Date.now() - t0) / 1000) }); } return; }
           $('#espera').textContent = `Lee con atención… ${rest}s`; if (!document.hidden) rest--;
@@ -114,7 +114,7 @@
     });
     m.addEventListener('loadedmetadata', () => { dur = m.duration; enviar('inicio', { tipo: C.medio || 'video', duracionSeg: Math.round(dur) }); });
     m.addEventListener('ratechange', () => { if (m.playbackRate > 1.25) m.playbackRate = 1.25; });
-    m.addEventListener('seeking', () => { if (m.currentTime > maxVisto + 1.5) { m.currentTime = maxVisto; enviar('intento_adelantar', { a: Math.round(m.currentTime) }); } });
+    m.addEventListener('seeking', () => { if (!(window.GGT && GGT.T.preview) && m.currentTime > maxVisto + 1.5) { m.currentTime = maxVisto; enviar('intento_adelantar', { a: Math.round(m.currentTime) }); } });
     m.addEventListener('timeupdate', () => {
       if (!m.seeking && m.currentTime > maxVisto && m.currentTime - maxVisto < 3) maxVisto = m.currentTime;
       const p = dur ? maxVisto / dur : 0;

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal RH · Ruta del Generalista</title>
+<link rel="stylesheet" href="css/styles.css?v=4">
+<style>
+  .app{max-width:1240px}
+  .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:14px}
+  .k{background:var(--marfil2);border-radius:22px;padding:18px 20px;position:relative;overflow:hidden}
+  .k .l{font-size:12px;letter-spacing:.6px;font-weight:600;color:var(--gris);text-transform:uppercase}
+  .k .n{font-family:var(--titulos);font-size:38px;line-height:1.1;margin-top:6px}
+  .k.dark{background:var(--negro);color:var(--marfil)}.k.dark .l{color:#9CC1A6}.k.t{background:var(--acento);color:#fff}.k.t .l{color:#FFD9CF}
+  .k small{display:block}
+  .sec{display:flex;justify-content:space-between;align-items:center;margin:28px 0 10px;gap:10px;flex-wrap:wrap}.sec h2{margin:0;font-size:22px}
+  .embudo{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;align-items:end;height:210px;background:var(--marfil2);border-radius:22px;padding:18px 18px 10px}
+  .embudo div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:12px;text-align:center}
+  .embudo i{display:block;width:100%;background:var(--negro);border-radius:10px 10px 4px 4px;min-height:4px}
+  .embudo b{font-family:var(--titulos);font-size:16px;margin-bottom:4px}
+  .embudo span{margin-top:6px;height:30px;color:var(--gris);line-height:1.15}
+  .filtros{display:flex;gap:6px;flex-wrap:wrap}
+  .fb{border:2px solid var(--negro);background:none;border-radius:99px;padding:6px 12px;font-family:inherit;font-weight:600;cursor:pointer;color:var(--negro);font-size:13px}
+  .fb.on{background:var(--negro);color:var(--marfil)}
+  input.bus{border:2px solid var(--linea);border-radius:99px;padding:8px 14px;font-family:inherit;font-size:14px;min-width:220px;background:#fff}
+  table{width:100%;border-collapse:separate;border-spacing:0;background:var(--marfil2);border-radius:22px;overflow:hidden;font-size:14px}
+  th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--gris);padding:12px 14px;cursor:pointer;white-space:nowrap;background:#EFE3CB}
+  td{padding:10px 14px;border-top:1px solid var(--linea);vertical-align:middle}
+  td small{display:block;color:var(--gris)}
+  .bar{height:8px;background:#E2D4B8;border-radius:9px;width:120px}.bar i{display:block;height:100%;background:var(--acento);border-radius:9px}
+  .est{display:inline-block;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:700;white-space:nowrap}
+  .e-Certificado{background:var(--negro);color:var(--marfil)}.e-En{background:#D6E4DA;color:var(--negro)}.e-Sin{background:#E2D4B8;color:#6B6150}
+  .e-Inactivo{background:var(--acento);color:#fff}.e-Baja{background:#ccc;color:#555}
+  .mini{display:flex;gap:2px}.mini img{width:22px;height:22px}
+  .pend{background:var(--marfil2);border-radius:22px;padding:18px 22px;margin-bottom:12px}
+  .pend blockquote{margin:10px 0;background:#fff;border-left:4px solid var(--acento);border-radius:10px;padding:12px 14px;white-space:pre-wrap}
+  .pend textarea{width:100%;border:1px solid var(--linea);border-radius:10px;padding:8px;font-family:inherit;min-height:44px}
+  .mods{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .mod{background:var(--marfil2);border-radius:22px;padding:16px 18px}
+  .mod h3{margin:0 0 8px;font-size:16px}
+  .rr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 10px;border-radius:12px;cursor:pointer}
+  .rr:hover{background:#fff}.rr small{color:var(--gris)}
+  .btnp{background:var(--acento);color:#fff;border:0;border-radius:99px;padding:9px 16px;font-family:inherit;font-weight:700;cursor:pointer}
+  .btns{background:none;border:2px solid var(--negro);color:var(--negro);border-radius:99px;padding:7px 14px;font-family:inherit;font-weight:700;cursor:pointer}
+  #visor{position:fixed;inset:0;background:var(--marfil);display:none;flex-direction:column;z-index:20}
+  #visor header{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-bottom:1px solid var(--linea)}
+  #visor iframe{flex:1;border:0;width:100%}
+  @media (max-width:860px){.bento{grid-template-columns:1fr 1fr}.mods{grid-template-columns:1fr}.embudo{grid-template-columns:repeat(4,1fr);height:auto}.tabla{overflow-x:auto}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <div class="top"><span class="marca">greengrass.</span><span style="display:flex;gap:8px"><a class="btns" href="index.html" style="text-decoration:none;font-size:13px">Ver mi ruta</a><button class="btns" id="act" style="font-size:13px">↻ Actualizar</button></span></div>
+  <h1 style="margin-top:6px">Portal RH · Ruta del Generalista</h1>
+  <p class="sub" id="gen">Cargando…</p>
+  <div id="cuerpo"></div>
+</div>
+<div id="visor"><header><b id="vt"></b><span style="display:flex;gap:10px;align-items:center"><span class="chip" style="background:var(--acento);color:#fff">Vista previa · no registra evidencia</span><button class="btn sec peq" id="cerrar">← Volver</button></span></header><iframe id="fr" allow="autoplay; fullscreen"></iframe></div>
+<script src="js/config.js?v=4"></script>
+<script src="js/sesion.js?v=4"></script>
+<script>
+const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
+const fmt = f => f ? new Date(f).toLocaleDateString('es-MX', { day: 'numeric', month: 'short' }) : '—';
+const cuerpo = document.getElementById('cuerpo');
+let D = null, MAPA = null, filtro = 'Todos', busca = '', orden = ['avance', -1];
+
+function sinAcceso(msg) {
+  document.getElementById('gen').textContent = '';
+  cuerpo.innerHTML = `<div class="panel"><h2>${esc(msg)}</h2><p>Entra a la ruta con tu correo de administrador y regresa a esta página.</p><a class="btn" href="index.html?volver=admin">Iniciar sesión</a></div>`;
+}
+
+async function cargar() {
+  if (!GGS.leer()) return sinAcceso('Inicia sesión para ver el portal');
+  document.getElementById('gen').textContent = 'Cargando…';
+  const [d, m] = await Promise.all([GGS.api('admin').catch(() => ({ ok: false, mensaje: 'No hay conexión.' })), fetch('mapa.json?v=4').then(r => r.json())]);
+  if (!d.ok) return sinAcceso(d.mensaje || 'Sin acceso');
+  D = d; MAPA = m; pinta();
+}
+
+function pinta() {
+  const P = D.personas, n = P.length || 1;
+  const cuenta = e => P.filter(p => p.estado === e).length;
+  const activos = P.filter(p => p.estado !== 'Baja');
+  const prom = Math.round(activos.reduce((a, p) => a + p.avance, 0) / (activos.length || 1));
+  document.getElementById('gen').textContent = `Actualizado ${new Date(D.generado).toLocaleString('es-MX', { dateStyle: 'medium', timeStyle: 'short' })}`;
+  let lista = P.filter(p => filtro === 'Todos' || p.estado === filtro)
+    .filter(p => !busca || (p.nombre + ' ' + p.correo + ' ' + p.sucursal).toLowerCase().includes(busca));
+  lista.sort((a, b) => { const x = a[orden[0]], y = b[orden[0]]; return (x > y ? 1 : x < y ? -1 : 0) * orden[1]; });
+  const max = Math.max(1, ...D.embudo, activos.length);
+  cuerpo.innerHTML = `
+  <div class="bento">
+    <div class="k dark"><div class="l">Con acceso</div><div class="n">${activos.length}</div><small>generalistas activos</small></div>
+    <div class="k"><div class="l">Iniciaron</div><div class="n">${activos.filter(p => p.estado !== 'Sin iniciar').length}</div><small>${Math.round(activos.filter(p => p.estado !== 'Sin iniciar').length / (activos.length || 1) * 100)}% del total</small></div>
+    <div class="k t"><div class="l">Certificados</div><div class="n">${cuenta('Certificado')}</div><small>pasaron la ruta</small></div>
+    <div class="k"><div class="l">Avance promedio</div><div class="n">${prom}%</div><small>de los activos</small></div>
+    <div class="k"><div class="l">Inactivos</div><div class="n" style="color:var(--acento)">${cuenta('Inactivo')}</div><small>más de 7 días sin avanzar</small></div>
+    <div class="k"><div class="l">Por calificar</div><div class="n">${D.pendientes.length}</div><small>respuestas escritas</small></div>
+  </div>
+
+  <div class="sec"><h2>¿Hasta dónde llegan?</h2><small class="aviso">Personas que aprobaron el examen de cada módulo</small></div>
+  <div class="embudo">${D.embudo.map((v, k) => `<div><b>${v}</b><i style="height:${Math.round(v / max * 120)}px;${k === 7 ? 'background:var(--acento)' : ''}"></i><span>M${k + 1} ${esc(D.modulos[k].replace(/^Módulo \d+ · /, '').split(' ')[0])}</span></div>`).join('')}</div>
+
+  <div class="sec"><h2>Generalistas</h2><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+    <div class="filtros">${['Todos', 'En curso', 'Certificado', 'Sin iniciar', 'Inactivo', 'Baja'].map(f => `<button class="fb ${f === filtro ? 'on' : ''}" data-f="${f}">${f}${f === 'Todos' ? '' : ' · ' + cuenta(f)}</button>`).join('')}</div>
+    <input class="bus" id="bus" placeholder="Buscar nombre, correo o sucursal" value="${esc(busca)}"><button class="btns" id="csv">Descargar CSV</button></div></div>
+  <div class="tabla"><table><thead><tr>
+    <th data-o="nombre">Generalista</th><th data-o="estado">Estado</th><th data-o="avance">Avance</th><th data-o="modulo">Módulo</th><th data-o="puntos">Puntos</th><th data-o="insignias">Insignias</th><th data-o="dias">Última actividad</th>
+  </tr></thead><tbody>${lista.map(p => `<tr>
+    <td><b>${esc(p.nombre)}</b><small>${esc(p.sucursal)} · ${esc(p.correo)}</small></td>
+    <td><span class="est e-${p.estado.split(' ')[0]}">${p.estado}</span></td>
+    <td><div class="bar"><i style="width:${p.avance}%"></i></div><small>${p.avance}%</small></td>
+    <td>M${p.modulo}<small>${esc((D.modulos[p.modulo - 1] || '').replace(/^Módulo \d+ · /, ''))}</small></td>
+    <td><b>${p.puntos}</b><small>${esc(p.nivel)}</small></td>
+    <td><div class="mini">${p.insignias_ids.slice(0, 6).map(i => `<img src="img/insignias/${i}.png" alt="${i}" title="${i}">`).join('')}</div><small>${p.insignias} de ${D.totalInsignias}</small></td>
+    <td>${fmt(p.ultima)}<small>${p.dias == null ? 'sin actividad' : p.dias === 0 ? 'hoy' : 'hace ' + p.dias + ' días'}</small></td>
+  </tr>`).join('') || '<tr><td colspan="7">Nadie con este filtro.</td></tr>'}</tbody></table></div>
+
+  <div class="sec"><h2>Respuestas por calificar</h2><small class="aviso">Al calificar se recalculan sus insignias (Pluma firme)</small></div>
+  ${D.pendientes.length ? D.pendientes.map((r, k) => `<div class="pend"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><b>${esc(r.nombre)} · ${esc(r.recurso)}</b><small class="aviso">${fmt(r.fecha)}</small></div>
+    <small><b>Pregunta:</b> ${esc(r.pregunta)}</small><blockquote>${esc(r.respuesta)}</blockquote>
+    <textarea id="com${k}" placeholder="Comentario para el expediente (opcional)"></textarea>
+    <div style="display:flex;gap:8px;margin-top:8px"><button class="btnp" data-c="${k}" data-a="1">✓ Aprobar</button><button class="btns" data-c="${k}" data-a="0">No aprobar</button></div></div>`).join('')
+    : '<div class="pend">No hay respuestas pendientes. 🎉</div>'}
+
+  <div class="sec"><h2>Explorar la ruta completa</h2><small class="aviso">Abre cualquier recurso en vista previa: sin candados, sin tiempos mínimos y sin registrar evidencia</small></div>
+  <div class="mods">${MAPA.modulos.map(m => `<div class="mod"><h3>${esc(m.nombre)}</h3>${m.recursos.map(r => `<div class="rr" data-r="${r.id}"><span><b>${r.orden}.</b> ${esc(r.titulo)} <small>· ${esc(r.etiqueta)} · ${r.minutos} min${r.obligatorio ? '' : ' · bonus'}</small></span><small>▶</small></div>`).join('')}</div>`).join('')}
+    <div class="mod"><h3>Insignias</h3><div class="rr" data-ins="1"><span>Ver la página de insignias como la ven los generalistas</span><small>▶</small></div></div></div>`;
+
+  cuerpo.querySelectorAll('.fb').forEach(b => b.onclick = () => { filtro = b.dataset.f; pinta(); });
+  const bus = document.getElementById('bus'); bus.oninput = () => { busca = bus.value.toLowerCase(); const pos = bus.selectionStart; pinta(); const b2 = document.getElementById('bus'); b2.focus(); b2.setSelectionRange(pos, pos); };
+  cuerpo.querySelectorAll('th').forEach(th => th.onclick = () => { orden = [th.dataset.o, orden[0] === th.dataset.o ? -orden[1] : -1]; pinta(); });
+  cuerpo.querySelectorAll('.rr').forEach(el => el.onclick = () => {
+    if (el.dataset.ins) return abrir('Insignias', 'insignias.html');
+    const r = MAPA.modulos.flatMap(m => m.recursos).find(x => x.id === el.dataset.r); abrir(r.titulo, `player.html?r=${r.id}&preview=1`);
+  });
+  cuerpo.querySelectorAll('[data-c]').forEach(b => b.onclick = async () => {
+    const r = D.pendientes[+b.dataset.c]; b.disabled = true; b.textContent = 'Guardando…';
+    const res = await GGS.api('calificar', { correo: r.correo, recurso: r.recurso, aprobado: b.dataset.a === '1', comentario: document.getElementById('com' + b.dataset.c).value });
+    if (res.ok) { D.pendientes.splice(+b.dataset.c, 1); pinta(); if (res.nuevas && res.nuevas.length) alert(r.nombre + ' ganó: ' + res.nuevas.join(', ')); }
+    else { alert(res.mensaje || 'No se pudo guardar.'); b.disabled = false; }
+  });
+  document.getElementById('csv').onclick = () => {
+    const cab = ['Nombre', 'Correo', 'Sucursal', 'Puesto', 'Estado', 'Avance %', 'Módulo', 'Puntos', 'Nivel', 'Insignias', 'Última actividad'];
+    const filas = lista.map(p => [p.nombre, p.correo, p.sucursal, p.puesto, p.estado, p.avance, p.modulo, p.puntos, p.nivel, p.insignias, p.ultima ? new Date(p.ultima).toLocaleDateString('es-MX') : '']);
+    const csv = '﻿' + [cab, ...filas].map(f => f.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(',')).join('\n');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = 'ruta-generalista-avance.csv'; a.click();
+  };
+}
+
+function abrir(t, url) { document.getElementById('vt').textContent = t; document.getElementById('fr').src = url; document.getElementById('visor').style.display = 'flex'; }
+document.getElementById('cerrar').onclick = () => { document.getElementById('visor').style.display = 'none'; document.getElementById('fr').src = 'about:blank'; };
+window.addEventListener('message', e => { if (e.data && e.data.fuente === 'gg-lms' && e.data.verbo === 'siguiente') document.getElementById('cerrar').click(); });
+document.getElementById('act').onclick = cargar;
+cargar();
+</script>
+</body>
+</html>
