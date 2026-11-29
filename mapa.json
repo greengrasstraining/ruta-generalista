@@ -24,7 +24,7 @@
      "aprobatorio": null,
      "archivoContenido": "content/M1-01.json",
      "archivoMedia": "media/M1-01-bienvenida.mp4",
-     "necesitaVoz": "G01",
+     "necesitaVoz": null,
      "url": "player.html?r=M1-01"
     },
     {
@@ -36,7 +36,7 @@
      "puntos": 50,
      "minutos": 6,
      "obligatorio": true,
-     "requiere": null,
+     "requiere": "M1-01",
      "aprobatorio": null,
      "archivoContenido": "content/M1-02.json",
      "archivoMedia": null,
@@ -158,7 +158,7 @@
      "aprobatorio": null,
      "archivoContenido": "content/M2-01.json",
      "archivoMedia": "media/M2-01-embudo.mp4",
-     "necesitaVoz": "G02",
+     "necesitaVoz": null,
      "url": "player.html?r=M2-01"
     },
     {
@@ -170,7 +170,7 @@
      "puntos": 50,
      "minutos": 7,
      "obligatorio": true,
-     "requiere": null,
+     "requiere": "M2-01",
      "aprobatorio": null,
      "archivoContenido": "content/M2-02.json",
      "archivoMedia": null,
@@ -400,11 +400,11 @@
      "puntos": 50,
      "minutos": 3,
      "obligatorio": true,
-     "requiere": null,
+     "requiere": "M3-05",
      "aprobatorio": null,
      "archivoContenido": "content/M3-06.json",
      "archivoMedia": "media/M3-06-llamada-gerente.m4a",
-     "necesitaVoz": "G03",
+     "necesitaVoz": null,
      "url": "player.html?r=M3-06"
     },
     {
@@ -416,7 +416,7 @@
      "puntos": 150,
      "minutos": 10,
      "obligatorio": true,
-     "requiere": "M3-05",
+     "requiere": "M3-06",
      "aprobatorio": 80,
      "archivoContenido": "content/M3-07.json",
      "archivoMedia": null,
@@ -442,7 +442,7 @@
      "aprobatorio": null,
      "archivoContenido": "content/M4-01.json",
      "archivoMedia": "media/M4-01-disciplina.mp4",
-     "necesitaVoz": "G04",
+     "necesitaVoz": null,
      "url": "player.html?r=M4-01"
     },
     {
@@ -454,7 +454,7 @@
      "puntos": 30,
      "minutos": 15,
      "obligatorio": true,
-     "requiere": null,
+     "requiere": "M4-01",
      "aprobatorio": null,
      "archivoContenido": "content/M4-02.json",
      "archivoMedia": null,
@@ -694,17 +694,17 @@
     {
      "orden": 42,
      "id": "M5-07",
-     "titulo": "Escucha: la duda de vacaciones de Carla",
+     "titulo": "Escucha: la duda de vacaciones de Carlos",
      "tipo": "audio",
      "etiqueta": "Audio",
      "puntos": 50,
      "minutos": 3,
      "obligatorio": true,
-     "requiere": null,
+     "requiere": "M5-06",
      "aprobatorio": null,
      "archivoContenido": "content/M5-07.json",
-     "archivoMedia": "media/M5-07-vacaciones-carla.m4a",
-     "necesitaVoz": "G05",
+     "archivoMedia": "media/M5-07-vacaciones-carlos.m4a",
+     "necesitaVoz": null,
      "url": "player.html?r=M5-07"
     },
     {
@@ -716,7 +716,7 @@
      "puntos": 150,
      "minutos": 12,
      "obligatorio": true,
-     "requiere": "M5-06",
+     "requiere": "M5-07",
      "aprobatorio": 80,
      "archivoContenido": "content/M5-08.json",
      "archivoMedia": null,
@@ -742,7 +742,7 @@
      "aprobatorio": null,
      "archivoContenido": "content/M6-01.json",
      "archivoMedia": "media/M6-01-desarrollo.mp4",
-     "necesitaVoz": "G06",
+     "necesitaVoz": null,
      "url": "player.html?r=M6-01"
     },
     {
@@ -754,7 +754,7 @@
      "puntos": 50,
      "minutos": 7,
      "obligatorio": true,
-     "requiere": null,
+     "requiere": "M6-01",
      "aprobatorio": null,
      "archivoContenido": "content/M6-02.json",
      "archivoMedia": null,
