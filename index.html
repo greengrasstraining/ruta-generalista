@@ -21,7 +21,9 @@
   #visor iframe{flex:1;border:0;width:100%}
   .marcador{display:flex;gap:14px;flex-wrap:wrap}
   .marcador div{background:var(--negro);color:var(--marfil);border-radius:12px;padding:10px 14px}
-  .marcador b{font-size:20px;display:block}
+  .marcador b{font-size:22px;display:block;font-family:var(--titulos);font-weight:800}
+  .marcador div:first-child{background:var(--acento);color:#fff}
+  .mod h2 .chip{background:var(--acento);color:#fff}
 </style>
 </head>
 <body>
@@ -61,7 +63,7 @@ function pinta(){
       const p=prog[r.id]; if(p&&p.aprobado){ pts+=p.puntos||0; hechos++; }
       const libre = moduloAbierto && (!r.requiere || (prog[r.requiere]&&prog[r.requiere].aprobado));
       const el=document.createElement('div'); el.className='rec'+(p&&p.aprobado?' hecho':'')+(libre?'':' bloq');
-      el.innerHTML=`<span class="num">${r.orden}. ${r.id}</span><span class="tt">${r.titulo}${r.necesitaVoz?'<span class="voz">pendiente de voz</span>':''}${r.obligatorio?'':'<span class="voz" style="background:#cfe3df">bonus</span>'}<small>${r.etiqueta} · ${r.minutos} min</small></span><span class="p">${p&&p.aprobado?'✓ '+(p.puntos||0):r.puntos} pts</span>`;
+      el.innerHTML=`<span class="num">${r.orden}. ${r.id}</span><span class="tt">${r.titulo}${r.necesitaVoz?'<span class="voz">pendiente de voz</span>':''}${r.obligatorio?'':'<span class="voz" style="background:#D6E4DA">bonus</span>'}<small>${r.etiqueta} · ${r.minutos} min</small></span><span class="p">${p&&p.aprobado?'✓ '+(p.puntos||0):r.puntos} pts</span>`;
       if(libre) el.onclick=()=>abrir(r);
       div.appendChild(el);
     });

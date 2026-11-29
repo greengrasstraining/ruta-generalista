@@ -26,7 +26,7 @@
   function preguntaHTML(q, nombre) {
     const ops = q._ops || q.opciones.map((t, i) => ({ t, i }));
     return `${q.doc ? `<div class="doc">${q.doc}</div>` : ''}
-      <h2>${q.pregunta}</h2>
+      <h2 class="preg">${q.pregunta}</h2>
       <div class="ops">${ops.map(o => `<button class="opcion" data-i="${o.i}">${o.t}</button>`).join('')}</div>`;
   }
 
@@ -420,7 +420,7 @@
   function abierta() {
     enviar('inicio', { tipo: 'abierta' });
     const min = C.minCaracteres || 150;
-    app.innerHTML = encabezado() + `<div class="panel">${C.contexto ? `<div class="tarjeta-txt">${C.contexto}</div>` : ''}<h2>${C.pregunta}</h2>
+    app.innerHTML = encabezado() + `<div class="panel">${C.contexto ? `<div class="tarjeta-txt">${C.contexto}</div>` : ''}<h2 class="preg">${C.pregunta}</h2>
       <div class="campo"><textarea id="tx" rows="8" placeholder="Escribe tu respuesta…"></textarea></div><div class="aviso" id="cnt">0 / ${min} caracteres mínimos</div>
       ${C.guia ? `<details style="margin-top:8px"><summary>Lo que debe incluir una buena respuesta</summary><div class="tarjeta-txt">${C.guia}</div></details>` : ''}
       <div class="acciones"><button class="btn" id="env" disabled>Enviar respuesta</button></div></div>`;

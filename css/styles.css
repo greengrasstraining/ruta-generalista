@@ -1,13 +1,28 @@
+/* Tipografías de marca: coloca los archivos en la carpeta fonts/ (ver nombres abajo).
+   Mientras no estén, se usa una tipografía del sistema parecida. */
+@font-face{font-family:'Heavitas';src:url('../fonts/Heavitas.woff2') format('woff2');font-weight:400 900;font-display:swap}
+@font-face{font-family:'Guillon';src:url('../fonts/Guillon-Light.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Guillon';src:url('../fonts/Guillon-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Guillon';src:url('../fonts/Guillon-Demi.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Guillon';src:url('../fonts/Guillon-Bold.woff2') format('woff2');font-weight:700 800;font-display:swap}
+
+/* Paleta Green Grass: Crema Clásica #EEE2CB · Verde Abeto #1B4532 · Rojo Tomate #EE4129 */
 :root{
-  --marfil:#EEE3CC; --marfil2:#F6EFE0; --negro:#151515; --gris:#5b574f; --linea:#d8ccb2;
-  --ok:#2f7d5b; --okbg:#dff0e6; --mal:#b3412f; --malbg:#f7dfd9; --acento:#346E6A; --amarillo:#e8b93a;
+  --marfil:#EEE2CB; --marfil2:#F7F0E3; --negro:#1B4532; --gris:#55635A; --linea:#D8C9AB;
+  --ok:#2E7D4F; --okbg:#DDEFE2; --mal:#B8321F; --malbg:#FADCD5; --acento:#EE4129; --amarillo:#F6C9BF;
   --radio:14px;
+  --titulos:'Heavitas','Arial Black','Segoe UI Black',sans-serif;
+  --texto:'Guillon',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
 }
 *{box-sizing:border-box}
-html,body{margin:0;padding:0;background:var(--marfil);color:var(--negro);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;line-height:1.5}
+html,body{margin:0;padding:0;background:var(--marfil);color:var(--negro);font-family:var(--texto);font-size:16px;line-height:1.5}
+h1,h2{font-family:var(--titulos);font-weight:800;letter-spacing:.3px}
+h3{font-family:var(--texto);font-weight:700}
+.marca{font-family:var(--texto);font-weight:800;font-size:18px;letter-spacing:-.3px}
+button,input,select,textarea{font-family:inherit}
 .app{max-width:860px;margin:0 auto;padding:20px 16px 60px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
-.marca{font-weight:800;letter-spacing:-.5px}
+.marca{color:var(--negro)}
 .chip{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;padding:4px 10px;border-radius:99px;background:var(--negro);color:var(--marfil)}
 .chip.sec{background:transparent;color:var(--negro);border:1px solid var(--negro)}
 h1{font-size:26px;line-height:1.2;margin:8px 0 6px}
@@ -15,7 +30,7 @@ h2{font-size:20px;margin:0 0 10px}
 .sub{color:var(--gris);margin:0 0 16px}
 .panel{background:var(--marfil2);border:1px solid var(--linea);border-radius:var(--radio);padding:22px;box-shadow:0 2px 0 rgba(0,0,0,.04)}
 .barra{height:8px;background:var(--linea);border-radius:99px;overflow:hidden;margin:6px 0 18px}
-.barra>i{display:block;height:100%;background:var(--negro);width:0;transition:width .3s}
+.barra>i{display:block;height:100%;background:var(--acento);width:0;transition:width .3s}
 .meta{display:flex;justify-content:space-between;font-size:13px;color:var(--gris)}
 .btn{appearance:none;border:2px solid var(--negro);background:var(--negro);color:var(--marfil);font-weight:700;font-size:15px;padding:11px 18px;border-radius:99px;cursor:pointer}
 .btn:disabled{opacity:.35;cursor:not-allowed}
@@ -42,7 +57,7 @@ h2{font-size:20px;margin:0 0 10px}
 .dato{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:12px;padding:12px;margin:8px 0;border:1px solid var(--linea)}
 .dato b.n{font-size:22px;min-width:54px}
 .clave{background:var(--negro);color:var(--marfil);border-radius:12px;padding:12px 14px;margin:10px 0}
-.puntos-anim{position:fixed;right:20px;top:20px;background:var(--negro);color:var(--marfil);padding:8px 14px;border-radius:99px;font-weight:800;opacity:0;transform:translateY(-10px);transition:.3s}
+.puntos-anim{position:fixed;right:20px;top:20px;background:var(--acento);color:#fff;color:var(--marfil);padding:8px 14px;border-radius:99px;font-weight:800;opacity:0;transform:translateY(-10px);transition:.3s}
 .puntos-anim.ver{opacity:1;transform:none}
 .media{width:100%;border-radius:12px;background:#000;display:block}
 .aviso{font-size:13px;color:var(--gris);margin-top:8px}
@@ -85,3 +100,4 @@ h2{font-size:20px;margin:0 0 10px}
 .timer{font-weight:800}
 @media (max-width:600px){.par,.grid2{grid-template-columns:1fr}h1{font-size:22px}.panel{padding:16px}}
 @media print{.acciones,.top{display:none}body{background:#fff}}
+.preg{font-family:var(--texto)!important;font-weight:700;letter-spacing:0;line-height:1.35}
