@@ -84,7 +84,7 @@
     const prox = d.insignias.find(i => i.grupo === 'Módulos' && !i.ganada) || d.insignias.find(i => !i.ganada);
     const grupos = [...new Set(d.insignias.map(i => i.grupo))];
     const avance = d.siguienteNivel ? Math.max(4, 100 - Math.round(d.siguienteNivel.faltan / (d.siguienteNivel.faltan + d.puntos) * 100)) : 100;
-    app.innerHTML = `<div class="top"><span class="marca">greengrass.</span><span class="chip sec">Mis insignias</span></div>
+    app.innerHTML = `<div class="top"><span class="marca">greengrass.</span><button class="chip sec" id="volver" style="cursor:pointer;font:inherit;font-family:var(--titulos);font-size:12px">← Volver a mi ruta</button></div>
       <div class="bento">
         <div class="k dark s2 r2" style="display:flex;gap:20px;align-items:center">${ultima
           ? `<div style="flex:0 0 190px">${imagen(ultima)}</div><div><div class="l">Último sello</div><div class="big" style="font-size:26px;margin:6px 0">${esc(ultima.nombre)}</div><small>${esc(ultima.descripcion)} · ${fmt(ultima.fecha)}</small></div>`
@@ -99,6 +99,9 @@
         <div class="rejilla">${d.insignias.filter(i => i.grupo === g).map(i => `<div class="ins ${i.ganada ? 'gan' : 'bloq'} ${nuevas.includes(i) ? 'nueva' : ''}">
           <div class="img">${imagen(i)}</div><b>${esc(i.nombre)}</b><p>${esc(i.descripcion)}</p>
           <div class="f">${i.ganada ? '✓ ' + fmt(i.fecha) : esc(i.progreso || 'Pendiente')}</div></div>`).join('')}</div></div>`).join('')}`;
+    document.getElementById('volver').onclick = () => {
+      if (window.parent !== window) window.parent.postMessage({ fuente: 'gg-lms', verbo: 'siguiente' }, '*'); else location.href = 'index.html';
+    };
     if (nuevas.length) celebrar(nuevas, vistas);
   }
 
