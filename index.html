@@ -26,23 +26,30 @@
 </head>
 <body>
 <div class="app">
-  <div class="top"><span class="marca">greengrass.</span><span class="chip sec">Vista de prueba</span></div>
-  <h1>Ruta del Generalista</h1>
-  <p class="sub">Mapa de aprendizaje en el orden oficial. Esta vista sirve para probar los recursos y como referencia de integración con tu LMS: el progreso se guarda solo en este navegador.</p>
-  <div class="campo"><label>Usuario de prueba</label><input id="u" value="prueba@greengrass.mx"></div>
-  <div class="acciones" style="justify-content:flex-start;margin:0 0 12px"><button class="btn" id="verIns">Mis insignias</button></div>
+  <div class="top"><span class="marca">greengrass.</span><span class="chip sec" id="quien">Ruta del Generalista</span></div>
+  <div id="login" style="display:none"></div>
+  <div id="ruta" style="display:none">
+  <h1 id="hola">Ruta del Generalista</h1>
+  <p class="sub" id="sub">Avanza en orden: cada recurso se desbloquea al aprobar el anterior.</p>
+  <div class="campo" id="campoU" style="display:none"><label>Usuario de prueba</label><input id="u" value="prueba@greengrass.mx"></div>
+  <div class="acciones" style="justify-content:flex-start;margin:0 0 12px"><button class="btn" id="verIns">Mis insignias</button><button class="btn sec" id="salir" style="display:none">Cerrar sesión</button></div>
   <div class="marcador"><div><b id="pts">0</b>puntos</div><div><b id="hechos">0</b>recursos completados</div><div><b id="nivel">Semilla</b>nivel</div></div>
   <div id="mapa"></div>
+  </div>
 </div>
 <div id="visor"><header><b id="vt"></b><button class="btn sec peq" id="cerrar">Cerrar</button></header><iframe id="fr" allow="autoplay; fullscreen"></iframe></div>
 <div class="puntos-anim" id="toast" style="cursor:pointer"></div>
+<script src="js/config.js"></script>
+<script src="js/sesion.js"></script>
 <script src="js/insignias-motor.js"></script>
 <script>
 const NIVELES = [[0,'Semilla'],[600,'Brote'],[1500,'Hoja'],[2700,'Raíz'],[3800,'Generalista Green']];
 let MAPA, prog = {};
-const U = () => document.getElementById('u').value.trim() || 'prueba';
+const CONECTADO = !!(window.GG_CONFIG||{}).ENDPOINT;
+const U = () => CONECTADO ? ((GGS.leer()||{usuario:{}}).usuario.correo||'') : (document.getElementById('u').value.trim() || 'prueba');
 function cargar(){ try{ prog = JSON.parse(localStorage.getItem('gg-mapa-'+U())||'{}'); }catch(e){ prog = {}; } }
 function guardar(){ try{ localStorage.setItem('gg-mapa-'+U(), JSON.stringify(prog)); }catch(e){} }
+const escH = t => String(t==null?'':t).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 function pinta(){
   cargar(); const cont = document.getElementById('mapa'); cont.innerHTML='';
   let pts=0, hechos=0, moduloAbierto=true;
@@ -67,31 +74,88 @@ function pinta(){
 }
 function abrir(r){
   document.getElementById('vt').textContent=r.titulo;
-  document.getElementById('fr').src=`player.html?r=${r.id}&u=${encodeURIComponent(U())}&n=${encodeURIComponent(U())}`;
+  document.getElementById('fr').src = CONECTADO ? `player.html?r=${r.id}` : `player.html?r=${r.id}&u=${encodeURIComponent(U())}&n=${encodeURIComponent(U())}`;
   document.getElementById('visor').style.display='flex';
 }
-document.getElementById('cerrar').onclick=()=>{ document.getElementById('visor').style.display='none'; document.getElementById('fr').src='about:blank'; pinta(); };
+document.getElementById('cerrar').onclick=()=>{ document.getElementById('visor').style.display='none'; document.getElementById('fr').src='about:blank'; pinta(); if(CONECTADO) refrescar(); };
 document.getElementById('u').onchange=pinta;
 document.getElementById('verIns').onclick=()=>verInsignias();
-function verInsignias(){ document.getElementById('vt').textContent='Mis insignias'; document.getElementById('fr').src=`insignias.html?u=${encodeURIComponent(U())}&n=${encodeURIComponent(U())}`; document.getElementById('visor').style.display='flex'; }
+function verInsignias(){ document.getElementById('vt').textContent='Mis insignias'; document.getElementById('fr').src = CONECTADO ? 'insignias.html' : `insignias.html?u=${encodeURIComponent(U())}&n=${encodeURIComponent(U())}`; document.getElementById('visor').style.display='flex'; }
 let DEF=null; fetch('insignias.json').then(r=>r.json()).then(j=>DEF=j);
-function revisarInsignias(){
-  if(!DEF||!MAPA) return; let log=[],vistas=[];
-  try{ log=JSON.parse(localStorage.getItem('gg-log-'+U())||'[]'); vistas=JSON.parse(localStorage.getItem('gg-insignias-vistas-'+U())||'[]'); }catch(e){}
-  const nuevas=evaluarInsignias(log,DEF,MAPA,[]).insignias.filter(i=>i.ganada&&!vistas.includes(i.id));
-  if(!nuevas.length) return;
+function avisar(nuevas){
   const t=document.getElementById('toast'); t.textContent='🏅 ¡Ganaste '+(nuevas.length>1?nuevas.length+' insignias':'la insignia '+nuevas[0].nombre)+'! Toca para verla';
   t.classList.add('ver'); t.onclick=()=>{ t.classList.remove('ver'); document.getElementById('cerrar').click(); verInsignias(); };
   setTimeout(()=>t.classList.remove('ver'),8000);
 }
+async function revisarInsignias(){
+  if(CONECTADO){
+    const k='gg-insignias-vistas-'+U(); let vistas=null; try{ vistas=JSON.parse(localStorage.getItem(k)||'null'); }catch(e){}
+    const d=await GGS.api('insignias'); if(!d.ok) return;
+    const ganadas=d.insignias.filter(i=>i.ganada);
+    if(vistas===null){ try{ localStorage.setItem(k, JSON.stringify(ganadas.map(i=>i.id))); }catch(e){} return; } // primer uso en este dispositivo
+    const nuevas=ganadas.filter(i=>!vistas.includes(i.id)); if(nuevas.length) avisar(nuevas); return;
+  }
+  if(!DEF||!MAPA) return; let log=[],vistas=[];
+  try{ log=JSON.parse(localStorage.getItem('gg-log-'+U())||'[]'); vistas=JSON.parse(localStorage.getItem('gg-insignias-vistas-'+U())||'[]'); }catch(e){}
+  const nuevas=evaluarInsignias(log,DEF,MAPA,[]).insignias.filter(i=>i.ganada&&!vistas.includes(i.id));
+  if(nuevas.length) avisar(nuevas);
+}
 // Así recibe el LMS la evidencia de cada recurso:
 window.addEventListener('message', e=>{
   const d=e.data; if(!d||d.fuente!=='gg-lms') return;
-  if(d.verbo==='completado'){ cargar(); prog[d.recurso]={aprobado:d.datos.aprobado, puntos:d.datos.puntos, puntaje:d.datos.puntaje, fecha:d.fecha}; guardar(); setTimeout(revisarInsignias,300); }
-  if(d.verbo==='confirmo_lectura'){ setTimeout(revisarInsignias,300); }
+  if(d.verbo==='completado'){ cargar(); prog[d.recurso]={aprobado:d.datos.aprobado, puntos:d.datos.puntos, puntaje:d.datos.puntaje, fecha:d.fecha}; guardar(); setTimeout(revisarInsignias, CONECTADO?2500:300); }
+  if(d.verbo==='confirmo_lectura'){ setTimeout(revisarInsignias, CONECTADO?2500:300); }
   if(d.verbo==='siguiente'){ document.getElementById('cerrar').click(); }
 });
-fetch('mapa.json').then(r=>r.json()).then(j=>{MAPA=j; pinta();});
+// ---------- Acceso por correo ----------
+const login=document.getElementById('login'), ruta=document.getElementById('ruta');
+function mostrarRuta(){
+  login.style.display='none'; ruta.style.display='block';
+  if(CONECTADO){
+    const u=(GGS.leer()||{}).usuario||{};
+    document.getElementById('hola').textContent='Hola, '+(u.pila||(u.nombre||'').split(' ')[0]);
+    document.getElementById('quien').textContent=[u.puesto,u.sucursal].filter(Boolean).join(' · ')||'Ruta del Generalista';
+    document.getElementById('salir').style.display='';
+  } else document.getElementById('campoU').style.display='';
+  pinta();
+}
+async function refrescar(){
+  const d=await GGS.api('sesion').catch(()=>null);
+  if(!d) return; // sin conexión: se queda con lo local
+  if(!d.ok){ pedirCorreo(d.mensaje); return; }
+  const s=GGS.leer(); s.usuario=d.usuario; GGS.guardar(s);
+  prog=d.progreso||{}; guardar(); mostrarRuta();
+}
+function pedirCorreo(aviso, correo){
+  ruta.style.display='none'; login.style.display='block';
+  login.innerHTML=`<h1>Ruta del Generalista</h1><p class="sub">Entra con el correo que tienes registrado en Recursos Humanos. Te enviaremos un código de 6 dígitos.</p>
+    ${aviso?`<div class="panel" style="border-left:4px solid var(--negro)">${escH(aviso)}</div>`:''}
+    <div class="panel"><div class="campo"><label>Tu correo</label><input id="lc" type="email" autocomplete="email" value="${escH(correo||'')}" placeholder="nombre@gmail.com"></div>
+    <div class="acciones" style="justify-content:flex-start"><button class="btn" id="lbtn">Enviarme el código</button></div><p class="aviso" id="lmsg"></p></div>`;
+  const go=async()=>{ const c=document.getElementById('lc').value.trim(); const b=document.getElementById('lbtn'); b.disabled=true; b.textContent='Enviando…';
+    const d=await GGS.api('solicitarCodigo',{correo:c}).catch(()=>({ok:false,mensaje:'No hay conexión. Intenta de nuevo.'}));
+    if(d.ok) pedirCodigo(c, d.mensaje); else { document.getElementById('lmsg').textContent=d.mensaje; b.disabled=false; b.textContent='Enviarme el código'; } };
+  document.getElementById('lbtn').onclick=go; document.getElementById('lc').onkeydown=e=>{ if(e.key==='Enter') go(); };
+  document.getElementById('lc').focus();
+}
+function pedirCodigo(correo, msg){
+  login.innerHTML=`<h1>Revisa tu correo</h1><p class="sub">${escH(msg)}</p>
+    <div class="panel"><div class="campo"><label>Código de 6 dígitos</label><input id="lk" inputmode="numeric" maxlength="6" autocomplete="one-time-code" style="font-size:26px;letter-spacing:8px;text-align:center"></div>
+    <div class="acciones" style="justify-content:flex-start"><button class="btn" id="kbtn">Entrar</button><button class="btn sec" id="kotro">Usar otro correo</button></div><p class="aviso" id="kmsg"></p></div>`;
+  const go=async()=>{ const b=document.getElementById('kbtn'); b.disabled=true; b.textContent='Revisando…';
+    const d=await GGS.api('verificarCodigo',{correo, codigo:document.getElementById('lk').value}).catch(()=>({ok:false,mensaje:'No hay conexión. Intenta de nuevo.'}));
+    if(d.ok){ GGS.guardar({token:d.token, usuario:d.usuario}); await refrescar(); revisarInsignias(); }
+    else { document.getElementById('kmsg').textContent=d.mensaje; b.disabled=false; b.textContent='Entrar'; } };
+  document.getElementById('kbtn').onclick=go; document.getElementById('lk').onkeydown=e=>{ if(e.key==='Enter') go(); };
+  document.getElementById('kotro').onclick=()=>pedirCorreo('',correo);
+  document.getElementById('lk').focus();
+}
+document.getElementById('salir').onclick=async()=>{ await GGS.api('salir').catch(()=>{}); GGS.borrar(); pedirCorreo('Cerraste tu sesión.'); };
+
+fetch('mapa.json').then(r=>r.json()).then(j=>{ MAPA=j;
+  if(!CONECTADO) return mostrarRuta();
+  if(GGS.leer()){ mostrarRuta(); refrescar(); } else pedirCorreo();
+});
 </script>
 </body>
 </html>

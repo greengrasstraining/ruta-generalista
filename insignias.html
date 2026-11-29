@@ -36,13 +36,15 @@
 <body>
 <div class="app" id="app"><p>Cargando insignias…</p></div>
 <script src="js/config.js"></script>
+<script src="js/sesion.js"></script>
 <script src="js/insignias-motor.js"></script>
 <script>
 {
   const qs = new URLSearchParams(location.search);
-  const U = qs.get('u') || 'anonimo';
-  const NOMBRE = qs.get('n') || U;
-  const ENDPOINT = qs.get('endpoint') || (window.GG_CONFIG || {}).ENDPOINT || '';
+  const SES = GGS.leer();
+  const U = (SES && SES.usuario.correo) || qs.get('u') || 'anonimo';
+  const NOMBRE = (SES && SES.usuario.nombre) || qs.get('n') || U;
+  const ENDPOINT = (window.GG_CONFIG || {}).ENDPOINT || '';
   const app = document.getElementById('app');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
   const fmt = f => f ? new Date(f).toLocaleDateString('es-MX', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
@@ -61,8 +63,10 @@
 
   async function cargar() {
     if (ENDPOINT) {
-      const r = await fetch(ENDPOINT + '?accion=insignias&u=' + encodeURIComponent(U));
-      return r.json();
+      if (!SES) throw new Error('Inicia sesión desde el mapa de la ruta para ver tus insignias.');
+      const d = await GGS.api('insignias');
+      if (!d.ok) throw new Error(d.mensaje || 'Tu sesión terminó.');
+      return d;
     }
     const [def, mapa] = await Promise.all([fetch('insignias.json').then(r => r.json()), fetch('mapa.json').then(r => r.json())]);
     let eventos = []; try { eventos = JSON.parse(localStorage.getItem('gg-log-' + U) || '[]'); } catch (e) {}

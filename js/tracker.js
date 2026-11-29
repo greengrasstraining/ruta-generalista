@@ -5,9 +5,11 @@
 (function () {
   const qs = new URLSearchParams(location.search);
   const cfg = window.GG_CONFIG || {};
+  let ses = null; try { ses = JSON.parse(localStorage.getItem('gg-sesion') || 'null'); } catch (e) {}
   const T = {
-    usuario: qs.get('u') || 'anonimo',
-    nombre: qs.get('n') || '',
+    usuario: (ses && ses.usuario.correo) || qs.get('u') || 'anonimo',
+    nombre: (ses && ses.usuario.nombre) || qs.get('n') || '',
+    token: ses && ses.token,
     recurso: qs.get('r') || '',
     endpoint: qs.get('endpoint') || cfg.ENDPOINT || '',
     sesion: Math.random().toString(36).slice(2, 10),
@@ -21,9 +23,10 @@
     const evt = {
       fuente: 'gg-lms', usuario: T.usuario, nombre: T.nombre, recurso: T.recurso,
       sesion: T.sesion, verbo, datos: datos || {}, tiempoActivoSeg: Math.round(T.activoSeg),
-      fecha: new Date().toISOString()
+      fecha: new Date().toISOString(), token: T.token
     };
-    try { if (window.parent && window.parent !== window) window.parent.postMessage(evt, '*'); } catch (e) {}
+    const pub = Object.assign({}, evt); delete pub.token;
+    try { if (window.parent && window.parent !== window) window.parent.postMessage(pub, '*'); } catch (e) {}
     if (T.endpoint) {
       try {
         fetch(T.endpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(evt), keepalive: true });
@@ -32,7 +35,7 @@
     try {
       const k = 'gg-log-' + T.usuario;
       const log = JSON.parse(localStorage.getItem(k) || '[]');
-      log.push(evt); localStorage.setItem(k, JSON.stringify(log.slice(-4000)));
+      log.push(pub); localStorage.setItem(k, JSON.stringify(log.slice(-4000)));
     } catch (e) {}
     if (window.console) console.log('[gg-lms]', verbo, evt.datos);
     return evt;
