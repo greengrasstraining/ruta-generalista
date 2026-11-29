@@ -1,0 +1,54 @@
+{
+ "id": "M3-03",
+ "modulo": "Módulo 3 · Integración y retención",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Los primeros 30 días: guía para retener talento",
+ "puntos": 50,
+ "minutos": 7,
+ "intro": "Lo que el Gerente de Sucursal sí y no debe hacer, y lo que tú vas a auditar.",
+ "tarjetas": [
+  {
+   "titulo": "Ruta de acompañamiento de 30 días",
+   "html": "<div class=\"dato\"><b class=\"n\">01</b><span><b>Bienvenida y seguridad psicológica:</b> recibirlo personalmente, orientarlo y presentarlo al equipo.</span></div><div class=\"dato\"><b class=\"n\">07</b><span><b>Escucha diaria y aprendizaje:</b> ritual de 5 minutos para detectar dificultades y corregir con respeto.</span></div><div class=\"dato\"><b class=\"n\">15</b><span><b>Revisión de progreso:</b> confirmar dominio de la estación con su Green Passport y detectar brechas.</span></div><div class=\"dato\"><b class=\"n\">30</b><span><b>Retroalimentación y compromiso:</b> reconocer logros y tener una conversación clara sobre permanencia.</span></div>"
+  },
+  {
+   "titulo": "Día 1: sí y no",
+   "html": "<table><tr><th>Sí</th><th>No</th></tr><tr><td>Recibirlo personalmente y llamarlo por su nombre</td><td>Ignorarlo al llegar o decir \"ahí que alguien le explique\"</td></tr><tr><td>Presentarlo al equipo y asignarle entrenador</td><td>Dejarlo solo en algún momento del día</td></tr><tr><td>Recorrido: lockers, baños, comedor, botiquín, salidas</td><td>Mandarlo directo a producir sin guía</td></tr><tr><td>Explicar misión y valores</td><td>Asignarle lavado de loza y/o baños</td></tr><tr><td>Verificar uniforme y herramientas; felicitarlo</td><td>Compararlo, hablarle con prisa o suponer que ya sabe</td></tr></table>"
+  },
+  {
+   "pregunta": "En una visita ves que al nuevo Greener lo pusieron a lavar loza en su primer día \"para que se vaya acostumbrando\". ¿Qué le dices al gerente?",
+   "opciones": [
+    "Que está en la lista de lo que NO se debe hacer el día 1: debe tener entrenador y guía en su estación",
+    "Que está bien mientras no sean los baños",
+    "Que lo haga solo medio turno",
+    "Nada, es decisión operativa del gerente"
+   ],
+   "correcta": 0,
+   "explicacion": "Asignar loza y/o baños el primer día deteriora la experiencia inicial y pone en riesgo la permanencia."
+  },
+  {
+   "titulo": "Primera semana: ritual de 5 minutos",
+   "html": "<p>Preguntas esenciales cada día:</p><ul><li>¿Cómo te sientes?</li><li>¿Qué has aprendido?</li><li>¿Qué se te ha complicado?</li><li>¿Hay algo en lo que podamos ayudarte?</li></ul><p><b>Sí:</b> reconocer cualquier avance, explicar el porqué, corregir con respeto. <b>No:</b> \"eso ya deberías saberlo\", corregir frente a clientes o levantar la voz.</p>"
+  },
+  {
+   "titulo": "Los 10 mandamientos del gerente",
+   "html": "<ol><li>Bienvenida inmediata</li><li>Integración al equipo</li><li>Acompañamiento inicial: nunca solo el primer día</li><li>Explicar el propósito de cada tarea</li><li>Reconocimiento oportuno</li><li>Corrección respetuosa y en privado</li><li>Escucha activa: 5 minutos diarios</li><li>Entrenamiento guiado: siempre con entrenador</li><li>Seguimiento constante los primeros 30 días</li><li>Tu liderazgo define si el colaborador se queda o se va</li></ol>"
+  },
+  {
+   "titulo": "Indicadores que vas a revisar",
+   "html": "<table><tr><th>Indicador</th><th>Meta</th></tr><tr><td>Bienvenida el primer día, presentación al equipo, entrenador asignado</td><td>100%</td></tr><tr><td>Check-in diario la primera semana</td><td>100%</td></tr><tr><td>Retroalimentación a los 15 y 30 días</td><td>100%</td></tr><tr><td>Rotación menor a 30 días</td><td>menos de 10%</td></tr><tr><td>Permanencia a 30 días</td><td>más de 90%</td></tr></table>"
+  },
+  {
+   "pregunta": "¿Cuál es la meta de permanencia a 30 días?",
+   "opciones": [
+    "Más de 90%",
+    "Más de 50%",
+    "100%",
+    "Más de 70%"
+   ],
+   "correcta": 0,
+   "explicacion": "La meta es permanencia mayor a 90% y rotación menor a 30 días por debajo de 10%."
+  }
+ ]
+}

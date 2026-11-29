@@ -1,0 +1,92 @@
+{
+ "id": "M7-02",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Las 12 preguntas, una por una",
+ "puntos": 60,
+ "minutos": 10,
+ "intro": "Lo esencial de cada pregunta y sus datos de impacto.",
+ "tarjetas": [
+  {
+   "titulo": "Q01 · Sé lo que se espera de mí en el trabajo",
+   "html": "<p>Solo 1 de cada 2 personas responde con un 5. Subir de 50% a 80% da +10% de productividad, −22% de rotación y −29% de incidentes.</p>",
+   "minSeg": 8
+  },
+  {
+   "titulo": "Q02 · Tengo el equipo y los materiales que necesito para hacer bien mi trabajo",
+   "html": "<p>Solo 1 de cada 3 está totalmente de acuerdo. Mejorarla da +11% de rentabilidad, −35% de incidentes y +28% de calidad.</p>",
+   "minSeg": 8
+  },
+  {
+   "titulo": "Q03 · En mi trabajo tengo cada día la oportunidad de hacer lo que mejor sé hacer",
+   "html": "<p>Quien usa sus fortalezas a diario tiene 6 veces más probabilidad de estar comprometido. Mejorarla da −30% de rotación.</p>",
+   "minSeg": 8
+  },
+  {
+   "titulo": "Q04 · En la última semana he recibido reconocimiento o elogios por un trabajo bien hecho",
+   "html": "<p>Solo el 25% está de acuerdo; en los mejores equipos, 60%. Quien no se siente reconocido tiene 3 veces más probabilidad de renunciar.</p>",
+   "minSeg": 8
+  },
+  {
+   "pregunta": "Un Greener dice: \"Nunca sé si lo estoy haciendo bien, cada gerente me pide algo distinto\". ¿Qué pregunta Q12 está fallando?",
+   "opciones": [
+    "Q01: sé lo que se espera de mí",
+    "Q10: mejor amigo",
+    "Q12: aprender y crecer",
+    "Q08: misión"
+   ],
+   "correcta": 0
+  },
+  {
+   "titulo": "Q05 · Mi jefe, supervisor o alguna otra persona en el trabajo demuestra interés en mí como persona",
+   "html": "<p>Solo 40% está de acuerdo. Llegar a 8 de cada 10 da −41% de ausentismo y −46% de incidentes de seguridad.</p>",
+   "minSeg": 8
+  },
+  {
+   "titulo": "Q06 · Hay alguien en mi trabajo que estimula mi desarrollo personal y profesional",
+   "html": "<p>Solo 3 de cada 10 están de acuerdo. Mejorarla da −28% de ausentismo y +11% de rentabilidad. Desarrollo no es lo mismo que ascenso.</p>",
+   "minSeg": 8
+  },
+  {
+   "titulo": "Q07 · En el trabajo mis opiniones parecen contar",
+   "html": "<p>Forma parte del nivel de trabajo en equipo de la pirámide. (El episodio de la Q07 no está disponible en la biblioteca.)</p>",
+   "minSeg": 8
+  },
+  {
+   "titulo": "Q08 · La misión o propósito de la empresa hace que sienta que mi trabajo es importante",
+   "html": "<p>Solo 1 de cada 3 está de acuerdo. Mejorarla da −34% de ausentismo y +19% de calidad. Historia del \"tornillo número 7\": el obrero que entendió que salvaba vidas.</p>",
+   "minSeg": 8
+  },
+  {
+   "titulo": "Q09 · Mis compañeros están comprometidos a hacer un trabajo de calidad",
+   "html": "<p>A la gente le molesta 6 veces más un compañero capaz que no se esfuerza que uno que se esfuerza con menos capacidad. Mejorarla da +12% de rentabilidad.</p>",
+   "minSeg": 8
+  },
+  {
+   "titulo": "Q10 · Tengo un(a) mejor amigo(a) en el trabajo",
+   "html": "<p>La necesidad de fondo es la confianza mutua. Quien tiene un mejor amigo en el trabajo tiene 7 veces más probabilidad de estar comprometido; −28% de incidentes y +10% de rentabilidad.</p>",
+   "minSeg": 8
+  },
+  {
+   "pregunta": "¿Qué pregunta trabaja la confianza mutua?",
+   "opciones": [
+    "Q10",
+    "Q04",
+    "Q02",
+    "Q11"
+   ],
+   "correcta": 0
+  },
+  {
+   "titulo": "Q11 · Durante los últimos 6 meses alguien en el trabajo me ha hablado sobre mi progreso",
+   "html": "<p>Si el jefe se enfoca en fortalezas: 61% de probabilidad de compromiso; en debilidades: 45%; si te ignora: 2%. No hay que mezclar en la misma conversación sueldo y progreso.</p>",
+   "minSeg": 8
+  },
+  {
+   "titulo": "Q12 · Este último año he tenido oportunidades de aprender y crecer personal y profesionalmente en el trabajo",
+   "html": "<p>Solo 1 de cada 3. Mejorarla da −39% de ausentismo, −36% de incidentes y +14% de productividad. Es lo primero que buscan los jóvenes al elegir trabajo.</p>",
+   "minSeg": 8
+  }
+ ]
+}

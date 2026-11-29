@@ -1,0 +1,49 @@
+{
+ "id": "M2-06",
+ "modulo": "Módulo 2 · Reclutamiento y selección",
+ "tipo": "clasificar",
+ "etiqueta": "Actividad",
+ "titulo": "¿Pregunta STAR o no?",
+ "puntos": 60,
+ "minutos": 4,
+ "intro": "Clasifica cada pregunta de entrevista.",
+ "categorias": [
+  "Sirve para STAR",
+  "No sirve para STAR"
+ ],
+ "items": [
+  {
+   "t": "Háblame de una ocasión en la que ayudaste a un compañero a lograr un objetivo.",
+   "c": "Sirve para STAR"
+  },
+  {
+   "t": "¿Qué harías si tu compañero no llega a su turno?",
+   "c": "No sirve para STAR"
+  },
+  {
+   "t": "Cuéntame de un error que cometiste en el trabajo y cómo lo solucionaste.",
+   "c": "Sirve para STAR"
+  },
+  {
+   "t": "¿Eres una persona responsable?",
+   "c": "No sirve para STAR"
+  },
+  {
+   "t": "Describe una ocasión con muchos pedidos al mismo tiempo. ¿Cómo te organizaste?",
+   "c": "Sirve para STAR"
+  },
+  {
+   "t": "¿Qué opinas de trabajar fines de semana?",
+   "c": "No sirve para STAR"
+  },
+  {
+   "t": "Platícame de una ocasión en la que una sucursal estaba por debajo de su meta de ventas.",
+   "c": "Sirve para STAR"
+  },
+  {
+   "t": "¿Qué significa para ti la experiencia del cliente?",
+   "c": "No sirve para STAR"
+  }
+ ],
+ "explicacion": "STAR siempre pide una experiencia pasada concreta; las preguntas hipotéticas o de opinión dejan que el candidato \"se luzca\" sin evidencia."
+}

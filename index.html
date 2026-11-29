@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa de aprendizaje · Ruta del Generalista</title>
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  .mod{margin:18px 0}
+  .mod h2{display:flex;justify-content:space-between;align-items:center}
+  .rec{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--linea);border-radius:12px;padding:10px 12px;margin:6px 0;cursor:pointer}
+  .rec.bloq{opacity:.45;cursor:not-allowed}
+  .rec.hecho{border-color:var(--ok);background:var(--okbg)}
+  .rec .num{font-weight:800;width:56px;font-size:13px}
+  .rec .tt{flex:1}
+  .rec .tt small{display:block;color:var(--gris)}
+  .rec .p{font-size:13px;font-weight:700}
+  .voz{font-size:11px;background:var(--amarillo);border-radius:6px;padding:1px 6px;margin-left:6px}
+  #visor{position:fixed;inset:0;background:var(--marfil);display:none;flex-direction:column;z-index:20}
+  #visor header{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-bottom:1px solid var(--linea)}
+  #visor iframe{flex:1;border:0;width:100%}
+  .marcador{display:flex;gap:14px;flex-wrap:wrap}
+  .marcador div{background:var(--negro);color:var(--marfil);border-radius:12px;padding:10px 14px}
+  .marcador b{font-size:20px;display:block}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top"><span class="marca">greengrass.</span><span class="chip sec">Vista de prueba</span></div>
+  <h1>Ruta del Generalista</h1>
+  <p class="sub">Mapa de aprendizaje en el orden oficial. Esta vista sirve para probar los recursos y como referencia de integración con tu LMS: el progreso se guarda solo en este navegador.</p>
+  <div class="campo"><label>Usuario de prueba</label><input id="u" value="prueba@greengrass.mx"></div>
+  <div class="acciones" style="justify-content:flex-start;margin:0 0 12px"><button class="btn" id="verIns">Mis insignias</button></div>
+  <div class="marcador"><div><b id="pts">0</b>puntos</div><div><b id="hechos">0</b>recursos completados</div><div><b id="nivel">Semilla</b>nivel</div></div>
+  <div id="mapa"></div>
+</div>
+<div id="visor"><header><b id="vt"></b><button class="btn sec peq" id="cerrar">Cerrar</button></header><iframe id="fr" allow="autoplay; fullscreen"></iframe></div>
+<div class="puntos-anim" id="toast" style="cursor:pointer"></div>
+<script src="js/insignias-motor.js"></script>
+<script>
+const NIVELES = [[0,'Semilla'],[600,'Brote'],[1500,'Hoja'],[2700,'Raíz'],[3800,'Generalista Green']];
+let MAPA, prog = {};
+const U = () => document.getElementById('u').value.trim() || 'prueba';
+function cargar(){ try{ prog = JSON.parse(localStorage.getItem('gg-mapa-'+U())||'{}'); }catch(e){ prog = {}; } }
+function guardar(){ try{ localStorage.setItem('gg-mapa-'+U(), JSON.stringify(prog)); }catch(e){} }
+function pinta(){
+  cargar(); const cont = document.getElementById('mapa'); cont.innerHTML='';
+  let pts=0, hechos=0, moduloAbierto=true;
+  MAPA.modulos.forEach((m,mi)=>{
+    const div=document.createElement('div'); div.className='mod panel';
+    const req=m.recursos.filter(r=>r.obligatorio); const hechosM=req.filter(r=>prog[r.id]&&prog[r.id].aprobado).length;
+    div.innerHTML=`<h2><span>${m.nombre}</span><span class="chip">${hechosM}/${req.length}</span></h2>`;
+    m.recursos.forEach(r=>{
+      const p=prog[r.id]; if(p&&p.aprobado){ pts+=p.puntos||0; hechos++; }
+      const libre = moduloAbierto && (!r.requiere || (prog[r.requiere]&&prog[r.requiere].aprobado));
+      const el=document.createElement('div'); el.className='rec'+(p&&p.aprobado?' hecho':'')+(libre?'':' bloq');
+      el.innerHTML=`<span class="num">${r.orden}. ${r.id}</span><span class="tt">${r.titulo}${r.necesitaVoz?'<span class="voz">pendiente de voz</span>':''}${r.obligatorio?'':'<span class="voz" style="background:#cfe3df">bonus</span>'}<small>${r.etiqueta} · ${r.minutos} min</small></span><span class="p">${p&&p.aprobado?'✓ '+(p.puntos||0):r.puntos} pts</span>`;
+      if(libre) el.onclick=()=>abrir(r);
+      div.appendChild(el);
+    });
+    const examen=m.recursos.filter(r=>r.obligatorio).slice(-1)[0];
+    moduloAbierto = moduloAbierto && examen && prog[examen.id] && prog[examen.id].aprobado;
+    cont.appendChild(div);
+  });
+  document.getElementById('pts').textContent=pts; document.getElementById('hechos').textContent=hechos;
+  document.getElementById('nivel').textContent=NIVELES.filter(n=>pts>=n[0]).slice(-1)[0][1];
+}
+function abrir(r){
+  document.getElementById('vt').textContent=r.titulo;
+  document.getElementById('fr').src=`player.html?r=${r.id}&u=${encodeURIComponent(U())}&n=${encodeURIComponent(U())}`;
+  document.getElementById('visor').style.display='flex';
+}
+document.getElementById('cerrar').onclick=()=>{ document.getElementById('visor').style.display='none'; document.getElementById('fr').src='about:blank'; pinta(); };
+document.getElementById('u').onchange=pinta;
+document.getElementById('verIns').onclick=()=>verInsignias();
+function verInsignias(){ document.getElementById('vt').textContent='Mis insignias'; document.getElementById('fr').src=`insignias.html?u=${encodeURIComponent(U())}&n=${encodeURIComponent(U())}`; document.getElementById('visor').style.display='flex'; }
+let DEF=null; fetch('insignias.json').then(r=>r.json()).then(j=>DEF=j);
+function revisarInsignias(){
+  if(!DEF||!MAPA) return; let log=[],vistas=[];
+  try{ log=JSON.parse(localStorage.getItem('gg-log-'+U())||'[]'); vistas=JSON.parse(localStorage.getItem('gg-insignias-vistas-'+U())||'[]'); }catch(e){}
+  const nuevas=evaluarInsignias(log,DEF,MAPA,[]).insignias.filter(i=>i.ganada&&!vistas.includes(i.id));
+  if(!nuevas.length) return;
+  const t=document.getElementById('toast'); t.textContent='🏅 ¡Ganaste '+(nuevas.length>1?nuevas.length+' insignias':'la insignia '+nuevas[0].nombre)+'! Toca para verla';
+  t.classList.add('ver'); t.onclick=()=>{ t.classList.remove('ver'); document.getElementById('cerrar').click(); verInsignias(); };
+  setTimeout(()=>t.classList.remove('ver'),8000);
+}
+// Así recibe el LMS la evidencia de cada recurso:
+window.addEventListener('message', e=>{
+  const d=e.data; if(!d||d.fuente!=='gg-lms') return;
+  if(d.verbo==='completado'){ cargar(); prog[d.recurso]={aprobado:d.datos.aprobado, puntos:d.datos.puntos, puntaje:d.datos.puntaje, fecha:d.fecha}; guardar(); setTimeout(revisarInsignias,300); }
+  if(d.verbo==='confirmo_lectura'){ setTimeout(revisarInsignias,300); }
+  if(d.verbo==='siguiente'){ document.getElementById('cerrar').click(); }
+});
+fetch('mapa.json').then(r=>r.json()).then(j=>{MAPA=j; pinta();});
+</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+ "id": "M2-08",
+ "modulo": "Módulo 2 · Reclutamiento y selección",
+ "tipo": "simulador",
+ "sim": "entrevista_gerente",
+ "etiqueta": "Simulador",
+ "titulo": "Simulador: calificar entrevista gerencial",
+ "puntos": 80,
+ "minutos": 5,
+ "intro": "La orientación a resultados pesa 30%. Observa cómo cambia el resultado al moverla.",
+ "retos": [
+  {
+   "pregunta": "Un candidato saca 4 en todas las competencias. ¿Cuál es su promedio ponderado?",
+   "respuesta": 4,
+   "explicacion": "Si todas valen 4, el promedio ponderado es 4.0."
+  },
+  {
+   "pregunta": "Liderazgo 5, Conflictos 4, Resultados 3, Talento 4, Servicio 4, Presión 4. ¿Promedio ponderado?",
+   "respuesta": 3.95,
+   "tolerancia": 0.011,
+   "explicacion": "1.25 + 0.60 + 0.90 + 0.40 + 0.40 + 0.40 = 3.95."
+  },
+  {
+   "pregunta": "Con 3.95, ¿qué recomendación corresponde?",
+   "opciones": [
+    "Altamente recomendado",
+    "Recomendado",
+    "Recomendado con reservas",
+    "No recomendado"
+   ],
+   "respuesta": 2,
+   "explicacion": "3.95 es menor a 4.0, así que queda como recomendado con reservas, con plan de capacitación."
+  }
+ ]
+}

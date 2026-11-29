@@ -1,0 +1,136 @@
+{
+ "id": "M3-07",
+ "modulo": "Módulo 3 · Integración y retención",
+ "tipo": "examen",
+ "etiqueta": "Examen",
+ "titulo": "Examen Módulo 3: Integración y retención",
+ "puntos": 150,
+ "minutos": 10,
+ "aprobatorio": 80,
+ "intentos": 3,
+ "n": 10,
+ "retro": "final",
+ "intro": "10 preguntas aleatorias. Necesitas 80%.",
+ "banco": [
+  {
+   "pregunta": "¿Cómo se calcula la rotación rolling de 12 meses?",
+   "opciones": [
+    "Bajas de los últimos 12 meses ÷ plantilla ideal",
+    "Bajas del mes ÷ plantilla",
+    "Altas ÷ bajas",
+    "Bajas del año calendario ÷ 12"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Plantilla ideal 7 y 10 bajas en 12 meses. ¿Rotación?",
+   "opciones": [
+    "142.86%",
+    "142.57%",
+    "70%",
+    "10%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué se hace en el día 15 de la ruta de acompañamiento?",
+   "opciones": [
+    "Revisar el Green Passport y confirmar dominio de la estación",
+    "Dar la bienvenida",
+    "Firmar el contrato",
+    "Pagar el bono de referidos"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuánto dura el ritual diario de escucha la primera semana?",
+   "opciones": [
+    "5 minutos",
+    "30 minutos",
+    "1 hora",
+    "No hay ritual"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué NO se debe hacer el primer día?",
+   "opciones": [
+    "Asignarle lavado de loza y/o baños",
+    "Presentarlo al equipo",
+    "Asignarle entrenador",
+    "Hacer un recorrido por la unidad"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuál es la meta de rotación menor a 30 días?",
+   "opciones": [
+    "Menos de 10%",
+    "Menos de 50%",
+    "0%",
+    "Menos de 30%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La corrección al colaborador debe ser…",
+   "opciones": [
+    "Respetuosa y en privado",
+    "Frente al equipo para que aprendan todos",
+    "Frente al cliente",
+    "Por escrito siempre"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuál frase genera compromiso?",
+   "opciones": [
+    "\"Todos aprendimos desde cero.\"",
+    "\"Ya deberías saberlo.\"",
+    "\"Hazle como puedas.\"",
+    "\"No tengo tiempo.\""
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué se busca en la conversación del día 30?",
+   "opciones": [
+    "Reconocer logros y generar un compromiso de permanencia mutuo",
+    "Despedirlo si no domina todo",
+    "Darle su primera sanción",
+    "Cambiarlo de sucursal"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Según la guía, ¿qué define si un colaborador se queda o se va?",
+   "opciones": [
+    "El liderazgo del gerente",
+    "El sueldo únicamente",
+    "La sucursal",
+    "El horario"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué meta tiene el indicador \"entrenador asignado\"?",
+   "opciones": [
+    "100%",
+    "90%",
+    "50%",
+    "No tiene meta"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "El rolling de 12 meses sube o baja según…",
+   "opciones": [
+    "Las bajas que entran y salen de la ventana de 12 meses",
+    "Las ventas",
+    "Las altas del mes",
+    "El número de sucursales"
+   ],
+   "correcta": 0
+  }
+ ]
+}

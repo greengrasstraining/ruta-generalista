@@ -1,0 +1,35 @@
+{
+ "id": "M7-07",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q01",
+ "puntos": 30,
+ "minutos": 38,
+ "src": "M7-Q01.m4a",
+ "intro": "\"Sé lo que se espera de mí en el trabajo\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "Sé lo que se espera de mí en el trabajo",
+    "En mi trabajo tengo cada día la oportunidad de hacer lo que mejor sé hacer",
+    "Hay alguien en mi trabajo que estimula mi desarrollo personal y profesional"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "¿Qué cambia al pasar de 50% a 80% de personas totalmente de acuerdo con la Q01?",
+   "opciones": [
+    "+10% de productividad y −22% de rotación",
+    "+50% de ventas",
+    "−80% de ausentismo",
+    "Ningún efecto medible"
+   ],
+   "correcta": 0,
+   "explicacion": "Solo 1 de cada 2 personas responde con un 5. Subir de 50% a 80% da +10% de productividad, −22% de rotación y −29% de incidentes.",
+   "t": 2101
+  }
+ ]
+}

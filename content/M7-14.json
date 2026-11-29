@@ -1,0 +1,35 @@
+{
+ "id": "M7-14",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q09",
+ "puntos": 30,
+ "minutos": 27,
+ "src": "M7-Q09.m4a",
+ "intro": "\"Mis compañeros están comprometidos a hacer un trabajo de calidad\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "Mis compañeros están comprometidos a hacer un trabajo de calidad",
+    "Este último año he tenido oportunidades de aprender y crecer personal y profesionalmente en el trabajo",
+    "En mi trabajo tengo cada día la oportunidad de hacer lo que mejor sé hacer"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "¿Qué molesta 6 veces más según el episodio?",
+   "opciones": [
+    "Un compañero capaz que no se esfuerza",
+    "Un compañero que se esfuerza con poca capacidad",
+    "Un jefe exigente",
+    "Un cliente difícil"
+   ],
+   "correcta": 0,
+   "explicacion": "A la gente le molesta 6 veces más un compañero capaz que no se esfuerza que uno que se esfuerza con menos capacidad. Mejorarla da +12% de rentabilidad.",
+   "t": 1458
+  }
+ ]
+}

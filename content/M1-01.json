@@ -1,0 +1,24 @@
+{
+ "id": "M1-01",
+ "modulo": "Módulo 1 · Cultura Green Grass",
+ "tipo": "video",
+ "etiqueta": "Video",
+ "titulo": "Bienvenida a la Ruta del Generalista",
+ "puntos": 40,
+ "minutos": 3,
+ "src": "M1-01-bienvenida.mp4",
+ "intro": "Conoce cómo funciona tu ruta, qué vas a aprender y cómo ganar puntos e insignias.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué necesitas para desbloquear el siguiente módulo de la ruta?",
+   "opciones": [
+    "Aprobar el examen del módulo actual",
+    "Ver solo el primer video",
+    "Pedir autorización a tu gerente"
+   ],
+   "correcta": 0,
+   "explicacion": "Cada módulo se desbloquea al aprobar el examen del anterior.",
+   "t": 130
+  }
+ ]
+}

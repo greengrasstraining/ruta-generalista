@@ -1,0 +1,937 @@
+{
+ "id": "M8-03",
+ "modulo": "Módulo 8 · Certificación final",
+ "tipo": "examen",
+ "etiqueta": "Examen final",
+ "titulo": "Examen final de certificación",
+ "puntos": 300,
+ "minutos": 30,
+ "aprobatorio": 85,
+ "intentos": 2,
+ "n": 30,
+ "retro": "final",
+ "tiempoMin": 40,
+ "intro": "30 preguntas aleatorias de todos los módulos. Tienes 40 minutos y 2 intentos. Necesitas 85% para certificarte.",
+ "banco": [
+  {
+   "pregunta": "¿Cuál es el documento oficial de cultura de Green Grass?",
+   "opciones": [
+    "El Manual de Cultura",
+    "El Reglamento Interno",
+    "El Código de Conducta anterior",
+    "La Guía de Desarrollo"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuáles son los 7 valores oficiales?",
+   "opciones": [
+    "Innovación, Ownership, Colaboración, Conexión, Integridad, Felicidad y Pasión",
+    "Responsabilidad, Frescura, Felicidad, Integridad y Pasión",
+    "Honestidad, Lealtad, Ética, Integridad, Responsabilidad, Respeto y Servicio",
+    "Calidad, Servicio, Limpieza, Frescura, Rapidez, Pasión y Orden"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántas sucursales Fast Food tiene Green Grass?",
+   "opciones": [
+    "29",
+    "28",
+    "6",
+    "34"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿En qué año nació el comisariato?",
+   "opciones": [
+    "2015",
+    "2007",
+    "2017",
+    "2020"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué valor describe \"hacemos siempre lo correcto aun cuando nadie nos esté viendo\"?",
+   "opciones": [
+    "Integridad",
+    "Ownership",
+    "Conexión",
+    "Pasión"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué describe la filosofía de Green Grass?",
+   "opciones": [
+    "El ánimo con el que hacemos las cosas: el \"cómo\"",
+    "Lo que buscamos a largo plazo",
+    "Las sanciones por incumplir",
+    "Las prestaciones del colaborador"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "\"Saluda a los clientes en cuanto entren haciendo contacto visual\" corresponde a la forma de ser…",
+   "opciones": [
+    "Sé cálido",
+    "Comprométete",
+    "Sé considerado",
+    "Aprende, comparte y diviértete"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué principio del decálogo dice \"la limpieza empieza contigo\"?",
+   "opciones": [
+    "Fluye en el orden",
+    "Somos uno",
+    "Enfócate",
+    "Vibra bonito"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Al abrir turno, el modelo a seguir es…",
+   "opciones": [
+    "Llegar 15 minutos antes con estación limpia y lista",
+    "Llegar justo a la hora",
+    "Preparar conforme llegan clientes",
+    "Esperar instrucciones del gerente"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué valor se vive al cubrir la barra mientras un compañero toma su comida?",
+   "opciones": [
+    "Colaboración",
+    "Innovación",
+    "Integridad",
+    "Conexión"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Según la misión, Green Grass busca ser una marca referente en…",
+   "opciones": [
+    "Gastronomía y alimentación consciente",
+    "Comida rápida de bajo costo",
+    "Ensaladas gourmet internacionales",
+    "Entrega a domicilio"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿En qué año abrió la primera tienda Casual Dining?",
+   "opciones": [
+    "2020",
+    "2011",
+    "2017",
+    "2007"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Cuando un documento de RH contradice al Manual de Cultura, ¿qué aplica?",
+   "opciones": [
+    "Lo que diga el Manual de Cultura",
+    "Lo que diga el documento más reciente",
+    "Lo que decida el gerente",
+    "Ninguno de los dos"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "\"Lo que dices es lo que haces\" es el principio…",
+   "opciones": [
+    "Sé auténtico",
+    "Conecta",
+    "Vibra tu propósito",
+    "Level Up"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿A cuántos meses se proyectan las necesidades de personal?",
+   "opciones": [
+    "2 meses",
+    "6 meses",
+    "1 semana",
+    "12 meses"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuánto es el bono de referidos y cuándo se paga?",
+   "opciones": [
+    "$1,000 cuando el referido cumple 30 días laborados",
+    "$500 al contratarse",
+    "$1,000 al contratarse",
+    "$500 a los 30 días"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuánto debe durar el prefiltro?",
+   "opciones": [
+    "No más de 3 minutos",
+    "15 minutos",
+    "45 minutos",
+    "Una hora"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué identificador es el principal para detectar un reingreso?",
+   "opciones": [
+    "La CURP",
+    "El teléfono",
+    "El correo",
+    "El nombre"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Quién vuelve a validar el historial antes de generar el alta?",
+   "opciones": [
+    "Coordinación de Nóminas",
+    "El Gerente de Sucursal",
+    "El Supervisor de Zona",
+    "El candidato"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué significa la \"A\" en STAR?",
+   "opciones": [
+    "Acción: qué hizo el candidato",
+    "Actitud",
+    "Aprendizaje",
+    "Aptitud"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿En qué tiempo verbal se hacen las preguntas STAR?",
+   "opciones": [
+    "En pasado",
+    "En futuro",
+    "En condicional (\"¿qué harías?\")",
+    "Da igual"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "En la entrevista de Salads, ¿qué puntaje es \"contratable\"?",
+   "opciones": [
+    "22 a 27",
+    "17 a 21",
+    "16 o menos",
+    "27 exacto"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué competencia pesa más en la entrevista gerencial?",
+   "opciones": [
+    "Orientación a resultados (30%)",
+    "Liderazgo (25%)",
+    "Servicio (10%)",
+    "Manejo de presión (10%)"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Si dudas de la veracidad de lo que dice un candidato, ¿qué técnica usas?",
+   "opciones": [
+    "Hacer zoom con preguntas específicas: tienda, fecha, jefe, indicadores",
+    "Pedirle que lo jure",
+    "Descartarlo de inmediato",
+    "Preguntarle qué haría"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿A quién reporta un Coordinador de Delivery?",
+   "opciones": [
+    "Al Gerente de Sucursal",
+    "Al Supervisor de Zona",
+    "Al Entrenador",
+    "Al Director General"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un excolaborador con excelente desempeño quiere volver. ¿Qué aplica?",
+   "opciones": [
+    "No puede ser recontratado en ninguna razón social del grupo",
+    "Puede volver si salió en buenos términos",
+    "Puede volver después de un año",
+    "Puede volver por otra razón social"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Una competencia se compone de…",
+   "opciones": [
+    "Saber, querer y poder hacer",
+    "Edad, experiencia y escolaridad",
+    "Sueldo, horario y distancia",
+    "Solo conocimientos"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un promedio ponderado gerencial de 3.2 significa…",
+   "opciones": [
+    "Considerar solo si el mercado es limitado y hay plan de desarrollo",
+    "Altamente recomendado",
+    "Recomendado",
+    "No recomendado"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cómo se calcula la rotación rolling de 12 meses?",
+   "opciones": [
+    "Bajas de los últimos 12 meses ÷ plantilla ideal",
+    "Bajas del mes ÷ plantilla",
+    "Altas ÷ bajas",
+    "Bajas del año calendario ÷ 12"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Plantilla ideal 7 y 10 bajas en 12 meses. ¿Rotación?",
+   "opciones": [
+    "142.86%",
+    "142.57%",
+    "70%",
+    "10%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué se hace en el día 15 de la ruta de acompañamiento?",
+   "opciones": [
+    "Revisar el Green Passport y confirmar dominio de la estación",
+    "Dar la bienvenida",
+    "Firmar el contrato",
+    "Pagar el bono de referidos"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuánto dura el ritual diario de escucha la primera semana?",
+   "opciones": [
+    "5 minutos",
+    "30 minutos",
+    "1 hora",
+    "No hay ritual"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué NO se debe hacer el primer día?",
+   "opciones": [
+    "Asignarle lavado de loza y/o baños",
+    "Presentarlo al equipo",
+    "Asignarle entrenador",
+    "Hacer un recorrido por la unidad"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuál es la meta de rotación menor a 30 días?",
+   "opciones": [
+    "Menos de 10%",
+    "Menos de 50%",
+    "0%",
+    "Menos de 30%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La corrección al colaborador debe ser…",
+   "opciones": [
+    "Respetuosa y en privado",
+    "Frente al equipo para que aprendan todos",
+    "Frente al cliente",
+    "Por escrito siempre"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuál frase genera compromiso?",
+   "opciones": [
+    "\"Todos aprendimos desde cero.\"",
+    "\"Ya deberías saberlo.\"",
+    "\"Hazle como puedas.\"",
+    "\"No tengo tiempo.\""
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué se busca en la conversación del día 30?",
+   "opciones": [
+    "Reconocer logros y generar un compromiso de permanencia mutuo",
+    "Despedirlo si no domina todo",
+    "Darle su primera sanción",
+    "Cambiarlo de sucursal"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Según la guía, ¿qué define si un colaborador se queda o se va?",
+   "opciones": [
+    "El liderazgo del gerente",
+    "El sueldo únicamente",
+    "La sucursal",
+    "El horario"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué meta tiene el indicador \"entrenador asignado\"?",
+   "opciones": [
+    "100%",
+    "90%",
+    "50%",
+    "No tiene meta"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "El rolling de 12 meses sube o baja según…",
+   "opciones": [
+    "Las bajas que entran y salen de la ventana de 12 meses",
+    "Las ventas",
+    "Las altas del mes",
+    "El número de sucursales"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuál es la escala oficial de disciplina progresiva?",
+   "opciones": [
+    "Amonestación verbal, reporte de hechos, acta administrativa, rescisión",
+    "Retroalimentación, amonestación escrita, acta, suspensión, rescisión",
+    "Amonestación verbal con reporte, acta, rescisión",
+    "Acta, suspensión, rescisión"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántos minutos de tolerancia hay para la entrada?",
+   "opciones": [
+    "10",
+    "5",
+    "15",
+    "0"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántos retardos equivalen a una falta?",
+   "opciones": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué medidas requieren autorización del Supervisor de Zona en tiendas?",
+   "opciones": [
+    "Acta administrativa y rescisión",
+    "Todas",
+    "Solo la amonestación verbal",
+    "Ninguna"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuándo debe iniciarse el proceso de disciplina?",
+   "opciones": [
+    "El mismo día o máximo 3 días después de conocer la falta",
+    "Dentro del mes",
+    "Al acumular 3 faltas",
+    "Cuando lo decida RH"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Quién lleva el seguimiento del programa de disciplina progresiva?",
+   "opciones": [
+    "El Generalista de Recursos Humanos",
+    "El Supervisor de Zona",
+    "El Director General",
+    "El Entrenador"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué está prohibido respecto a familiares?",
+   "opciones": [
+    "Que familiares en 1er y 2º grado trabajen en la misma unidad",
+    "Que trabajen en la empresa",
+    "Que se refieran entre ellos",
+    "Nada, está permitido"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un colaborador se niega a firmar un reporte de hechos. ¿Qué procede?",
+   "opciones": [
+    "Firman los testigos y se le cita en oficinas con el generalista",
+    "Se le da de baja",
+    "Se rompe el documento",
+    "Se le suspende"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Robar producto la primera vez corresponde a…",
+   "opciones": [
+    "Rescisión (falta grave Art. 47)",
+    "Amonestación verbal",
+    "Reporte de hechos",
+    "Acta administrativa"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué uniforme corresponde a un Salad?",
+   "opciones": [
+    "Playera negra lisa sin logos, mandil verde, gorra, pantalón negro de vestir y zapatos antiderrapantes",
+    "Playera negra con logo y jeans negros",
+    "Camisa gris con cuello",
+    "Filipina blanca"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Dónde se reportan faltas al Código de Conducta?",
+   "opciones": [
+    "Línea Greener",
+    "Línea Green",
+    "Recepción",
+    "Redes sociales"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Una amonestación verbal…",
+   "opciones": [
+    "Se registra en el formulario para documentar la reincidencia",
+    "No se registra en ningún lado",
+    "Requiere autorización del Supervisor",
+    "Se firma ante notario"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Si la medida solicitada por el gerente no corresponde a la Matriz, el generalista…",
+   "opciones": [
+    "La ajusta y lo justifica con el solicitante",
+    "La aplica tal cual",
+    "Cancela todo el proceso",
+    "La envía al Director General"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Usar el celular en la barra durante la operación incumple la cláusula sobre…",
+   "opciones": [
+    "Uso de teléfono celular y dispositivos",
+    "Lugar de trabajo",
+    "Datos personales",
+    "Alimentos del personal"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántos días de vacaciones corresponden al cumplir 4 años?",
+   "opciones": [
+    "18",
+    "16",
+    "20",
+    "14"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántos días continuos mínimos de vacaciones marca la LFT?",
+   "opciones": [
+    "12",
+    "6",
+    "10",
+    "20"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿En qué plazo deben concederse las vacaciones?",
+   "opciones": [
+    "6 meses después del aniversario",
+    "12 meses después",
+    "1 mes después",
+    "No hay plazo"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué pasa con los días de vacaciones no programados a tiempo?",
+   "opciones": [
+    "No se pierden: se programan de inmediato",
+    "Se pierden",
+    "Se pagan en dinero",
+    "Pasan al siguiente año sin límite"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Se pueden pagar las vacaciones en dinero mientras sigue la relación laboral?",
+   "opciones": [
+    "No",
+    "Sí, si el colaborador lo pide",
+    "Sí, en diciembre",
+    "Solo la mitad"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un colaborador con IMSS se ausenta por enfermedad. ¿Qué justifica su falta?",
+   "opciones": [
+    "Incapacidad del IMSS",
+    "Receta de médico particular",
+    "Ticket de farmacia",
+    "Su palabra"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuándo se acepta un justificante de médico particular?",
+   "opciones": [
+    "Solo si el colaborador aún no cuenta con servicio médico del IMSS",
+    "Siempre que tenga cédula",
+    "Si el gerente lo aprueba",
+    "Nunca"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué dato es indispensable en un justificante particular?",
+   "opciones": [
+    "La cédula profesional del médico",
+    "El costo de la consulta",
+    "La foto del paciente",
+    "El sello de la farmacia"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿En cuánto tiempo debe enviarse el justificante?",
+   "opciones": [
+    "24 horas",
+    "72 horas",
+    "1 semana",
+    "Al regresar de vacaciones"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántos días con goce de sueldo hay por defunción de un familiar directo?",
+   "opciones": [
+    "5",
+    "3",
+    "1",
+    "10"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Health Day equivale a…",
+   "opciones": [
+    "1 día por cita médica, estudios o tema de salud",
+    "½ día para trámites",
+    "1 día en tu cumpleaños",
+    "3 días por enfermedad"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Si un colaborador se incapacita por el IMSS durante sus vacaciones…",
+   "opciones": [
+    "Esos días no cuentan como vacaciones",
+    "Pierde sus vacaciones",
+    "Se le descuentan",
+    "No pasa nada"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La prima vacacional es de al menos…",
+   "opciones": [
+    "25%",
+    "10%",
+    "50%",
+    "15%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Con 3 ausencias por enfermedad en 90 días…",
+   "opciones": [
+    "RH revisa el caso",
+    "Se rechazan los justificantes",
+    "Se rescinde el contrato",
+    "Se aplica un acta"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuáles son las tres piezas del crecimiento?",
+   "opciones": [
+    "Certificación de roles, evaluación de desempeño y evaluación de potencial",
+    "Antigüedad, edad y sueldo",
+    "Ventas, costo y merma",
+    "Cursos, libros y videos"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuáles son los tres niveles de dominio?",
+   "opciones": [
+    "Aprendizaje, Apropiación y Asesoramiento",
+    "Básico, intermedio y avanzado",
+    "Junior, senior y master",
+    "Bajo, medio y alto"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué nivel abre la puerta a la promoción?",
+   "opciones": [
+    "Asesoramiento",
+    "Aprendizaje",
+    "Apropiación",
+    "Ninguno"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuándo hace el colaborador su autoevaluación?",
+   "opciones": [
+    "Una semana antes de la conversación",
+    "Durante la conversación",
+    "Un mes después",
+    "No la hace"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué porcentaje del PID corresponde a la experiencia práctica?",
+   "opciones": [
+    "70%",
+    "20%",
+    "10%",
+    "50%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Coaching y mentoría corresponden al…",
+   "opciones": [
+    "20% social",
+    "70% experiencia",
+    "10% formal",
+    "100%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántas competencias se eligen para el PID trimestral?",
+   "opciones": [
+    "3",
+    "1",
+    "5",
+    "10"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Por cuánto tiempo se da seguimiento a los acuerdos del PID?",
+   "opciones": [
+    "3 meses",
+    "1 semana",
+    "1 año",
+    "6 meses"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un colaborador con menos de 3 meses en el rol en el cuadrante de plan de mejora…",
+   "opciones": [
+    "Es normal: forma parte de su curva de aprendizaje",
+    "Debe salir de la empresa",
+    "Debe recibir un acta",
+    "Debe ser promovido"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué significa \"listo en 3 meses (foco en liderazgo)\"?",
+   "opciones": [
+    "Debe trabajar su capacidad de inspirar y motivar antes de más responsabilidad",
+    "Puede ascender hoy",
+    "Necesita un plan de mejora",
+    "Debe cambiar de sucursal"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La evaluación definitiva de desempeño se define…",
+   "opciones": [
+    "De común acuerdo entre colaborador y jefe",
+    "Solo por el jefe",
+    "Solo por RH",
+    "Por sorteo"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Los tres elementos del potencial son…",
+   "opciones": [
+    "Aspiraciones, adaptabilidad y consistencia en el desempeño",
+    "Edad, antigüedad y escolaridad",
+    "Puntualidad, uniforme y actitud",
+    "Ventas, ticket y NPS"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué porcentaje de personas en el mundo está comprometido según Gallup?",
+   "opciones": [
+    "21%",
+    "70%",
+    "50%",
+    "5%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuáles preguntas forman la base de la pirámide?",
+   "opciones": [
+    "Q01 y Q02",
+    "Q11 y Q12",
+    "Q07 y Q10",
+    "Q03 y Q06"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "\"Sé lo que se espera de mí en el trabajo\" es la…",
+   "opciones": [
+    "Q01",
+    "Q04",
+    "Q11",
+    "Q08"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La Q04 se refiere al reconocimiento recibido en…",
+   "opciones": [
+    "La última semana",
+    "El último año",
+    "Los últimos 6 meses",
+    "El último mes"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué pregunta mide el progreso en los últimos 6 meses?",
+   "opciones": [
+    "Q11",
+    "Q12",
+    "Q06",
+    "Q01"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Según el episodio Q06, desarrollo es…",
+   "opciones": [
+    "Encontrar funciones y proyectos que aprovechen los talentos de la persona",
+    "Lo mismo que un ascenso",
+    "Solo tomar cursos",
+    "Subir el sueldo"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué recomienda Gallup sobre hablar de sueldo y progreso?",
+   "opciones": [
+    "Tenerlas en conversaciones separadas",
+    "Hablarlas juntas",
+    "No hablar de progreso",
+    "Hablar solo de sueldo"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La necesidad emocional de la Q12 es…",
+   "opciones": [
+    "\"Desafíame\"",
+    "\"Enfócame\"",
+    "\"Interésate en mí\"",
+    "\"Conóceme\""
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Quien tiene un mejor amigo en el trabajo tiene… más probabilidad de estar comprometido",
+   "opciones": [
+    "7 veces",
+    "2 veces",
+    "3 veces",
+    "Igual"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La herramienta central para mover el compromiso es…",
+   "opciones": [
+    "Tener conversaciones significativas en las reuniones que ya existen",
+    "Hacer más reuniones",
+    "Subir sueldos",
+    "Hacer encuestas anuales"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué pregunta habla de la misión o propósito de la empresa?",
+   "opciones": [
+    "Q08",
+    "Q03",
+    "Q09",
+    "Q02"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un reconocimiento efectivo es…",
+   "opciones": [
+    "Auténtico, significativo y motivador",
+    "Mensual y general",
+    "Siempre en dinero",
+    "Solo público"
+   ],
+   "correcta": 0
+  }
+ ]
+}

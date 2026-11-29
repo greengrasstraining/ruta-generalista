@@ -1,0 +1,54 @@
+{
+ "id": "M4-04",
+ "modulo": "Módulo 4 · Normas y disciplina",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Disciplina progresiva: escala y procedimiento",
+ "puntos": 50,
+ "minutos": 8,
+ "intro": "La escala oficial del Manual de Cultura y tu papel en cada paso.",
+ "tarjetas": [
+  {
+   "titulo": "La escala oficial",
+   "html": "<table><tr><th>Reincidencia</th><th>Medida</th></tr><tr><td>1ª vez</td><td>Amonestación verbal</td></tr><tr><td>2ª vez</td><td>Reporte de hechos</td></tr><tr><td>3ª vez</td><td>Acta administrativa</td></tr><tr><td>4ª vez</td><td>Rescisión de la relación laboral</td></tr></table><div class=\"clave\">Las faltas graves del artículo 47 de la LFT (robo, drogas o alcohol, agresión, acoso, daño con dolo, producto en mal estado a propósito) no siguen la escala: pueden ser rescisión desde la primera vez.</div>"
+  },
+  {
+   "titulo": "Quién autoriza qué",
+   "html": "<table><tr><th>Medida</th><th>¿Quién la solicita o autoriza?</th></tr><tr><td>Amonestación verbal y reporte de hechos</td><td>El Gerente de Sucursal o jefe de área, sin autorización adicional</td></tr><tr><td>Acta administrativa y rescisión</td><td>Requieren autorización del <b>Supervisor de Zona</b> (en tiendas). En comisariato y oficinas no se requiere autorización adicional.</td></tr></table><p>La amonestación verbal también se registra en el formulario para que quede constancia de la reincidencia.</p>"
+  },
+  {
+   "titulo": "Tiempos y principios",
+   "html": "<ul><li>Se inicia <b>el mismo día</b> de la falta o, a más tardar, <b>3 días</b> después de conocerla.</li><li>Siempre con enfoque <b>positivo y respetuoso</b>, sin atentar contra la dignidad.</li><li>Confidencialidad: solo participan las personas del procedimiento.</li><li>El seguimiento del programa lo lleva el <b>Generalista de RH</b>.</li></ul>"
+  },
+  {
+   "pregunta": "El gerente detectó una falta hace 5 días y apenas quiere iniciar el proceso. ¿Qué indica la política?",
+   "opciones": [
+    "Debía iniciarse el mismo día o a más tardar 3 días después de conocer la falta",
+    "No hay límite de tiempo",
+    "Tiene hasta 30 días",
+    "Debe esperar a que se repita"
+   ],
+   "correcta": 0,
+   "explicacion": "Política 11: mismo día o máximo 3 días después de tener conocimiento."
+  },
+  {
+   "titulo": "Tu papel como generalista",
+   "html": "<ol><li>Recibes la <b>Solicitud de Disciplina Progresiva</b> (formulario).</li><li>Validas que los hechos correspondan a un tema de la <b>Matriz de Sanciones</b>; si falta información, llamas al solicitante.</li><li>Validas que la medida corresponda a la escala y a la <b>reincidencia documentada</b>; si no, la ajustas y lo justificas.</li><li>Verificas si requiere autorización del Supervisor de Zona.</li><li>Generas el documento (reporte o acta) en PDF y lo envías al solicitante.</li><li>Recibes el documento firmado y lo archivas en el expediente.</li></ol>"
+  },
+  {
+   "titulo": "La sesión con el colaborador",
+   "html": "<ul><li>En un lugar privado, con un testigo de hechos.</li><li>Enfoque positivo: interés genuino en que corrija su conducta.</li><li>Si está de acuerdo, firma. En un acta, si no está de acuerdo, puede escribir su versión y firmar.</li><li>Si no firma, firman los testigos y se le cita en oficinas con el generalista para explicar la decisión.</li><li>El solicitante da seguimiento a su conducta.</li></ul>"
+  },
+  {
+   "pregunta": "Un gerente solicita un acta administrativa para un colaborador de su tienda. ¿Qué necesitas antes de generarla?",
+   "opciones": [
+    "La autorización del Supervisor de Zona",
+    "Nada, el gerente puede solicitarla solo",
+    "La firma del colaborador",
+    "La autorización del Director General"
+   ],
+   "correcta": 0,
+   "explicacion": "Actas y rescisiones en tiendas requieren autorización del Supervisor de Zona."
+  }
+ ]
+}

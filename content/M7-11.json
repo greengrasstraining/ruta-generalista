@@ -1,0 +1,35 @@
+{
+ "id": "M7-11",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q05",
+ "puntos": 30,
+ "minutos": 36,
+ "src": "M7-Q05.m4a",
+ "intro": "\"Mi jefe, supervisor o alguna otra persona en el trabajo demuestra interés en mí como persona\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "Mi jefe, supervisor o alguna otra persona en el trabajo demuestra interés en mí como persona",
+    "La misión o propósito de la empresa hace que sienta que mi trabajo es importante",
+    "Durante los últimos 6 meses alguien en el trabajo me ha hablado sobre mi progreso"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "Según el episodio, la gente no deja empresas, deja…",
+   "opciones": [
+    "Jefes",
+    "Sueldos",
+    "Horarios",
+    "Ciudades"
+   ],
+   "correcta": 0,
+   "explicacion": "Solo 40% está de acuerdo. Llegar a 8 de cada 10 da −41% de ausentismo y −46% de incidentes de seguridad.",
+   "t": 2002
+  }
+ ]
+}

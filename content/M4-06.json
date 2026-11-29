@@ -1,0 +1,56 @@
+{
+ "id": "M4-06",
+ "modulo": "Módulo 4 · Normas y disciplina",
+ "tipo": "clasificar",
+ "etiqueta": "Actividad",
+ "titulo": "¿Escala progresiva o falta grave?",
+ "puntos": 60,
+ "minutos": 4,
+ "intro": "Decide si la conducta sigue la escala o puede ser rescisión desde la primera vez.",
+ "categorias": [
+  "Escala progresiva",
+  "Falta grave (Art. 47)"
+ ],
+ "items": [
+  {
+   "t": "Llegar más de 10 minutos tarde",
+   "c": "Escala progresiva"
+  },
+  {
+   "t": "Sacar producto de la tienda sin autorización",
+   "c": "Falta grave (Art. 47)"
+  },
+  {
+   "t": "No traer el uniforme completo",
+   "c": "Escala progresiva"
+  },
+  {
+   "t": "Presentarse bajo los efectos del alcohol",
+   "c": "Falta grave (Art. 47)"
+  },
+  {
+   "t": "Gritarle e insultar a un compañero",
+   "c": "Falta grave (Art. 47)"
+  },
+  {
+   "t": "No registrar su asistencia en Sesame",
+   "c": "Escala progresiva"
+  },
+  {
+   "t": "Aplicar descuentos no autorizados",
+   "c": "Falta grave (Art. 47)"
+  },
+  {
+   "t": "Recibir quejas de clientes por errores constantes",
+   "c": "Escala progresiva"
+  },
+  {
+   "t": "Servir a propósito producto en mal estado",
+   "c": "Falta grave (Art. 47)"
+  },
+  {
+   "t": "Omitir una indicación no grave del jefe directo",
+   "c": "Escala progresiva"
+  }
+ ]
+}

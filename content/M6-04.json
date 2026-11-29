@@ -1,0 +1,39 @@
+{
+ "id": "M6-04",
+ "modulo": "Módulo 6 · Desarrollo de talento",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Conversación de desempeño, 9-Box y PID",
+ "puntos": 50,
+ "minutos": 8,
+ "intro": "Las herramientas que vas a facilitar con los gerentes.",
+ "tarjetas": [
+  {
+   "titulo": "Ciclo de la conversación de desempeño",
+   "html": "<ol><li><b>Objetivos:</b> prioridades y expectativas del rol.</li><li><b>Ejecución.</b></li><li><b>Reflexión:</b> autoevaluación (Aprendizaje, Apropiación o Asesoramiento).</li><li><b>Conversación:</b> uno a uno; evaluación definitiva de común acuerdo.</li><li><b>Plan de desarrollo</b> con el modelo 70/20/10.</li></ol><p>Es un ciclo: cada conversación vuelve a empezar en objetivos.</p>"
+  },
+  {
+   "titulo": "Cómo se prepara el colaborador",
+   "html": "<ul><li><b>Prepara:</b> una semana antes hace su autoevaluación con ejemplos prácticos.</li><li><b>Conversa:</b> argumenta; en discrepancias escucha a su líder.</li><li><b>Documenta:</b> registra los acuerdos en el PID y les da seguimiento <b>3 meses</b>.</li></ul>"
+  },
+  {
+   "titulo": "Potencial y 9-Box",
+   "html": "<p>El potencial tiene tres elementos: <b>aspiraciones</b>, <b>adaptabilidad</b> y <b>consistencia en el desempeño</b>. Se cruza con el nivel de desempeño en una matriz de 9 celdas.</p><ul><li><b>Potencial listo ahora:</b> puede asumir un nuevo reto de inmediato.</li><li><b>Listo en 3 meses (foco en liderazgo):</b> debe trabajar su capacidad de inspirar y motivar; se le asignan retos fuera de su zona de confort.</li><li><b>Plan de mejora:</b> normal si tiene menos de 3 meses en el rol; con más de 3 meses, se arma un plan de mejora.</li></ul>"
+  },
+  {
+   "pregunta": "Un Greener tiene 5 meses en el rol y sigue en nivel Aprendizaje con potencial bajo. ¿Qué corresponde?",
+   "opciones": [
+    "Generar un plan de mejora",
+    "Promoverlo",
+    "Esperar otros 6 meses",
+    "Nada: es normal"
+   ],
+   "correcta": 0,
+   "explicacion": "Con menos de 3 meses es normal; con más, toca un plan de mejora."
+  },
+  {
+   "titulo": "Plan Individual de Desarrollo (PID)",
+   "html": "<p>Elige <b>3 competencias</b> del perfil de éxito para el siguiente trimestre y define actividades con el modelo <b>70/20/10</b>:</p><table><tr><th>%</th><th>Tipo</th><th>Ejemplos</th></tr><tr><td>70%</td><td>Experiencia</td><td>Proyectos y retos prácticos</td></tr><tr><td>20%</td><td>Social</td><td>Coaching, mentoría, retroalimentación</td></tr><tr><td>10%</td><td>Formal</td><td>Cursos, libros, certificaciones</td></tr></table>"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "M4-07",
+ "modulo": "Módulo 4 · Normas y disciplina",
+ "tipo": "simulador",
+ "sim": "sancion",
+ "etiqueta": "Simulador",
+ "titulo": "Simulador: ¿qué medida aplica?",
+ "puntos": 80,
+ "minutos": 6,
+ "matriz": [
+  [
+   "Faltas",
+   "Faltar al trabajo sin causa justificada, sin avisar con anticipación o sin la autorización por escrito de su jefe inmediato.",
+   "Art. 135 Fracc. II LFT",
+   "Documentos con los que se puede justificar la ausencia: incapacidad del IMSS (si el colaborador cuenta con servicio médico del IMSS); justificante de médico particular solo si aún no cuenta con IMSS; citatorios judiciales; actas de defunción o nacimiento de familiares en primer grado; constancia de urgencias u hospitalización; vacaciones programadas.",
+   "P"
+  ],
+  [
+   "No registrar asistencia",
+   "No cumplir con todas las disposiciones y procedimientos en materia de control diario de asistencia.",
+   "Art. 134 Fracc. I LFT",
+   "No registrar su asistencia diaria en Sesame.",
+   "P"
+  ],
+  [
+   "No reportar motivo de faltas",
+   "No dar aviso a su jefe inmediato de las causas que le impidan asistir a su trabajo.",
+   "Art. 134 Fracc. V LFT",
+   "No dar aviso de accidentes o enfermedades. En caso de fuerza mayor, pedir a los familiares que den el aviso correspondiente.",
+   "P"
+  ],
+  [
+   "Retardos",
+   "Llegar tarde a sus labores.",
+   "",
+   "Checar más de 10 minutos tarde conforme al horario semanal autorizado. Tres retardos equivalen a una falta.",
+   "P"
+  ],
+  [
+   "Falsear justificantes de asistencia",
+   "Justificar una asistencia mediante un documento alterado o no auténtico.",
+   "Art. 47 Fracc. II y 134 Fracc. IV LFT",
+   "Presentar justificantes médicos alterados, falsos o de otra persona.",
+   "P"
+  ],
+  [
+   "Desempeño laboral",
+   "Tener errores constantes, considerados no graves, en el desempeño de su trabajo por negligencia o falta de atención.",
+   "Art. 134 Fracc. IV LFT",
+   "Errores mínimos o que se pueden corregir a tiempo; no atender de inmediato las mesas a su cargo; faltantes de caja.",
+   "P"
+  ],
+  [
+   "Clientes",
+   "Tener quejas por parte de los clientes.",
+   "Art. 134 Fracc. IV LFT",
+   "Quejas por errores constantes, omisiones o negligencia.",
+   "P"
+  ],
+  [
+   "Desacato",
+   "Omitir o contravenir una indicación de su jefe directo que no sea grave.",
+   "Art. 134 Fracc. I LFT",
+   "Omitir o contravenir una indicación de su jefe directo.",
+   "P"
+  ],
+  [
+   "Uniforme",
+   "Presentarse a laborar incumpliendo el Dress Code autorizado y/o sin cuidar la limpieza de su persona y su uniforme.",
+   "Art. 134 Fracc. I y II LFT",
+   "No traer el uniforme completo y/o limpio; no respetar el Dress Code de Green Grass.",
+   "P"
+  ],
+  [
+   "Producto (descuido)",
+   "Brindar al cliente producto en malas condiciones o sin la calidad establecida por descuido o error involuntario, que genere un reclamo por cualquiera de los medios de comunicación de Green Grass.",
+   "",
+   "Servir fuera de gramaje, producto mal armado o con presentación incorrecta.",
+   "P"
+  ],
+  [
+   "Producto (doloso)",
+   "Brindar al cliente producto en malas condiciones de manera intencional.",
+   "",
+   "Servir intencionalmente producto caduco o en mal estado.",
+   "R"
+  ],
+  [
+   "Uso incorrecto de equipo y herramientas",
+   "Dañar con dolo o negligencia los implementos, herramientas, equipo y útiles de trabajo y, en general, cualquier acto que signifique deterioro de la propiedad de la empresa.",
+   "Art. 47 Fracc. V y VI LFT",
+   "No operar las herramientas y/o el equipo conforme a la capacitación e instrucciones del fabricante; rayar o dibujar en los baños de las instalaciones.",
+   "R"
+  ],
+  [
+   "Alcohol / Drogas",
+   "Presentarse a laborar en estado de embriaguez o bajo los efectos de cualquier narcótico, droga o enervante, así como consumirlos en las instalaciones de Green Grass.",
+   "Art. 135 Fracc. IV y V, Art. 47 Fracc. XIII LFT",
+   "Distinguir el estado de embriaguez del aliento alcohólico y reportar al Gerente de Sucursal de inmediato.",
+   "R"
+  ],
+  [
+   "Agresión",
+   "Agredir a un colaborador física o verbalmente.",
+   "Art. 132 Fracc. VI LFT",
+   "Gritar a los colaboradores, hablarles con groserías o palabras altisonantes, maltratarlos físicamente.",
+   "R"
+  ],
+  [
+   "Actos inmorales",
+   "Cometer actos inmorales o de hostigamiento y/o acoso sexual contra cualquier persona dentro de las instalaciones o el lugar de trabajo.",
+   "Art. 133 Fracc. XII y Art. 47 Fracc. VIII LFT; Art. 11 y 13 LGAMVLV",
+   "Abusar de la posición jerárquica; actos sexuales dentro de la empresa; actos que dañen la autoestima, salud, integridad, libertad y seguridad de otra persona.",
+   "R"
+  ],
+  [
+   "Robo",
+   "Incurrir, durante sus labores, en faltas de probidad u honradez.",
+   "Art. 47 Fracc. II LFT",
+   "Robo o fraude; aplicar descuentos no autorizados; alterar las carpetas de propinas; sacar herramientas o producto de la tienda.",
+   "R"
+  ]
+ ],
+ "intro": "Consulta la Matriz de Sanciones oficial y resuelve los retos.",
+ "retos": [
+  {
+   "pregunta": "Segunda vez documentada que un colaborador no trae el uniforme completo. ¿Medida?",
+   "opciones": [
+    "Amonestación verbal",
+    "Reporte de hechos",
+    "Acta administrativa",
+    "Rescisión"
+   ],
+   "respuesta": 1
+  },
+  {
+   "pregunta": "Primera vez que un colaborador presenta un justificante médico alterado. Según el Manual de Cultura, ¿medida?",
+   "opciones": [
+    "Amonestación verbal",
+    "Reporte de hechos",
+    "Acta administrativa",
+    "Rescisión"
+   ],
+   "respuesta": 0,
+   "explicacion": "El Manual de Cultura incluye \"falsear justificante\" en la escala progresiva."
+  },
+  {
+   "pregunta": "Primera vez que un colaborador saca producto de la tienda. ¿Medida?",
+   "opciones": [
+    "Amonestación verbal",
+    "Reporte de hechos",
+    "Acta administrativa",
+    "Rescisión"
+   ],
+   "respuesta": 3,
+   "explicacion": "Robo y faltas de probidad son graves: rescisión desde la primera vez."
+  },
+  {
+   "pregunta": "Tercera vez con quejas de clientes por errores constantes. ¿Medida?",
+   "opciones": [
+    "Amonestación verbal",
+    "Reporte de hechos",
+    "Acta administrativa",
+    "Rescisión"
+   ],
+   "respuesta": 2,
+   "explicacion": "Y como es acta, requiere autorización del Supervisor de Zona."
+  }
+ ]
+}

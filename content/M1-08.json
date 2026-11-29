@@ -1,0 +1,156 @@
+{
+ "id": "M1-08",
+ "modulo": "Módulo 1 · Cultura Green Grass",
+ "tipo": "examen",
+ "etiqueta": "Examen",
+ "titulo": "Examen Módulo 1: Cultura Green Grass",
+ "puntos": 150,
+ "minutos": 10,
+ "aprobatorio": 80,
+ "intentos": 3,
+ "n": 10,
+ "retro": "final",
+ "intro": "10 preguntas aleatorias. Necesitas 80% para desbloquear el Módulo 2. Tienes 3 intentos.",
+ "banco": [
+  {
+   "pregunta": "¿Cuál es el documento oficial de cultura de Green Grass?",
+   "opciones": [
+    "El Manual de Cultura",
+    "El Reglamento Interno",
+    "El Código de Conducta anterior",
+    "La Guía de Desarrollo"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuáles son los 7 valores oficiales?",
+   "opciones": [
+    "Innovación, Ownership, Colaboración, Conexión, Integridad, Felicidad y Pasión",
+    "Responsabilidad, Frescura, Felicidad, Integridad y Pasión",
+    "Honestidad, Lealtad, Ética, Integridad, Responsabilidad, Respeto y Servicio",
+    "Calidad, Servicio, Limpieza, Frescura, Rapidez, Pasión y Orden"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántas sucursales Fast Food tiene Green Grass?",
+   "opciones": [
+    "29",
+    "28",
+    "6",
+    "34"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿En qué año nació el comisariato?",
+   "opciones": [
+    "2015",
+    "2007",
+    "2017",
+    "2020"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué valor describe \"hacemos siempre lo correcto aun cuando nadie nos esté viendo\"?",
+   "opciones": [
+    "Integridad",
+    "Ownership",
+    "Conexión",
+    "Pasión"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué describe la filosofía de Green Grass?",
+   "opciones": [
+    "El ánimo con el que hacemos las cosas: el \"cómo\"",
+    "Lo que buscamos a largo plazo",
+    "Las sanciones por incumplir",
+    "Las prestaciones del colaborador"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "\"Saluda a los clientes en cuanto entren haciendo contacto visual\" corresponde a la forma de ser…",
+   "opciones": [
+    "Sé cálido",
+    "Comprométete",
+    "Sé considerado",
+    "Aprende, comparte y diviértete"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué principio del decálogo dice \"la limpieza empieza contigo\"?",
+   "opciones": [
+    "Fluye en el orden",
+    "Somos uno",
+    "Enfócate",
+    "Vibra bonito"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Al abrir turno, el modelo a seguir es…",
+   "opciones": [
+    "Llegar 15 minutos antes con estación limpia y lista",
+    "Llegar justo a la hora",
+    "Preparar conforme llegan clientes",
+    "Esperar instrucciones del gerente"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué valor se vive al cubrir la barra mientras un compañero toma su comida?",
+   "opciones": [
+    "Colaboración",
+    "Innovación",
+    "Integridad",
+    "Conexión"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Según la misión, Green Grass busca ser una marca referente en…",
+   "opciones": [
+    "Gastronomía y alimentación consciente",
+    "Comida rápida de bajo costo",
+    "Ensaladas gourmet internacionales",
+    "Entrega a domicilio"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿En qué año abrió la primera tienda Casual Dining?",
+   "opciones": [
+    "2020",
+    "2011",
+    "2017",
+    "2007"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Cuando un documento de RH contradice al Manual de Cultura, ¿qué aplica?",
+   "opciones": [
+    "Lo que diga el Manual de Cultura",
+    "Lo que diga el documento más reciente",
+    "Lo que decida el gerente",
+    "Ninguno de los dos"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "\"Lo que dices es lo que haces\" es el principio…",
+   "opciones": [
+    "Sé auténtico",
+    "Conecta",
+    "Vibra tu propósito",
+    "Level Up"
+   ],
+   "correcta": 0
+  }
+ ]
+}

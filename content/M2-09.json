@@ -1,0 +1,104 @@
+{
+ "id": "M2-09",
+ "modulo": "Módulo 2 · Reclutamiento y selección",
+ "tipo": "caso",
+ "etiqueta": "Caso práctico",
+ "titulo": "Caso: la vacante urgente de Plaza Norte",
+ "puntos": 100,
+ "minutos": 6,
+ "maxPts": 30,
+ "pasos": 3,
+ "intro": "Un gerente te pide ayuda para cubrir una vacante de Salad lo antes posible.",
+ "inicio": "a",
+ "nodos": {
+  "a": {
+   "titulo": "La llamada",
+   "texto": "<p>El Gerente de Sucursal te llama: \"Se me va un Salad en dos semanas y la verdad no proyecté nada. Tengo un candidato que me recomendó Luis, de mi equipo. Ya trabajó con nosotros hace un año en otra sucursal y era muy bueno.\"</p>",
+   "pregunta": "¿Qué haces primero?",
+   "opciones": [
+    {
+     "t": "Validar con la CURP del candidato si ya laboró en el grupo",
+     "ir": "b",
+     "pts": 10,
+     "fb": "Correcto. Antes de avanzar hay que validar el historial: la CURP es el identificador principal."
+    },
+    {
+     "t": "Citarlo de inmediato a entrevista porque ya conoce la operación",
+     "ir": "b2",
+     "pts": 0,
+     "fb": "Cuidado: si ya trabajó en el grupo, no puede reingresar sin importar su desempeño."
+    }
+   ]
+  },
+  "b": {
+   "titulo": "El resultado de la validación",
+   "texto": "<p>La validación confirma que sí trabajó en otra razón social del grupo y causó baja voluntaria.</p>",
+   "pregunta": "¿Qué le dices al gerente?",
+   "opciones": [
+    {
+     "t": "Que la política de no reingresos lo impide y que activemos referidos y scouting para otros candidatos",
+     "ir": "c",
+     "pts": 10,
+     "fb": "Bien: la baja es definitiva y además orientas al gerente hacia fuentes de atracción que funcionan."
+    },
+    {
+     "t": "Que lo contrate por otra razón social para no tener problema",
+     "ir": "finMal",
+     "pts": 0
+    }
+   ]
+  },
+  "b2": {
+   "titulo": "Ya en la entrevista",
+   "texto": "<p>Durante la entrevista el candidato menciona que trabajó en Green Grass Polanco.</p>",
+   "pregunta": "¿Qué haces?",
+   "opciones": [
+    {
+     "t": "Detengo el proceso, valido su CURP y, al confirmarlo, lo cancelo con amabilidad",
+     "ir": "c",
+     "pts": 5,
+     "fb": "Corriges a tiempo, aunque lo ideal era validar antes de citarlo."
+    },
+    {
+     "t": "Sigo adelante: si ya conoce la operación, mejor",
+     "ir": "finMal",
+     "pts": 0
+    }
+   ]
+  },
+  "c": {
+   "titulo": "El referido de Luis",
+   "texto": "<p>El gerente consigue otro candidato referido por Luis, que es contratado. A las 3 semanas, Luis pregunta cuándo le pagan su bono.</p>",
+   "pregunta": "¿Qué le respondes?",
+   "opciones": [
+    {
+     "t": "El bono es de $1,000 y se paga cuando su referido cumpla 30 días laborados",
+     "ir": "finOk",
+     "pts": 10,
+     "fb": "Exacto: monto y condición oficiales."
+    },
+    {
+     "t": "Ya procede el bono de $500",
+     "ir": "finParcial",
+     "pts": 0,
+     "fb": "El monto vigente es $1,000 y se paga a los 30 días laborados."
+    }
+   ]
+  },
+  "finOk": {
+   "fin": "ok",
+   "titulo": "Vacante cubierta, política cumplida",
+   "texto": "<p>Protegiste la política de no reingresos, ayudaste al gerente a atraer talento por referidos y diste la información correcta del bono. Recomienda al gerente proyectar sus necesidades a 2 meses para no volver a correr.</p>"
+  },
+  "finParcial": {
+   "fin": "parcial",
+   "titulo": "Casi",
+   "texto": "<p>Cumpliste la política de no reingresos, pero diste información equivocada del bono. El bono oficial es de <b>$1,000</b> a los <b>30 días laborados</b>.</p>"
+  },
+  "finMal": {
+   "fin": "mal",
+   "titulo": "Se violó la política de no reingresos",
+   "texto": "<p>Recontratar a un excolaborador, aunque sea por otra razón social o con buen desempeño, está prohibido. Además, intentar evadir la política puede derivar en la cancelación del proceso y otras acciones.</p>"
+  }
+ }
+}

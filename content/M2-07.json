@@ -1,0 +1,38 @@
+{
+ "id": "M2-07",
+ "modulo": "Módulo 2 · Reclutamiento y selección",
+ "tipo": "simulador",
+ "sim": "entrevista_salad",
+ "etiqueta": "Simulador",
+ "titulo": "Simulador: calificar entrevista de Salad",
+ "puntos": 80,
+ "minutos": 5,
+ "intro": "Captura las calificaciones de cada competencia y obtén el resultado oficial.",
+ "retos": [
+  {
+   "pregunta": "Un candidato obtuvo 3 en cinco competencias y 2 en cuatro. ¿Cuántos puntos suma?",
+   "respuesta": 23,
+   "explicacion": "5×3 + 4×2 = 23 puntos."
+  },
+  {
+   "pregunta": "Con 23 puntos, ¿cuál es el resultado?",
+   "opciones": [
+    "Contratable",
+    "Contratable con seguimiento",
+    "No recomendable"
+   ],
+   "respuesta": 0,
+   "explicacion": "22 a 27 es contratable."
+  },
+  {
+   "pregunta": "Otro candidato obtuvo 2 en todas las competencias. ¿Resultado?",
+   "opciones": [
+    "Contratable",
+    "Contratable con seguimiento",
+    "No recomendable"
+   ],
+   "respuesta": 1,
+   "explicacion": "9×2 = 18 puntos: contratable con seguimiento (17 a 21)."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "M3-06",
+ "modulo": "Módulo 3 · Integración y retención",
+ "tipo": "audio",
+ "etiqueta": "Audio",
+ "titulo": "Escucha: la llamada del gerente",
+ "puntos": 50,
+ "minutos": 3,
+ "src": "M3-06-llamada-gerente.m4a",
+ "intro": "Escucha la llamada de un Gerente de Sucursal y decide cómo responder.",
+ "preguntas": [
+  {
+   "pregunta": "Según lo que describe el gerente, ¿qué práctica de los primeros 30 días está fallando?",
+   "opciones": [
+    "El ritual diario de 5 minutos de escucha",
+    "El pago del bono de referidos",
+    "La proyección de personal",
+    "El prefiltro"
+   ],
+   "correcta": 0,
+   "explicacion": "No está preguntando a los nuevos cómo se sienten ni qué se les complica.",
+   "t": 100
+  }
+ ]
+}

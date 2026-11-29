@@ -1,0 +1,35 @@
+{
+ "id": "M7-17",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q12",
+ "puntos": 30,
+ "minutos": 33,
+ "src": "M7-Q12.m4a",
+ "intro": "\"Este último año he tenido oportunidades de aprender y crecer personal y profesionalmente en el trabajo\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "Este último año he tenido oportunidades de aprender y crecer personal y profesionalmente en el trabajo",
+    "En mi trabajo tengo cada día la oportunidad de hacer lo que mejor sé hacer",
+    "Hay alguien en mi trabajo que estimula mi desarrollo personal y profesional"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "Según el estudio de millennials, ¿qué es lo primero que buscan al elegir un trabajo?",
+   "opciones": [
+    "Oportunidades de aprender y crecer",
+    "Sueldo alto",
+    "Horario flexible",
+    "Cercanía a casa"
+   ],
+   "correcta": 0,
+   "explicacion": "Solo 1 de cada 3. Mejorarla da −39% de ausentismo, −36% de incidentes y +14% de productividad. Es lo primero que buscan los jóvenes al elegir trabajo.",
+   "t": 1837
+  }
+ ]
+}

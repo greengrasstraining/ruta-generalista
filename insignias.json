@@ -1,0 +1,37 @@
+{
+  "version": "2026-11",
+  "niveles": [
+    { "nombre": "Semilla", "desde": 0 },
+    { "nombre": "Brote", "desde": 600 },
+    { "nombre": "Hoja", "desde": 1500 },
+    { "nombre": "Raíz", "desde": 2700 },
+    { "nombre": "Generalista Green", "desde": 3800 }
+  ],
+  "config": { "fechaLimite": "" },
+  "insignias": [
+    { "id": "raices-green", "grupo": "Módulos", "nombre": "Raíces Green", "descripcion": "Aprobaste el Módulo 1: Cultura Green Grass.", "regla": { "tipo": "aprobar", "recurso": "M1-08" } },
+    { "id": "cazatalento", "grupo": "Módulos", "nombre": "Cazatalento", "descripcion": "Aprobaste el Módulo 2: Reclutamiento y selección.", "regla": { "tipo": "aprobar", "recurso": "M2-10" } },
+    { "id": "anfitrion", "grupo": "Módulos", "nombre": "Anfitrión", "descripcion": "Aprobaste el Módulo 3: Integración y retención.", "regla": { "tipo": "aprobar", "recurso": "M3-07" } },
+    { "id": "guardian-de-la-norma", "grupo": "Módulos", "nombre": "Guardián de la norma", "descripcion": "Aprobaste el Módulo 4: Normas y disciplina.", "regla": { "tipo": "aprobar", "recurso": "M4-10" } },
+    { "id": "brujula-rh", "grupo": "Módulos", "nombre": "Brújula RH", "descripcion": "Aprobaste el Módulo 5: Incidencias y prestaciones.", "regla": { "tipo": "aprobar", "recurso": "M5-08" } },
+    { "id": "jardinero-de-talento", "grupo": "Módulos", "nombre": "Jardinero de talento", "descripcion": "Aprobaste el Módulo 6: Desarrollo de talento.", "regla": { "tipo": "aprobar", "recurso": "M6-08" } },
+    { "id": "voz-del-equipo", "grupo": "Módulos", "nombre": "Voz del equipo", "descripcion": "Aprobaste el Módulo 7: Compromiso Q12.", "regla": { "tipo": "aprobar", "recurso": "M7-05" } },
+    { "id": "generalista-green", "grupo": "Módulos", "nombre": "Generalista Green", "descripcion": "Aprobaste el examen final de certificación con 85% o más.", "regla": { "tipo": "aprobar", "recurso": "M8-03", "min": 85 } },
+
+    { "id": "primera-vez-bien-hecho", "grupo": "Maestría", "nombre": "Primera vez, bien hecho", "descripcion": "Aprobaste un examen de módulo en tu primer intento.", "regla": { "tipo": "examenPrimerIntento" } },
+    { "id": "mente-precisa", "grupo": "Maestría", "nombre": "Mente precisa", "descripcion": "Obtuviste 100% en un examen.", "regla": { "tipo": "examenPerfecto" } },
+    { "id": "ojo-clinico", "grupo": "Maestría", "nombre": "Ojo clínico", "descripcion": "Revisaste bien los 6 justificantes al primer intento.", "regla": { "tipo": "perfecto", "recursos": ["M5-04"] } },
+    { "id": "juez-justo", "grupo": "Maestría", "nombre": "Juez justo", "descripcion": "Resolviste el caso de disciplina por la ruta correcta en tu primer intento.", "regla": { "tipo": "perfecto", "recursos": ["M4-08"] } },
+    { "id": "calculadora-humana", "grupo": "Maestría", "nombre": "Calculadora humana", "descripcion": "Resolviste todos los retos de los simuladores de rotación y vacaciones al primer intento.", "regla": { "tipo": "perfecto", "recursos": ["M3-02", "M5-02"] } },
+    { "id": "entrevistador-star", "grupo": "Maestría", "nombre": "Entrevistador STAR", "descripcion": "Clasificaste perfecto las preguntas STAR y aprobaste los dos simuladores de entrevista.", "regla": { "tipo": "combo", "todos": [ { "tipo": "perfecto", "recursos": ["M2-06"] }, { "tipo": "aprobar", "recurso": "M2-07" }, { "tipo": "aprobar", "recurso": "M2-08" } ] } },
+    { "id": "pluma-firme", "grupo": "Maestría", "nombre": "Pluma firme", "descripcion": "Recursos Humanos aprobó tus dos respuestas escritas.", "regla": { "tipo": "calificadoRH", "recursos": ["M4-09", "M8-02"] } },
+
+    { "id": "racha-3", "grupo": "Hábitos", "nombre": "Racha de 3", "descripcion": "Completaste al menos un recurso 3 días seguidos.", "regla": { "tipo": "racha", "dias": 3 } },
+    { "id": "racha-7", "grupo": "Hábitos", "nombre": "Racha de 7", "descripcion": "Completaste al menos un recurso 7 días seguidos.", "regla": { "tipo": "racha", "dias": 7 } },
+    { "id": "lector-atento", "grupo": "Hábitos", "nombre": "Lector atento", "descripcion": "Leíste todas las lecturas de un módulo sin salirte de la pestaña.", "regla": { "tipo": "sinSalir" } },
+    { "id": "oyente-gallup", "grupo": "Hábitos", "nombre": "Oyente Gallup", "descripcion": "Escuchaste completos los 12 pódcast bonus de Gallup.", "regla": { "tipo": "todos", "recursos": ["M7-06", "M7-07", "M7-08", "M7-09", "M7-10", "M7-11", "M7-12", "M7-13", "M7-14", "M7-15", "M7-16", "M7-17"] } },
+    { "id": "explorador", "grupo": "Hábitos", "nombre": "Explorador", "descripcion": "Abriste y confirmaste la lectura de todos los documentos oficiales.", "regla": { "tipo": "verbo", "recurso": "M4-02", "verbo": "confirmo_lectura" } },
+    { "id": "sin-atajos", "grupo": "Hábitos", "nombre": "Sin atajos", "descripcion": "Terminaste todos los videos y audios obligatorios sin intentar adelantarlos.", "regla": { "tipo": "sinAtajos" } },
+    { "id": "madrugador", "grupo": "Hábitos", "nombre": "Madrugador", "descripcion": "Completaste toda la ruta antes de la fecha límite.", "regla": { "tipo": "antesDe" } }
+  ]
+}

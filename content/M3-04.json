@@ -1,0 +1,53 @@
+{
+ "id": "M3-04",
+ "modulo": "Módulo 3 · Integración y retención",
+ "tipo": "clasificar",
+ "etiqueta": "Actividad",
+ "titulo": "El lenguaje del liderazgo",
+ "puntos": 60,
+ "minutos": 4,
+ "intro": "¿Esta frase genera compromiso o provoca renuncias tempranas?",
+ "categorias": [
+  "Genera compromiso",
+  "Debe evitarse"
+ ],
+ "items": [
+  {
+   "t": "\"Todos aprendimos desde cero.\"",
+   "c": "Genera compromiso"
+  },
+  {
+   "t": "\"Ya deberías saberlo.\"",
+   "c": "Debe evitarse"
+  },
+  {
+   "t": "\"Cualquier duda puedes acercarte conmigo.\"",
+   "c": "Genera compromiso"
+  },
+  {
+   "t": "\"Si no puedes, aquí no es.\"",
+   "c": "Debe evitarse"
+  },
+  {
+   "t": "\"Gracias por tu esfuerzo.\"",
+   "c": "Genera compromiso"
+  },
+  {
+   "t": "\"Pregúntale a otro.\"",
+   "c": "Debe evitarse"
+  },
+  {
+   "t": "\"Estamos felices de que formes parte del equipo.\"",
+   "c": "Genera compromiso"
+  },
+  {
+   "t": "\"Ya te expliqué una vez.\"",
+   "c": "Debe evitarse"
+  },
+  {
+   "t": "\"Hazle como puedas.\"",
+   "c": "Debe evitarse"
+  }
+ ],
+ "explicacion": "Eliminar las frases de rechazo e impaciencia previene la desmotivación y la rotación temprana."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "M4-03",
+ "modulo": "Módulo 4 · Normas y disciplina",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Lo esencial del Reglamento y el Código",
+ "puntos": 50,
+ "minutos": 8,
+ "intro": "Las reglas que más vas a aplicar en sucursal.",
+ "tarjetas": [
+  {
+   "titulo": "Asistencia y puntualidad",
+   "html": "<ul><li><b>10 minutos de tolerancia.</b> <b>Tres retardos equivalen a una falta.</b></li><li>La asistencia se registra en <b>Sesame</b> (entrada y salida).</li><li>Las inasistencias se avisan de inmediato al líder directo y a RH, y se justifican en máximo <b>24 horas</b>.</li><li>Permisos y vacaciones: mínimo <b>20 días</b> de anticipación, con aprobación del Gerente de Sucursal y del Supervisor de Zona.</li></ul>"
+  },
+  {
+   "titulo": "Familiares y conflicto de interés",
+   "html": "<div class=\"clave\">Queda prohibido que familiares en primer y segundo grado trabajen en la misma unidad de negocio.</div><p>Si un colaborador tiene parentesco con un proveedor, debe informarlo a RH. No se aceptan sobornos, comisiones ni regalos que excedan lo permitido.</p>"
+  },
+  {
+   "titulo": "Uniforme, imagen e higiene",
+   "html": "<ul><li>Uniforme completo según el <b>Dress Code</b> de su puesto. Salad: playera negra lisa sin logos, mandil verde y gorra de la marca (los da la sucursal), cinturón, pantalón negro de vestir (nada de mezclilla), calcetines negros y zapatos antiderrapantes. Gerente: camisa gris o negra lisa con cuello.</li><li>Cabello recogido y red en áreas de alimentos; uñas cortas sin esmalte; sin joyería.</li><li>Obligatorio: cubrebocas, guantes con cambio frecuente, lavado de manos y PEPS.</li></ul><p>El incumplimiento de seguridad alimentaria se considera <b>falta grave</b>.</p>"
+  },
+  {
+   "pregunta": "Un colaborador acumula 3 retardos en el periodo. ¿Cómo se considera?",
+   "opciones": [
+    "Equivale a una falta",
+    "Equivale a una amonestación verbal automática",
+    "No pasa nada si avisó",
+    "Equivale a rescisión"
+   ],
+   "correcta": 0,
+   "explicacion": "Cláusula 13: tres retardos equivalen a una falta."
+  },
+  {
+   "titulo": "Celular, redes y confidencialidad",
+   "html": "<p>Prohibido usar celular o audífonos durante la operación; grabar o fotografiar sin autorización; publicar en redes contenido de la operación, productos, clientes o equipo; y compartir información interna. El celular solo se usa en descansos o emergencias.</p>"
+  },
+  {
+   "titulo": "Respeto y Línea Greener",
+   "html": "<p><b>Cero tolerancia</b> a acoso, hostigamiento, violencia, discriminación, humillaciones o represalias.</p><p>Cualquier colaborador puede reportar en la <b>Línea Greener</b> (en Sesame o con el QR de la tienda), de forma anónima o no, con confidencialidad y protección contra represalias.</p>"
+  },
+  {
+   "pregunta": "¿Por qué canal se reportan las faltas al Código de Conducta?",
+   "opciones": [
+    "La Línea Greener",
+    "La Línea Green",
+    "El grupo de WhatsApp de la tienda",
+    "Solo con el gerente"
+   ],
+   "correcta": 0,
+   "explicacion": "El nombre oficial es Línea Greener, disponible en Sesame y por QR."
+  }
+ ]
+}

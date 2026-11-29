@@ -1,0 +1,27 @@
+{
+ "id": "M4-02",
+ "modulo": "Módulo 4 · Normas y disciplina",
+ "tipo": "documentos",
+ "etiqueta": "Documentos oficiales",
+ "titulo": "Documentos oficiales de normas",
+ "puntos": 30,
+ "minutos": 15,
+ "intro": "Abre y revisa cada documento. Son tu referencia oficial durante toda la ruta.",
+ "documentos": [
+  {
+   "titulo": "Reglamento Interno Operativo V4",
+   "archivo": "docs/Reglamento Interno Operativo V4.pdf",
+   "desc": "21 cláusulas que rigen la operación diaria."
+  },
+  {
+   "titulo": "Código de Conducta",
+   "archivo": "docs/Código de Conducta Green Grass.pdf",
+   "desc": "Valores, conducta esperada, Línea Greener y carta de aceptación."
+  },
+  {
+   "titulo": "Manual de Disciplina Progresiva",
+   "archivo": "docs/Manual de Disciplina Progresiva.pdf",
+   "desc": "Políticas, procedimiento, Matriz de Sanciones y formatos."
+  }
+ ]
+}

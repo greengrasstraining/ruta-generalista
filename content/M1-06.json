@@ -1,0 +1,52 @@
+{
+ "id": "M1-06",
+ "modulo": "Módulo 1 · Cultura Green Grass",
+ "tipo": "flashcards",
+ "etiqueta": "Repaso",
+ "titulo": "Flashcards: Decálogo del Greener",
+ "puntos": 40,
+ "minutos": 4,
+ "intro": "Voltea cada tarjeta y marca las que ya dominas.",
+ "tarjetas": [
+  {
+   "frente": "Vibra tu propósito",
+   "reverso": "Ama lo que haces, que cada tarea tenga sentido y recuerda por qué lo haces."
+  },
+  {
+   "frente": "Fluye en el orden",
+   "reverso": "La limpieza empieza contigo: cuida tu espacio, evita el desperdicio y mantén todo listo para fluir."
+  },
+  {
+   "frente": "Somos uno",
+   "reverso": "Apoya, cubre y pasa el balón a tiempo; el resultado es de todos."
+  },
+  {
+   "frente": "Mejora continua",
+   "reverso": "Cuida los detalles: ajustes pequeños y precisos que elevan la calidad."
+  },
+  {
+   "frente": "Level Up",
+   "reverso": "Crece todos los días: micromejoras continuas generan cambios gigantes."
+  },
+  {
+   "frente": "Enfócate",
+   "reverso": "Sé responsable de tu área, tu imagen y tus tiempos: llega, cumple, prioriza y entrega."
+  },
+  {
+   "frente": "Vibra bonito",
+   "reverso": "Cuida la energía del lugar, sonríe y ten una actitud positiva que contagie."
+  },
+  {
+   "frente": "Sé auténtico",
+   "reverso": "Lo que dices es lo que haces. Integridad siempre, aunque nadie te vea."
+  },
+  {
+   "frente": "Conecta",
+   "reverso": "Mantén buena relación con tus compañeros, con tu jefe y con tu cliente."
+  },
+  {
+   "frente": "Retroalimentación que nutre",
+   "reverso": "Pide retro para realzar lo bueno y corregir lo mejorable."
+  }
+ ]
+}

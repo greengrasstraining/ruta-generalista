@@ -1,0 +1,54 @@
+{
+ "id": "M2-02",
+ "modulo": "Módulo 2 · Reclutamiento y selección",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Del candidato al primer día",
+ "puntos": 50,
+ "minutos": 7,
+ "intro": "Las etapas del proceso de staffing operativo y las fuentes de reclutamiento.",
+ "tarjetas": [
+  {
+   "titulo": "El embudo",
+   "html": "<p>Muchos candidatos entran al proceso y en cada etapa el embudo se vuelve más estrecho:</p><ol><li><b>Proyección</b> de necesidades</li><li><b>Atracción</b> de candidatos</li><li><b>Prefiltro</b> (máximo 3 minutos)</li><li><b>Entrevista profunda</b> por competencias</li><li><b>Decisión</b> de contratación</li><li><b>Integración</b> a la tienda</li></ol>"
+  },
+  {
+   "titulo": "1. Proyección",
+   "html": "<p>Calcula la necesidad de Greeners presente y futura <b>para los próximos 2 meses</b>, considerando:</p><ul><li>Incrementos de plantilla ideal por aumento de ventas.</li><li>Renuncias que ya te avisaron (escuela, temas personales).</li><li>La rotación natural de la tienda.</li></ul><div class=\"clave\">Objetivo: tener el reemplazo listo antes de que se haga efectiva la baja.</div>"
+  },
+  {
+   "titulo": "2. Atracción",
+   "html": "<ul><li><b>Programa de referidos:</b> bono de <b>$1,000 pesos</b> por cada persona referida que sea contratada, cuando cumpla <b>30 días laborados</b>. El referido debe indicar el nombre de quien lo refirió al contratarse.</li><li><b>Scouting:</b> invitar a talento que trabaja en otras marcas cercanas; ya tiene experiencia y conoce la zona.</li><li><b>Redes sociales:</b> grupos de empleo de la industria restaurantera, con rango de ingresos (sueldo + propinas), contacto y zona.</li><li><b>Vínculos con otros gerentes</b> para compartir prácticas de reclutamiento.</li></ul>"
+  },
+  {
+   "pregunta": "Un Greener refirió a un amigo que fue contratado hace 2 semanas. ¿Ya procede el bono?",
+   "opciones": [
+    "No: el bono de $1,000 se paga cuando el referido cumple 30 días laborados",
+    "Sí: el bono de $500 se paga al contratarse",
+    "Sí: el bono de $1,000 se paga al firmar contrato",
+    "No: los referidos no tienen bono"
+   ],
+   "correcta": 0,
+   "explicacion": "El bono oficial es de $1,000 y se paga cuando el referido cumple 30 días laborados. Los $500 del video anterior ya no aplican."
+  },
+  {
+   "titulo": "3. Prefiltro",
+   "html": "<p>Entrevista rápida (no más de 3 minutos) por teléfono o WhatsApp. Verifica:</p><ul><li>¿El ingreso que espera es compatible con lo que ofrecemos?</li><li>¿Su experiencia y el puesto que busca coinciden con el nuestro?</li><li>¿La sucursal le queda cerca de su casa o escuela?</li></ul><p>Si es compatible, se le cita a entrevista profunda a una hora en que puedas atenderlo. Si no, se cierra el proceso amablemente y sus datos quedan en cartera.</p>"
+  },
+  {
+   "titulo": "4 y 5. Entrevista profunda y decisión",
+   "html": "<p>El candidato llena la <b>solicitud de empleo</b> (con ella autoriza el uso de sus datos para el proceso). Después se hace la entrevista por competencias con el <b>método STAR</b>.</p><p><b>Decisión:</b> se contrata si demostró la mayoría de las competencias necesarias. Si no, se le agradece y su solicitud queda en cartera.</p>"
+  },
+  {
+   "pregunta": "¿Qué se valida en el prefiltro?",
+   "opciones": [
+    "Ingreso esperado, compatibilidad de experiencia y puesto, y distancia a la sucursal",
+    "Sus competencias con el método STAR",
+    "Sus documentos de contratación",
+    "Su resultado en el examen psicométrico"
+   ],
+   "correcta": 0,
+   "explicacion": "El prefiltro es corto: ingreso, puesto/experiencia y distancia. Las competencias se evalúan en la entrevista profunda."
+  }
+ ]
+}

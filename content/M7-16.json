@@ -1,0 +1,35 @@
+{
+ "id": "M7-16",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q11",
+ "puntos": 30,
+ "minutos": 34,
+ "src": "M7-Q11.m4a",
+ "intro": "\"Durante los últimos 6 meses alguien en el trabajo me ha hablado sobre mi progreso\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "Durante los últimos 6 meses alguien en el trabajo me ha hablado sobre mi progreso",
+    "Tengo el equipo y los materiales que necesito para hacer bien mi trabajo",
+    "Mi jefe, supervisor o alguna otra persona en el trabajo demuestra interés en mí como persona"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "Si el líder ignora al colaborador y no habla de su progreso, ¿qué probabilidad tiene de estar comprometido?",
+   "opciones": [
+    "2%",
+    "45%",
+    "61%",
+    "30%"
+   ],
+   "correcta": 0,
+   "explicacion": "Si el jefe se enfoca en fortalezas: 61% de probabilidad de compromiso; en debilidades: 45%; si te ignora: 2%. No hay que mezclar en la misma conversación sueldo y progreso.",
+   "t": 1913
+  }
+ ]
+}

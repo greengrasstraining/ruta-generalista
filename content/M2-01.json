@@ -1,0 +1,24 @@
+{
+ "id": "M2-01",
+ "modulo": "Módulo 2 · Reclutamiento y selección",
+ "tipo": "video",
+ "etiqueta": "Video",
+ "titulo": "El embudo de reclutamiento",
+ "puntos": 40,
+ "minutos": 3,
+ "src": "M2-01-embudo.mp4",
+ "intro": "Cómo se atrae, filtra y elige al mejor talento en Green Grass.",
+ "preguntas": [
+  {
+   "pregunta": "¿Para cuántos meses se proyecta la necesidad de personal?",
+   "opciones": [
+    "Para los próximos 2 meses",
+    "Para el próximo año",
+    "Solo para la siguiente semana"
+   ],
+   "correcta": 0,
+   "explicacion": "La proyección se hace a 2 meses para tener reemplazos antes de que ocurran las bajas.",
+   "t": 60
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "M6-01",
+ "modulo": "Módulo 6 · Desarrollo de talento",
+ "tipo": "video",
+ "etiqueta": "Video",
+ "titulo": "Crecer en Green Grass",
+ "puntos": 40,
+ "minutos": 3,
+ "src": "M6-01-desarrollo.mp4",
+ "intro": "Cómo funciona el desarrollo y por qué el generalista es clave para que la gente crezca.",
+ "preguntas": [
+  {
+   "pregunta": "Según el Manual de Cultura, el crecimiento en Green Grass depende de…",
+   "opciones": [
+    "Certificación, desempeño y potencial",
+    "La antigüedad",
+    "La suerte",
+    "La recomendación del gerente"
+   ],
+   "correcta": 0,
+   "explicacion": "No depende de la suerte ni de la antigüedad: se construye con un proceso claro de tres piezas.",
+   "t": 60
+  }
+ ]
+}

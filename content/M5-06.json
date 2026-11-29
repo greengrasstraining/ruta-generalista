@@ -1,0 +1,59 @@
+{
+ "id": "M5-06",
+ "modulo": "Módulo 5 · Incidencias y prestaciones",
+ "tipo": "flashcards",
+ "etiqueta": "Repaso",
+ "titulo": "Flashcards: incidencias y prestaciones",
+ "puntos": 40,
+ "minutos": 5,
+ "tarjetas": [
+  {
+   "frente": "Vacaciones al cumplir 1 año",
+   "reverso": "12 días"
+  },
+  {
+   "frente": "Vacaciones de 6 a 10 años",
+   "reverso": "22 días"
+  },
+  {
+   "frente": "Plazo para otorgar vacaciones",
+   "reverso": "6 meses después del aniversario"
+  },
+  {
+   "frente": "Días continuos mínimos",
+   "reverso": "12 días continuos"
+  },
+  {
+   "frente": "Prima vacacional",
+   "reverso": "Al menos 25%, pagada los días 5 y 20"
+  },
+  {
+   "frente": "Anticipación para pedir vacaciones",
+   "reverso": "20 días naturales"
+  },
+  {
+   "frente": "Justificante de colaborador con IMSS",
+   "reverso": "Solo incapacidad del IMSS"
+  },
+  {
+   "frente": "Plazo para entregar justificante",
+   "reverso": "24 horas"
+  },
+  {
+   "frente": "Recurrencia que activa revisión de RH",
+   "reverso": "3 ausencias por enfermedad en 90 días"
+  },
+  {
+   "frente": "Balance Day",
+   "reverso": "3 días: HBDay, Health Day, Fix It Pass (½) y Burocracia Break (½)"
+  },
+  {
+   "frente": "Permiso por nacimiento",
+   "reverso": "5 días con goce de sueldo"
+  },
+  {
+   "frente": "Aguinaldo",
+   "reverso": "15 días por año trabajado"
+  }
+ ]
+}

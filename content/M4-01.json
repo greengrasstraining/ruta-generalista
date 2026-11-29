@@ -1,0 +1,24 @@
+{
+ "id": "M4-01",
+ "modulo": "Módulo 4 · Normas y disciplina",
+ "tipo": "video",
+ "etiqueta": "Video",
+ "titulo": "Disciplina que corrige, no que castiga",
+ "puntos": 40,
+ "minutos": 3,
+ "src": "M4-01-disciplina.mp4",
+ "intro": "El sentido de la disciplina progresiva y tu papel como generalista.",
+ "preguntas": [
+  {
+   "pregunta": "¿Cuál es el objetivo principal de la disciplina progresiva?",
+   "opciones": [
+    "Que el colaborador corrija su conducta y pueda seguir en la empresa",
+    "Acumular evidencia para despedir",
+    "Castigar a quien se equivoca"
+   ],
+   "correcta": 0,
+   "explicacion": "Busca un cambio positivo de conducta, con orden, uniformidad y justicia.",
+   "t": 60
+  }
+ ]
+}

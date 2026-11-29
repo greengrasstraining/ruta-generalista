@@ -1,0 +1,53 @@
+{
+ "id": "M6-03",
+ "modulo": "Módulo 6 · Desarrollo de talento",
+ "tipo": "clasificar",
+ "etiqueta": "Actividad",
+ "titulo": "¿En qué nivel está? (rol de barra)",
+ "puntos": 60,
+ "minutos": 5,
+ "intro": "Clasifica cada comportamiento en su nivel de desarrollo.",
+ "categorias": [
+  "Aprendizaje",
+  "Apropiación",
+  "Asesoramiento"
+ ],
+ "items": [
+  {
+   "t": "Se familiariza con la forma de levantar comandas",
+   "c": "Aprendizaje"
+  },
+  {
+   "t": "Toma pedidos con agilidad y sin errores",
+   "c": "Apropiación"
+  },
+  {
+   "t": "Entrena a nuevos en tomar pedidos y preparar productos",
+   "c": "Asesoramiento"
+  },
+  {
+   "t": "Toma cada corrección como oportunidad para mejorar",
+   "c": "Aprendizaje"
+  },
+  {
+   "t": "Hace recomendaciones acertadas del menú que aumentan la venta",
+   "c": "Apropiación"
+  },
+  {
+   "t": "Identifica y apoya a compañeros con potencial de liderazgo",
+   "c": "Asesoramiento"
+  },
+  {
+   "t": "Mantiene la barra ordenada incluso en hora pico",
+   "c": "Apropiación"
+  },
+  {
+   "t": "Aprende las recetas y sigue los pasos con precisión",
+   "c": "Aprendizaje"
+  },
+  {
+   "t": "Resuelve problemas y enseña a otros a evitar que se repitan",
+   "c": "Asesoramiento"
+  }
+ ]
+}

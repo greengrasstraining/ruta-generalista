@@ -1,0 +1,50 @@
+{
+ "id": "M5-01",
+ "modulo": "Módulo 5 · Incidencias y prestaciones",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Vacaciones conforme a la Ley Federal del Trabajo",
+ "puntos": 50,
+ "minutos": 7,
+ "intro": "La Política de Vacaciones actualizada.",
+ "tarjetas": [
+  {
+   "titulo": "Tabla de vacaciones (LFT)",
+   "html": "<table><tr><th>Años de servicio</th><th>Días</th></tr><tr><td>1</td><td>12</td></tr><tr><td>2</td><td>14</td></tr><tr><td>3</td><td>16</td></tr><tr><td>4</td><td>18</td></tr><tr><td>5</td><td>20</td></tr><tr><td>6 a 10</td><td>22</td></tr><tr><td>11 a 15</td><td>24</td></tr><tr><td>16 a 20</td><td>26</td></tr><tr><td>21 a 25</td><td>28</td></tr><tr><td>26 a 30</td><td>30</td></tr></table><p>El derecho nace al cumplir cada año de servicio.</p>"
+  },
+  {
+   "titulo": "Las reglas clave",
+   "html": "<ul><li><b>Al menos 12 días continuos</b>; el resto se distribuye como lo requiera el colaborador, programándolo con su Gerente de Sucursal (art. 78).</li><li>Se conceden <b>dentro de los 6 meses</b> siguientes al aniversario (art. 81). El gerente es responsable de programarlas a tiempo.</li><li>Los días <b>no se pierden</b> por no haberse programado: si quedan pendientes, se programan de inmediato.</li><li><b>Prima vacacional</b> de al menos 25%, pagada los días 5 y 20 conforme se toman.</li><li><b>No se pagan en dinero</b> mientras siga la relación laboral (art. 79).</li><li>Al terminar la relación se pagan las pendientes y la <b>parte proporcional</b>.</li></ul>"
+  },
+  {
+   "pregunta": "Un gerente dice: \"No le di sus vacaciones a tiempo, así que ya las perdió\". ¿Es correcto?",
+   "opciones": [
+    "No: los días no se pierden; deben programarse de inmediato",
+    "Sí: si no las tomó en el año, se pierden",
+    "Sí, pero se le pagan en dinero",
+    "Depende del gerente"
+   ],
+   "correcta": 0,
+   "explicacion": "Conforme a la LFT y la política actualizada, los días no disfrutados no se pierden."
+  },
+  {
+   "titulo": "Solicitud y procedimiento",
+   "html": "<ol><li>El colaborador solicita con <b>20 días naturales</b> de anticipación.</li><li>El Gerente de Sucursal revisa días disponibles y operación, y llena el formulario \"Aviso de vacaciones\".</li><li>Administración de Personal valida el inventario y devuelve el formato en PDF.</li><li>Firmas: solicitante, Gerente de Sucursal, Supervisor de Zona, RH y Nóminas.</li><li>Nóminas registra la incidencia y paga la prima.</li><li>Donde ya hay Sesame, el colaborador también lo solicita en la app.</li></ol>"
+  },
+  {
+   "titulo": "Casos especiales",
+   "html": "<ul><li><b>Incapacidad del IMSS</b> o permiso sin goce durante vacaciones: esos días no cuentan como vacaciones.</li><li><b>Sin días disponibles:</b> no hay vacaciones anticipadas salvo autorización de Dirección General; para fuerza mayor existe el permiso sin goce de sueldo (PSGS).</li><li><b>Propina:</b> los días de vacaciones no hay reparto de propina.</li></ul>"
+  },
+  {
+   "pregunta": "¿Dentro de qué plazo deben concederse las vacaciones?",
+   "opciones": [
+    "6 meses después del aniversario",
+    "12 meses después del aniversario",
+    "Cuando la operación lo permita, sin límite",
+    "30 días después del aniversario"
+   ],
+   "correcta": 0,
+   "explicacion": "Art. 81 LFT: dentro de los 6 meses siguientes al cumplimiento del año de servicios."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "M7-01",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Qué es el compromiso emocional",
+ "puntos": 50,
+ "minutos": 6,
+ "intro": "Basado en la introducción del pódcast \"El llamado del Coach\" de Gallup.",
+ "tarjetas": [
+  {
+   "titulo": "Un colaborador comprometido…",
+   "html": "<p>Está <b>involucrado y entusiasmado</b> con su trabajo: conoce el alcance de su puesto, le emociona el reto diario, usa sus talentos y busca mejores formas de dar el resultado. Es más que \"ponerse la camiseta\".</p><p>Con más de 20 años de estudios, Gallup lo relaciona con <b>menos ausentismo, rotación, merma, accidentes y defectos de calidad</b>, y con <b>más lealtad del cliente, productividad, ventas y rentabilidad</b>.</p>"
+  },
+  {
+   "titulo": "Los datos clave",
+   "html": "<div class=\"dato\"><b class=\"n\">21%</b><span>de las personas en el mundo están comprometidas. En organizaciones excepcionales: 71%.</span></div><div class=\"dato\"><b class=\"n\">70%</b><span>de la variación del compromiso depende del <b>gerente</b>: cualquiera que tenga gente a su cargo. Su responsabilidad principal es desarrollar a su equipo.</span></div>"
+  },
+  {
+   "pregunta": "¿Qué porcentaje de la variación del compromiso depende del gerente?",
+   "opciones": [
+    "70%",
+    "21%",
+    "100%",
+    "35%"
+   ],
+   "correcta": 0
+  },
+  {
+   "titulo": "La pirámide Q12",
+   "html": "<table><tr><th>Nivel</th><th>Preguntas</th></tr><tr><td>Necesidades básicas</td><td>Q01–Q02</td></tr><tr><td>Contribución individual</td><td>Q03–Q06</td></tr><tr><td>Trabajo en equipo</td><td>Q07–Q10</td></tr><tr><td>Crecimiento</td><td>Q11–Q12</td></tr></table><p>Se construye desde la base: sin claridad de expectativas (Q01) no hay reconocimiento ni progreso que valga.</p>"
+  },
+  {
+   "titulo": "La herramienta: conversaciones significativas",
+   "html": "<p>No se trata de tener más reuniones, sino de volver valiosas las que ya existen: preguntas abiertas y escuchar para comprender.</p><div class=\"clave\">\"Trata al otro como el otro necesita ser tratado.\"</div><p>Y el compromiso también es responsabilidad de cada quien: \"el compromiso está en ti\".</p>"
+  }
+ ]
+}

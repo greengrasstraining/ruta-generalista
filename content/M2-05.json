@@ -1,0 +1,43 @@
+{
+ "id": "M2-05",
+ "modulo": "Módulo 2 · Reclutamiento y selección",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Entrevista por competencias con método STAR",
+ "puntos": 50,
+ "minutos": 7,
+ "intro": "Cómo comprobar que una competencia es real y no está \"maquillada\".",
+ "tarjetas": [
+  {
+   "titulo": "¿Qué es una competencia?",
+   "html": "<p>Un conjunto de <b>conductas observables</b> que contribuyen al buen desempeño. Para tener una competencia, la persona debe:</p><ul><li><b>Saber</b> hacer las cosas (conocimientos),</li><li><b>Querer</b> hacerlas (motivación) y</li><li><b>Poder</b> hacerlas (habilidades).</li></ul>"
+  },
+  {
+   "titulo": "El método STAR",
+   "html": "<table><tr><th>Letra</th><th>Qué buscas</th><th>Ejemplo (trabajo bajo presión)</th></tr><tr><td><b>S</b>ituación</td><td>El contexto real que vivió</td><td>\"¿Recuerdas una situación en la que te sentiste bajo mucha presión?\"</td></tr><tr><td><b>T</b>area</td><td>Qué tenía que lograr</td><td>\"¿Cuál era la meta que tenías que alcanzar?\"</td></tr><tr><td><b>A</b>cción</td><td>Qué hizo, paso a paso</td><td>\"¿Qué hiciste para lograrlo a pesar de la presión?\"</td></tr><tr><td><b>R</b>esultado</td><td>Cómo terminó, de preferencia con datos</td><td>\"¿Cuál fue el resultado?\"</td></tr></table>"
+  },
+  {
+   "titulo": "Reglas de oro",
+   "html": "<ul><li>Pregunta siempre en <b>pasado</b>: experiencias reales. Nunca \"¿qué harías?\" o \"¿qué piensas?\", porque invitan a respuestas hipotéticas.</li><li>Evalúa <b>una competencia a la vez</b>.</li><li>Si dudas de lo que te dicen, <b>haz zoom</b>: ¿en qué tienda?, ¿en qué fecha?, ¿cómo se llamaba tu jefe?, ¿qué indicadores tenías? Una experiencia real se contesta con fluidez.</li><li>Cada pregunta STAR toma unos 10 minutos: elige solo las competencias críticas.</li></ul>"
+  },
+  {
+   "pregunta": "¿Cuál de estas preguntas está bien formulada para el método STAR?",
+   "opciones": [
+    "Cuéntame de una ocasión en la que atendiste a un cliente difícil. ¿Qué hiciste?",
+    "¿Qué harías si un cliente se molesta?",
+    "¿Te consideras una persona paciente?",
+    "¿Qué opinas del servicio al cliente?"
+   ],
+   "correcta": 0,
+   "explicacion": "STAR pregunta por experiencias pasadas y concretas, no por supuestos ni opiniones."
+  },
+  {
+   "titulo": "Escala para Salads (personal operativo)",
+   "html": "<p>9 competencias calificadas de 1 a 3: orientación al cliente, trabajo en equipo, responsabilidad y compromiso, disciplina y asistencia, manejo de presión, sentido de urgencia, adaptabilidad, aprendizaje y cumplimiento de normas e higiene.</p><table><tr><th>Puntaje (de 27)</th><th>Resultado</th></tr><tr><td>22 a 27</td><td>Contratable</td></tr><tr><td>17 a 21</td><td>Contratable con seguimiento</td></tr><tr><td>16 o menos</td><td>No recomendable</td></tr></table>"
+  },
+  {
+   "titulo": "Escala para Gerente y Subgerente",
+   "html": "<p>6 competencias calificadas de 1 a 5, con peso:</p><table><tr><th>Competencia</th><th>Peso</th></tr><tr><td>Orientación a resultados</td><td>30%</td></tr><tr><td>Liderazgo</td><td>25%</td></tr><tr><td>Resolución de conflictos</td><td>15%</td></tr><tr><td>Desarrollo de talento</td><td>10%</td></tr><tr><td>Servicio</td><td>10%</td></tr><tr><td>Manejo de presión</td><td>10%</td></tr></table><p>4.5–5.0 altamente recomendado · 4.0–4.4 recomendado · 3.5–3.9 con reservas · 3.0–3.4 solo con mercado limitado y plan de desarrollo · menos de 3.0 no recomendado.</p><div class=\"clave\">Un gerente orientado a resultados habla de indicadores con naturalidad: venta, costo, merma, ticket promedio, transacciones y costo labor.</div>"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "M7-09",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q03",
+ "puntos": 30,
+ "minutos": 34,
+ "src": "M7-Q03.m4a",
+ "intro": "\"En mi trabajo tengo cada día la oportunidad de hacer lo que mejor sé hacer\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "En mi trabajo tengo cada día la oportunidad de hacer lo que mejor sé hacer",
+    "Mi jefe, supervisor o alguna otra persona en el trabajo demuestra interés en mí como persona",
+    "Mis compañeros están comprometidos a hacer un trabajo de calidad"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "¿Cuántas veces más probable es estar comprometido si usas tus fortalezas a diario?",
+   "opciones": [
+    "6 veces",
+    "2 veces",
+    "10 veces",
+    "Igual"
+   ],
+   "correcta": 0,
+   "explicacion": "Quien usa sus fortalezas a diario tiene 6 veces más probabilidad de estar comprometido. Mejorarla da −30% de rotación.",
+   "t": 1862
+  }
+ ]
+}

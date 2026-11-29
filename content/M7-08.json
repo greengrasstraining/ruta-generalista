@@ -1,0 +1,35 @@
+{
+ "id": "M7-08",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q02",
+ "puntos": 30,
+ "minutos": 41,
+ "src": "M7-Q02.m4a",
+ "intro": "\"Tengo el equipo y los materiales que necesito para hacer bien mi trabajo\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "Tengo el equipo y los materiales que necesito para hacer bien mi trabajo",
+    "En la última semana he recibido reconocimiento o elogios por un trabajo bien hecho",
+    "La misión o propósito de la empresa hace que sienta que mi trabajo es importante"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "Según el episodio, \"materiales\" incluye…",
+   "opciones": [
+    "Lo físico, los sistemas y acceso a información, y el factor humano",
+    "Solo el equipo de cocina",
+    "Solo los uniformes",
+    "Solo el sueldo"
+   ],
+   "correcta": 0,
+   "explicacion": "Solo 1 de cada 3 está totalmente de acuerdo. Mejorarla da +11% de rentabilidad, −35% de incidentes y +28% de calidad.",
+   "t": 2289
+  }
+ ]
+}

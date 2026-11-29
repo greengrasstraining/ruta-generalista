@@ -1,0 +1,49 @@
+{
+ "id": "M5-05",
+ "modulo": "Módulo 5 · Incidencias y prestaciones",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Prestaciones y beneficios",
+ "puntos": 50,
+ "minutos": 7,
+ "intro": "Lo que cada Greener recibe y cómo se solicita.",
+ "tarjetas": [
+  {
+   "titulo": "Balance Day: 3 días adicionales",
+   "html": "<table><tr><th>Beneficio</th><th>Qué es</th></tr><tr><td>HBDay</td><td>1 día en el mes de tu cumpleaños</td></tr><tr><td>Health Day</td><td>1 día por cita médica, estudios o tema de salud</td></tr><tr><td>Fix It Pass</td><td>½ día por reparaciones o mejoras en casa</td></tr><tr><td>Burocracia Break</td><td>½ día para trámites ante INE, SAT u otras instancias</td></tr></table><p>Se solicitan en Sesame.</p>"
+  },
+  {
+   "titulo": "Permisos con goce de sueldo",
+   "html": "<ul><li><b>Matrimonio:</b> 3 días</li><li><b>Nacimiento de un hijo:</b> 5 días</li><li><b>Defunción</b> de cónyuge, padres, hermanos o hijos: 5 días</li></ul>"
+  },
+  {
+   "pregunta": "Un colaborador se casa el próximo mes. ¿Cuántos días con goce de sueldo le corresponden?",
+   "opciones": [
+    "3 días",
+    "5 días",
+    "1 día",
+    "Ninguno"
+   ],
+   "correcta": 0
+  },
+  {
+   "titulo": "Otros beneficios",
+   "html": "<ul><li><b>Aguinaldo:</b> 15 días por año trabajado</li><li><b>Propinas:</b> se pagan semanalmente</li><li><b>Prima vacacional:</b> 25%</li><li><b>Uniforme:</b> Green Grass entrega mandil y gorra; el Greener pone playera, cinturón, pantalón, calcetines, zapatos y cubrebocas</li><li><b>Programa de referidos:</b> $1,000 a los 30 días laborados del referido</li><li><b>Plan de desarrollo</b> dentro de la marca</li></ul>"
+  },
+  {
+   "titulo": "Comida de personal",
+   "html": "<ul><li>Una vez al día, durante la jornada, personal e intransferible; se consume dentro de la unidad; 30 minutos.</li><li>Opciones: ensaladas, sándwiches (solo sábados), wraps y chilaquiles (desayunos un día a la semana).</li><li><b>Ensalada:</b> 100 g de base verde, 100 g de premium (2 proteínas), 4 toppings, 1 aderezo de 2 oz y 1 crocante.</li><li>No incluye bebidas a la venta, postres ni empaques o cubiertos de venta.</li></ul><p>El incumplimiento se sanciona con disciplina progresiva.</p>"
+  },
+  {
+   "pregunta": "¿Quién proporciona la playera del uniforme de un Salad?",
+   "opciones": [
+    "El Greener: playera negra lisa sin logos",
+    "Green Grass, con logo",
+    "La sucursal, junto con el pantalón",
+    "Nadie: no lleva playera"
+   ],
+   "correcta": 0,
+   "explicacion": "Según el Dress Code, Green Grass entrega mandil y gorra; la playera negra lisa la pone el Greener."
+  }
+ ]
+}

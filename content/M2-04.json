@@ -1,0 +1,50 @@
+{
+ "id": "M2-04",
+ "modulo": "Módulo 2 · Reclutamiento y selección",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Perfiles de puesto y política de no reingresos",
+ "puntos": 50,
+ "minutos": 6,
+ "intro": "A quién reporta cada puesto y a quién no se puede volver a contratar.",
+ "tarjetas": [
+  {
+   "titulo": "Líneas de reporte oficiales",
+   "html": "<table><tr><th>Puesto</th><th>Reporta a</th></tr><tr><td>Salad, Entrenador, Coordinador de Delivery, Subgerente, Líder de Cocina (operativos)</td><td><b>Gerente de Sucursal</b></td></tr><tr><td>Gerente de Sucursal</td><td><b>Supervisor de Zona</b></td></tr></table><p>Los perfiles de Fast Food y Casual Dining comparten la misma descripción por puesto.</p>"
+  },
+  {
+   "titulo": "Qué dice cada perfil",
+   "html": "<ul><li><b>Salad:</b> experiencia excepcional al invitado con correcta preparación y montaje, limpieza, frescura y calidad en barra.</li><li><b>Subgerente:</b> apoya al Gerente de Sucursal en la operación diaria, capacita y controla inventarios.</li><li><b>Gerente de Sucursal:</b> dirige la operación integral, estándares, ventas, rentabilidad y desarrollo del equipo. Licenciatura o carrera técnica; 2 a 3 años de experiencia como gerente.</li><li><b>Entrenador:</b> asegura que cada Greener esté capacitado en procesos, servicio, calidad e higiene.</li><li><b>Coordinador de Delivery:</b> calidad de pedidos, plataformas digitales (calificación mínima 4.7) y capacitación del equipo de delivery.</li><li><b>Líder de Cocina:</b> correcta operación de cocina, calidad e inocuidad.</li></ul>"
+  },
+  {
+   "titulo": "Sueldo de referencia",
+   "html": "<p>Para Entrenador y Coordinador de Delivery el sueldo neto mensual de referencia es el <b>salario mínimo general 2026: $9,451.20</b> ($315.04 diarios × 30 días).</p>"
+  },
+  {
+   "pregunta": "¿A quién reporta un Gerente de Sucursal?",
+   "opciones": [
+    "Al Supervisor de Zona",
+    "Al Director General",
+    "Al Gerente General",
+    "Al Generalista de RH"
+   ],
+   "correcta": 0,
+   "explicacion": "Operativos → Gerente de Sucursal; Gerente de Sucursal → Supervisor de Zona."
+  },
+  {
+   "titulo": "Política de no reingresos",
+   "html": "<p>Ninguna persona que haya laborado en <b>cualquiera de las razones sociales del grupo</b> puede ser contratada de nuevo, sin importar el motivo de su baja, el puesto ni el nivel jerárquico.</p><ul><li>La <b>CURP</b> es el identificador principal para detectar registros previos (también nombre, RFC, NSS, teléfono y correo).</li><li><b>Reclutamiento / Generalista de RH</b> valida durante la selección; <b>Coordinación de Nóminas</b> vuelve a validar antes del alta.</li><li>Si se detecta que trabajó antes, el proceso se <b>cancela de inmediato</b>.</li><li>Está prohibido recontratar a través de otra razón social o de terceros.</li></ul>"
+  },
+  {
+   "pregunta": "Un candidato excelente trabajó hace 3 años en otra razón social del grupo y salió en buenos términos. ¿Qué haces?",
+   "opciones": [
+    "Cancelo el proceso: la política no permite reingresos sin excepción",
+    "Lo contrato porque salió en buenos términos",
+    "Lo contrato en otra razón social",
+    "Pido autorización al gerente para hacer una excepción"
+   ],
+   "correcta": 0,
+   "explicacion": "La baja se considera definitiva dentro de la marca, independientemente del motivo, y aplica sin excepción."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "M5-04",
+ "modulo": "Módulo 5 · Incidencias y prestaciones",
+ "tipo": "quiz",
+ "etiqueta": "Revisión de documentos",
+ "titulo": "¿Aceptas este justificante?",
+ "puntos": 80,
+ "minutos": 8,
+ "aprobatorio": 75,
+ "intentos": 3,
+ "retro": "inmediata",
+ "aleatorio": false,
+ "intro": "Revisa cada caso como lo harías en tu escritorio.",
+ "banco": [
+  {
+   "pregunta": "Ana, 3 semanas en la empresa, su alta al IMSS aún no tiene vigencia. Entrega este justificante (ausencia del 10 y 11 de noviembre):",
+   "opciones": [
+    "Se acepta: aún no tiene IMSS y cumple los requisitos",
+    "Se rechaza: solo se aceptan incapacidades del IMSS",
+    "Se rechaza: falta el ticket de farmacia"
+   ],
+   "correcta": 0,
+   "explicacion": "Cumple nombre, fecha, médico, cédula, firma, contacto, tratamiento y días de reposo, y la colaboradora aún no tiene servicio del IMSS.",
+   "doc": "<b>Consultorio Médico Particular</b><br>Av. Juárez 120, Col. Centro · Tel. 55 1234 5678<br>Dr. Alejandro Ruiz Méndez · Céd. Prof. 8745123<br><br>Paciente: Ana Gómez Torres<br>Fecha: 10 de noviembre de 2026<br><br>Dx y tratamiento: Faringitis aguda. Amoxicilina 500 mg c/8 h por 7 días.<br>Reposo: 2 días (del 10 al 11 de noviembre de 2026)<br><br>Firma: <i>[firma]</i>"
+  },
+  {
+   "pregunta": "Luis, 1 año en la empresa con IMSS vigente, entrega este justificante:",
+   "opciones": [
+    "Se rechaza: cuenta con IMSS y debe presentar incapacidad del IMSS",
+    "Se acepta porque cumple todos los requisitos",
+    "Se acepta si trae ticket"
+   ],
+   "correcta": 0,
+   "explicacion": "Aunque el documento esté completo, quien tiene IMSS solo justifica con incapacidad del IMSS.",
+   "doc": "<b>Consultorio Médico Particular</b><br>Av. Juárez 120, Col. Centro · Tel. 55 1234 5678<br>Dr. Alejandro Ruiz Méndez · Céd. Prof. 8745123<br><br>Paciente: Luis Herrera Paz<br>Fecha: 12 de noviembre de 2026<br><br>Dx y tratamiento: Faringitis aguda. Amoxicilina 500 mg c/8 h por 7 días.<br>Reposo: 1 día (12 de noviembre de 2026)<br><br>Firma: <i>[firma]</i>"
+  },
+  {
+   "pregunta": "Karla, sin vigencia de IMSS todavía, entrega este justificante:",
+   "opciones": [
+    "Se rechaza: no tiene cédula profesional ni firma",
+    "Se acepta porque tiene membrete",
+    "Se acepta si el gerente lo autoriza"
+   ],
+   "correcta": 0,
+   "explicacion": "Documentos sin cédula o sin firma del médico no son válidos.",
+   "doc": "<b>Consultorio Médico Particular</b><br>Av. Juárez 120, Col. Centro · Tel. 55 1234 5678<br>Dr. Alejandro Ruiz Méndez · Céd. Prof. <i>(no indica)</i><br><br>Paciente: Karla Ríos Vega<br>Fecha: 14 de noviembre de 2026<br><br>Dx y tratamiento: Faringitis aguda. Amoxicilina 500 mg c/8 h por 7 días.<br>Reposo: 2 días (del 10 al 11 de noviembre de 2026)<br><br>Firma: <i>(sin firma)</i>"
+  },
+  {
+   "pregunta": "Diego, alta reciente sin vigencia de IMSS, faltó el 20 de noviembre y entrega:",
+   "opciones": [
+    "Se rechaza o se pide aclaración: la fecha no coincide con la ausencia",
+    "Se acepta: cumple los requisitos",
+    "Se acepta solo medio día"
+   ],
+   "correcta": 0,
+   "explicacion": "Recetas de fechas distintas a la ausencia, sin explicación médica, no se aceptan; RH puede pedir información adicional.",
+   "doc": "<b>Consultorio Médico Particular</b><br>Av. Juárez 120, Col. Centro · Tel. 55 1234 5678<br>Dr. Alejandro Ruiz Méndez · Céd. Prof. 8745123<br><br>Paciente: Diego Luna Sosa<br>Fecha: 2 de noviembre de 2026<br><br>Dx y tratamiento: Faringitis aguda. Amoxicilina 500 mg c/8 h por 7 días.<br>Reposo: 1 día (2 de noviembre de 2026)<br><br>Firma: <i>[firma]</i>"
+  },
+  {
+   "pregunta": "Sofía, sin vigencia de IMSS, solo entrega un ticket de farmacia por antibióticos del día de su falta. ¿Se acepta?",
+   "opciones": [
+    "No: el ticket es evidencia complementaria y no sustituye la receta",
+    "Sí, porque prueba que estuvo enferma",
+    "Sí, si el monto es alto"
+   ],
+   "correcta": 0,
+   "doc": "<b>Farmacia del Ahorro</b><br>Ticket #44821 · 18/11/2026<br>Amoxicilina 500 mg ........ $189.00<br>Paracetamol 500 mg ....... $45.00<br>Total ....................... $234.00"
+  },
+  {
+   "pregunta": "Es el tercer justificante de Pedro por enfermedad en 80 días, todos válidos. ¿Qué procede?",
+   "opciones": [
+    "Aceptarlo y que RH revise el caso por recurrencia",
+    "Rechazarlo automáticamente",
+    "Iniciar disciplina progresiva",
+    "Pedirle que renuncie"
+   ],
+   "correcta": 0,
+   "explicacion": "3 eventos en 90 días activan una revisión de RH, no un rechazo automático.",
+   "doc": "<b>Expediente de Pedro M.</b><br>05/09/2026 · Incapacidad IMSS (2 días)<br>02/10/2026 · Incapacidad IMSS (1 día)<br>24/11/2026 · Incapacidad IMSS (2 días)"
+  }
+ ]
+}

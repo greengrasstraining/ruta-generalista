@@ -1,0 +1,35 @@
+{
+ "id": "M7-10",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q04",
+ "puntos": 30,
+ "minutos": 53,
+ "src": "M7-Q04.m4a",
+ "intro": "\"En la última semana he recibido reconocimiento o elogios por un trabajo bien hecho\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "En la última semana he recibido reconocimiento o elogios por un trabajo bien hecho",
+    "Hay alguien en mi trabajo que estimula mi desarrollo personal y profesional",
+    "Tengo un(a) mejor amigo(a) en el trabajo"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "Quien se siente poco reconocido es… más propenso a renunciar el siguiente año.",
+   "opciones": [
+    "3 veces",
+    "10 veces",
+    "Igual de",
+    "1.5 veces"
+   ],
+   "correcta": 0,
+   "explicacion": "Solo el 25% está de acuerdo; en los mejores equipos, 60%. Quien no se siente reconocido tiene 3 veces más probabilidad de renunciar.",
+   "t": 3016
+  }
+ ]
+}

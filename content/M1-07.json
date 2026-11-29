@@ -1,0 +1,52 @@
+{
+ "id": "M1-07",
+ "modulo": "Módulo 1 · Cultura Green Grass",
+ "tipo": "clasificar",
+ "etiqueta": "Actividad",
+ "titulo": "¿Modelo a seguir o qué evitar?",
+ "puntos": 60,
+ "minutos": 4,
+ "intro": "Clasifica cada conducta observada en sucursal.",
+ "categorias": [
+  "Modelo a seguir",
+  "Qué evitar"
+ ],
+ "items": [
+  {
+   "t": "Llega 15 minutos antes y deja su estación lista antes del rush",
+   "c": "Modelo a seguir"
+  },
+  {
+   "t": "Empieza a preparar cuando ya hay fila",
+   "c": "Qué evitar"
+  },
+  {
+   "t": "Sirve \"al tanteo\", sin báscula",
+   "c": "Qué evitar"
+  },
+  {
+   "t": "Acomoda lo más reciente atrás y anota lo que queda (PEPS)",
+   "c": "Modelo a seguir"
+  },
+  {
+   "t": "Deja cuchillos en la tarja y trapos mojados hechos bola",
+   "c": "Qué evitar"
+  },
+  {
+   "t": "Dice \"así se ha hecho siempre\" ante una propuesta de mejora",
+   "c": "Qué evitar"
+  },
+  {
+   "t": "Revisa antes de entregar y ayuda a otros a detectar errores",
+   "c": "Modelo a seguir"
+  },
+  {
+   "t": "Avisa con tiempo cuando se le complica una entrega",
+   "c": "Modelo a seguir"
+  },
+  {
+   "t": "Usa químicos de limpieza \"al ojo\"",
+   "c": "Qué evitar"
+  }
+ ]
+}

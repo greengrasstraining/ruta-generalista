@@ -1,0 +1,102 @@
+{
+ "id": "M3-05",
+ "modulo": "Módulo 3 · Integración y retención",
+ "tipo": "caso",
+ "etiqueta": "Caso práctico",
+ "titulo": "Caso: \"se me van los nuevos\"",
+ "puntos": 100,
+ "minutos": 6,
+ "maxPts": 30,
+ "pasos": 3,
+ "intro": "Una sucursal perdió a 3 de sus 4 ingresos del último mes.",
+ "inicio": "a",
+ "nodos": {
+  "a": {
+   "titulo": "El diagnóstico",
+   "texto": "<p>Revisas los datos: 3 de 4 nuevos Greeners renunciaron antes de 30 días. En las entrevistas de salida dos dijeron: \"nadie me explicaba nada\".</p>",
+   "pregunta": "¿Qué revisas primero con el Gerente de Sucursal?",
+   "opciones": [
+    {
+     "t": "Cómo se recibió a cada nuevo: bienvenida, entrenador asignado, check-ins y Green Passport",
+     "ir": "b",
+     "pts": 10,
+     "fb": "Bien: los indicadores de los primeros 30 días muestran dónde se rompió el acompañamiento."
+    },
+    {
+     "t": "El sueldo, porque seguro se fueron por dinero",
+     "ir": "b",
+     "pts": 0,
+     "fb": "Las salidas mencionan falta de acompañamiento, no dinero. Empieza por los datos."
+    }
+   ]
+  },
+  "b": {
+   "titulo": "Lo que encuentras",
+   "texto": "<p>El gerente admite que, por falta de personal, los nuevos empezaban directo en producción y \"el que estuviera libre\" les explicaba.</p>",
+   "pregunta": "¿Qué le recomiendas?",
+   "opciones": [
+    {
+     "t": "Asignar siempre un entrenador, hacer el ritual de 5 minutos diario la primera semana y la revisión de los días 15 y 30",
+     "ir": "c",
+     "pts": 10,
+     "fb": "Exacto: son los mandamientos 7, 8 y 9."
+    },
+    {
+     "t": "Contratar a más gente para compensar las bajas",
+     "ir": "c2",
+     "pts": 0,
+     "fb": "Contratar sin corregir la integración solo repite el problema."
+    }
+   ]
+  },
+  "c": {
+   "titulo": "Seguimiento",
+   "texto": "<p>El gerente acepta. Quieres asegurarte de que el cambio sí ocurra.</p>",
+   "pregunta": "¿Cómo le das seguimiento?",
+   "opciones": [
+    {
+     "t": "Medir semanalmente bienvenida, entrenador asignado, check-ins y permanencia a 30 días contra sus metas",
+     "ir": "finOk",
+     "pts": 10
+    },
+    {
+     "t": "Confiar en lo que te diga el gerente",
+     "ir": "finParcial",
+     "pts": 0
+    }
+   ]
+  },
+  "c2": {
+   "titulo": "Un mes después",
+   "texto": "<p>Entraron 4 personas más y ya se fueron 2.</p>",
+   "pregunta": "¿Qué haces ahora?",
+   "opciones": [
+    {
+     "t": "Implemento con el gerente la ruta de 30 días con entrenador asignado y la mido cada semana",
+     "ir": "finParcial",
+     "pts": 5
+    },
+    {
+     "t": "Sigo reclutando",
+     "ir": "finMal",
+     "pts": 0
+    }
+   ]
+  },
+  "finOk": {
+   "fin": "ok",
+   "titulo": "Retención en camino",
+   "texto": "<p>Diagnosticaste con datos, recomendaste las prácticas de la guía de 30 días y estableciste un seguimiento medible. Así se reduce la rotación temprana.</p>"
+  },
+  "finParcial": {
+   "fin": "parcial",
+   "titulo": "Buen intento",
+   "texto": "<p>Llegaste a la solución, pero sin medir o con retraso. Recuerda: el acompañamiento se mide (meta 100% en bienvenida, entrenador y check-ins; permanencia a 30 días mayor a 90%).</p>"
+  },
+  "finMal": {
+   "fin": "mal",
+   "titulo": "El problema sigue",
+   "texto": "<p>Reclutar más sin corregir la integración aumenta costos y rotación. El liderazgo en los primeros 30 días define si el colaborador se queda o se va.</p>"
+  }
+ }
+}

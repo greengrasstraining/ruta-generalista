@@ -1,0 +1,25 @@
+{
+ "id": "M5-07",
+ "modulo": "Módulo 5 · Incidencias y prestaciones",
+ "tipo": "audio",
+ "etiqueta": "Audio",
+ "titulo": "Escucha: la duda de vacaciones de Carla",
+ "puntos": 50,
+ "minutos": 3,
+ "src": "M5-07-vacaciones-carla.m4a",
+ "intro": "Una colaboradora te llama con dudas de sus vacaciones. Escucha y responde.",
+ "preguntas": [
+  {
+   "pregunta": "Con lo que dijo Carla, ¿qué le corresponde?",
+   "opciones": [
+    "16 días, que deben programarse de inmediato porque ya venció el plazo de 6 meses",
+    "Perdió sus vacaciones por no tomarlas",
+    "12 días pagados en dinero",
+    "14 días que puede tomar el próximo año"
+   ],
+   "correcta": 0,
+   "explicacion": "Tiene 3 años cumplidos: 16 días. Los días no se pierden y el gerente debe programarlos ya.",
+   "t": 110
+  }
+ ]
+}

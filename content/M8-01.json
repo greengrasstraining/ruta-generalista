@@ -1,0 +1,138 @@
+{
+ "id": "M8-01",
+ "modulo": "Módulo 8 · Certificación final",
+ "tipo": "caso",
+ "etiqueta": "Caso integrador",
+ "titulo": "Caso integrador: tu primera visita a Sucursal Reforma",
+ "puntos": 200,
+ "minutos": 12,
+ "maxPts": 60,
+ "pasos": 6,
+ "intro": "Aplica todo lo aprendido en una visita real de generalista.",
+ "inicio": "a",
+ "nodos": {
+  "a": {
+   "titulo": "Llegada",
+   "texto": "<p>Llegas a las 8:45. La tienda abre a las 9:00. Un Salad nuevo, en su segundo día, está lavando loza; nadie le ha asignado entrenador. Otro Salad trae playera negra con estampado.</p>",
+   "pregunta": "¿Qué atiendes primero con el Gerente de Sucursal?",
+   "opciones": [
+    {
+     "t": "Que el nuevo tenga entrenador asignado y trabaje en su estación con guía, y recordar el Dress Code al otro Salad",
+     "ir": "b",
+     "pts": 10
+    },
+    {
+     "t": "Solo el uniforme: lo del nuevo es decisión operativa",
+     "ir": "b",
+     "pts": 0,
+     "fb": "Asignar loza y no tener entrenador pone en riesgo la permanencia del nuevo."
+    }
+   ]
+  },
+  "b": {
+   "titulo": "La rotación",
+   "texto": "<p>El gerente comenta que en los últimos 12 meses tuvo 11 bajas con una plantilla ideal de 8.</p>",
+   "pregunta": "¿Cuál es su rotación rolling?",
+   "opciones": [
+    {
+     "t": "137.5%",
+     "ir": "c",
+     "pts": 10
+    },
+    {
+     "t": "72.7%",
+     "ir": "c",
+     "pts": 0,
+     "fb": "11 ÷ 8 × 100 = 137.5%."
+    },
+    {
+     "t": "11%",
+     "ir": "c",
+     "pts": 0,
+     "fb": "11 ÷ 8 × 100 = 137.5%."
+    }
+   ]
+  },
+  "c": {
+   "titulo": "Un candidato",
+   "texto": "<p>El gerente quiere contratar hoy a un candidato referido que \"ya trabajó en la sucursal de Querétaro\".</p>",
+   "pregunta": "¿Qué haces?",
+   "opciones": [
+    {
+     "t": "Valido su CURP; si ya laboró en el grupo, el proceso se cancela por la política de no reingresos",
+     "ir": "d",
+     "pts": 10
+    },
+    {
+     "t": "Lo contrato si la entrevista STAR sale bien",
+     "ir": "d",
+     "pts": 0,
+     "fb": "Ninguna calificación permite un reingreso."
+    }
+   ]
+  },
+  "d": {
+   "titulo": "Una disciplina",
+   "texto": "<p>El gerente quiere levantar un acta a una colaboradora por no registrar su asistencia en Sesame. Es la primera vez documentada.</p>",
+   "pregunta": "¿Qué medida corresponde?",
+   "opciones": [
+    {
+     "t": "Amonestación verbal registrada en el formulario",
+     "ir": "e",
+     "pts": 10
+    },
+    {
+     "t": "Acta administrativa, como pide el gerente",
+     "ir": "e",
+     "pts": 0,
+     "fb": "Primera vez de una falta no grave: amonestación verbal."
+    }
+   ]
+  },
+  "e": {
+   "titulo": "Un justificante",
+   "texto": "<p>Un colaborador con 2 años y IMSS vigente te entrega una receta de médico particular con cédula y firma.</p>",
+   "pregunta": "¿La aceptas?",
+   "opciones": [
+    {
+     "t": "No: con IMSS vigente solo se acepta incapacidad del IMSS",
+     "ir": "f",
+     "pts": 10
+    },
+    {
+     "t": "Sí: tiene cédula y firma",
+     "ir": "f",
+     "pts": 0,
+     "fb": "Los justificantes particulares solo aplican a quien aún no tiene IMSS."
+    }
+   ]
+  },
+  "f": {
+   "titulo": "Cierre de la visita",
+   "texto": "<p>Antes de irte, el gerente te dice: \"Mi gente está desmotivada, nadie sabe bien qué le toca hacer en cada turno\".</p>",
+   "pregunta": "¿Qué le recomiendas?",
+   "opciones": [
+    {
+     "t": "Trabajar la Q01: definir con cada quien cómo se ve la excelencia en su rol y revisarlo en las juntas que ya tiene",
+     "ir": "finOk",
+     "pts": 10
+    },
+    {
+     "t": "Organizar una convivencia de fin de semana",
+     "ir": "finParcial",
+     "pts": 0
+    }
+   ]
+  },
+  "finOk": {
+   "fin": "ok",
+   "titulo": "Visita de generalista certificado",
+   "texto": "<p>Cuidaste la integración, mediste la rotación, protegiste la política de no reingresos, aplicaste la escala de disciplina, validaste el justificante y diste una recomendación de compromiso desde la base de la pirámide.</p>"
+  },
+  "finParcial": {
+   "fin": "parcial",
+   "titulo": "Casi lo logras",
+   "texto": "<p>Una convivencia no resuelve la falta de claridad. Cuando nadie sabe qué se espera, la Q01 es la base de todo lo demás.</p>"
+  }
+ }
+}

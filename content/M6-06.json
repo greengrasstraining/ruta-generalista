@@ -1,0 +1,50 @@
+{
+ "id": "M6-06",
+ "modulo": "Módulo 6 · Desarrollo de talento",
+ "tipo": "simulador",
+ "sim": "ninebox",
+ "etiqueta": "Simulador",
+ "titulo": "Simulador: ubica en el 9-Box",
+ "puntos": 80,
+ "minutos": 5,
+ "intro": "Usa la matriz para ubicar a cada colaborador y responde.",
+ "retos": [
+  {
+   "pregunta": "Sofía es experta en su rol, entrena a otros y busca más responsabilidad. ¿Cuál ruta corresponde?",
+   "opciones": [
+    "Potencial listo ahora",
+    "Listo en 3 meses (foco en liderazgo)",
+    "Plan de mejora"
+   ],
+   "respuesta": 0
+  },
+  {
+   "pregunta": "Iván domina su rol y quiere crecer, pero le cuesta motivar al equipo. ¿Ruta?",
+   "opciones": [
+    "Potencial listo ahora",
+    "Listo en 3 meses (foco en liderazgo)",
+    "Plan de mejora"
+   ],
+   "respuesta": 1
+  },
+  {
+   "pregunta": "Marta lleva 6 meses en Aprendizaje y no realiza las actividades de su PID. ¿Ruta?",
+   "opciones": [
+    "Potencial listo ahora",
+    "Listo en 3 meses (foco en liderazgo)",
+    "Plan de mejora"
+   ],
+   "respuesta": 2
+  },
+  {
+   "pregunta": "¿Cuáles son los tres elementos del potencial?",
+   "opciones": [
+    "Aspiraciones, adaptabilidad y consistencia en el desempeño",
+    "Antigüedad, edad y escolaridad",
+    "Ventas, costo y merma",
+    "Puntualidad, uniforme y actitud"
+   ],
+   "respuesta": 0
+  }
+ ]
+}

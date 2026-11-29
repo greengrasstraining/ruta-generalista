@@ -1,0 +1,35 @@
+{
+ "id": "M7-15",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q10",
+ "puntos": 30,
+ "minutos": 39,
+ "src": "M7-Q10.m4a",
+ "intro": "\"Tengo un(a) mejor amigo(a) en el trabajo\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "Tengo un(a) mejor amigo(a) en el trabajo",
+    "Sé lo que se espera de mí en el trabajo",
+    "En la última semana he recibido reconocimiento o elogios por un trabajo bien hecho"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "¿Cuál es la necesidad emocional detrás de la Q10?",
+   "opciones": [
+    "La confianza mutua",
+    "El dinero",
+    "El reconocimiento público",
+    "La disciplina"
+   ],
+   "correcta": 0,
+   "explicacion": "La necesidad de fondo es la confianza mutua. Quien tiene un mejor amigo en el trabajo tiene 7 veces más probabilidad de estar comprometido; −28% de incidentes y +10% de rentabilidad.",
+   "t": 2212
+  }
+ ]
+}

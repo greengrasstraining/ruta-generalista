@@ -1,0 +1,136 @@
+{
+ "id": "M6-08",
+ "modulo": "Módulo 6 · Desarrollo de talento",
+ "tipo": "examen",
+ "etiqueta": "Examen",
+ "titulo": "Examen Módulo 6: Desarrollo de talento",
+ "puntos": 150,
+ "minutos": 10,
+ "aprobatorio": 80,
+ "intentos": 3,
+ "n": 10,
+ "retro": "final",
+ "intro": "10 preguntas aleatorias. Necesitas 80%.",
+ "banco": [
+  {
+   "pregunta": "¿Cuáles son las tres piezas del crecimiento?",
+   "opciones": [
+    "Certificación de roles, evaluación de desempeño y evaluación de potencial",
+    "Antigüedad, edad y sueldo",
+    "Ventas, costo y merma",
+    "Cursos, libros y videos"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuáles son los tres niveles de dominio?",
+   "opciones": [
+    "Aprendizaje, Apropiación y Asesoramiento",
+    "Básico, intermedio y avanzado",
+    "Junior, senior y master",
+    "Bajo, medio y alto"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué nivel abre la puerta a la promoción?",
+   "opciones": [
+    "Asesoramiento",
+    "Aprendizaje",
+    "Apropiación",
+    "Ninguno"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuándo hace el colaborador su autoevaluación?",
+   "opciones": [
+    "Una semana antes de la conversación",
+    "Durante la conversación",
+    "Un mes después",
+    "No la hace"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué porcentaje del PID corresponde a la experiencia práctica?",
+   "opciones": [
+    "70%",
+    "20%",
+    "10%",
+    "50%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Coaching y mentoría corresponden al…",
+   "opciones": [
+    "20% social",
+    "70% experiencia",
+    "10% formal",
+    "100%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántas competencias se eligen para el PID trimestral?",
+   "opciones": [
+    "3",
+    "1",
+    "5",
+    "10"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Por cuánto tiempo se da seguimiento a los acuerdos del PID?",
+   "opciones": [
+    "3 meses",
+    "1 semana",
+    "1 año",
+    "6 meses"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un colaborador con menos de 3 meses en el rol en el cuadrante de plan de mejora…",
+   "opciones": [
+    "Es normal: forma parte de su curva de aprendizaje",
+    "Debe salir de la empresa",
+    "Debe recibir un acta",
+    "Debe ser promovido"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué significa \"listo en 3 meses (foco en liderazgo)\"?",
+   "opciones": [
+    "Debe trabajar su capacidad de inspirar y motivar antes de más responsabilidad",
+    "Puede ascender hoy",
+    "Necesita un plan de mejora",
+    "Debe cambiar de sucursal"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La evaluación definitiva de desempeño se define…",
+   "opciones": [
+    "De común acuerdo entre colaborador y jefe",
+    "Solo por el jefe",
+    "Solo por RH",
+    "Por sorteo"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Los tres elementos del potencial son…",
+   "opciones": [
+    "Aspiraciones, adaptabilidad y consistencia en el desempeño",
+    "Edad, antigüedad y escolaridad",
+    "Puntualidad, uniforme y actitud",
+    "Ventas, ticket y NPS"
+   ],
+   "correcta": 0
+  }
+ ]
+}

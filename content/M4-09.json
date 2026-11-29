@@ -1,0 +1,14 @@
+{
+ "id": "M4-09",
+ "modulo": "Módulo 4 · Normas y disciplina",
+ "tipo": "abierta",
+ "etiqueta": "Práctica escrita",
+ "titulo": "Redacta la descripción de hechos",
+ "puntos": 60,
+ "minutos": 8,
+ "minCaracteres": 250,
+ "intro": "Tu respuesta será revisada por Recursos Humanos.",
+ "contexto": "<p>Hoy a las 14:20 en la Sucursal Insurgentes, la subgerente Ana L. vio a Jorge M. (Salad) usando su celular en la barra mientras había 4 clientes esperando. Ana le pidió guardarlo y Jorge contestó que \"estaba en su descanso\", aunque su descanso estaba programado a las 16:00. El runner Pedro S. presenció los hechos. Es la primera vez que se le documenta esta falta.</p>",
+ "pregunta": "Escribe la descripción de hechos para la Solicitud de Disciplina Progresiva e indica qué medida corresponde y por qué.",
+ "guia": "<ul><li>Fecha, hora aproximada y lugar.</li><li>Nombre y puesto del colaborador y de los testigos.</li><li>Hechos observables, sin adjetivos ni opiniones.</li><li>Cláusula que se incumple (Cláusula 9: uso del celular durante la operación).</li><li>Medida: amonestación verbal por ser la primera vez, registrada en el formulario.</li></ul>"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "M5-03",
+ "modulo": "Módulo 5 · Incidencias y prestaciones",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Justificantes médicos: IMSS o particular",
+ "puntos": 50,
+ "minutos": 7,
+ "intro": "Cuándo se acepta una incapacidad del IMSS y cuándo un justificante particular.",
+ "tarjetas": [
+  {
+   "titulo": "La regla general",
+   "html": "<table><tr><th>Situación</th><th>Documento válido</th></tr><tr><td>Cuenta con servicio médico del IMSS</td><td><b>Solo incapacidad del IMSS</b>. No se aceptan justificantes particulares.</td></tr><tr><td>Aún no cuenta con IMSS (por ejemplo, alta reciente sin vigencia de derechos)</td><td>Justificante de médico particular que cumpla los requisitos.</td></tr></table><div class=\"clave\">RH confirma en cada caso si el colaborador tenía IMSS en la fecha de la ausencia.</div>"
+  },
+  {
+   "titulo": "Requisitos del justificante particular",
+   "html": "<ul><li>Nombre completo del paciente</li><li>Fecha de la consulta</li><li>Nombre completo del médico, <b>cédula profesional</b> y firma</li><li>Contacto verificable y datos del consultorio</li><li>Indicaciones o tratamiento</li><li>Si hay reposo: número de días y fechas</li></ul><p>El ticket de farmacia es evidencia complementaria y <b>no sustituye</b> la receta.</p>"
+  },
+  {
+   "titulo": "Plazos y validación",
+   "html": "<ul><li>Aviso al gerente antes del turno o en cuanto se pueda.</li><li>Foto o copia del documento en <b>24 horas</b>; las incapacidades del IMSS se registran en Sesame.</li><li>RH puede verificar cédula, consultorio, contacto, fechas y congruencia.</li><li>Con <b>3 ausencias por enfermedad en 90 días</b>, RH revisa el caso (no es rechazo automático).</li></ul><div class=\"clave\">La sola sospecha no basta para sancionar: primero se valida.</div>"
+  },
+  {
+   "pregunta": "Un Salad con 2 años en la empresa y IMSS vigente entrega una receta de consultorio de farmacia. ¿Se acepta?",
+   "opciones": [
+    "No: si cuenta con IMSS, solo se acepta incapacidad del IMSS",
+    "Sí, si tiene cédula profesional",
+    "Sí, si trae ticket de farmacia",
+    "Sí, si es menor a 3 días"
+   ],
+   "correcta": 0,
+   "explicacion": "El justificante particular solo aplica a quien aún no cuenta con servicio médico del IMSS."
+  }
+ ]
+}

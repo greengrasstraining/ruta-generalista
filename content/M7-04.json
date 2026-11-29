@@ -1,0 +1,79 @@
+{
+ "id": "M7-04",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "caso",
+ "etiqueta": "Caso práctico",
+ "titulo": "Caso: diagnóstico de compromiso en Sucursal Satélite",
+ "puntos": 100,
+ "minutos": 6,
+ "maxPts": 30,
+ "pasos": 3,
+ "intro": "Usa la Q12 para ayudar a un gerente a entender a su equipo.",
+ "inicio": "a",
+ "nodos": {
+  "a": {
+   "titulo": "Lo que escuchas",
+   "texto": "<p>En entrevistas con el equipo escuchas: \"Aquí nadie te dice nada cuando haces algo bien\" y \"Siempre faltan charolas y la báscula no sirve\".</p>",
+   "pregunta": "¿Qué preguntas Q12 están fallando?",
+   "opciones": [
+    {
+     "t": "Q04 (reconocimiento) y Q02 (materiales y equipo)",
+     "ir": "b",
+     "pts": 10
+    },
+    {
+     "t": "Q10 (mejor amigo) y Q12 (crecimiento)",
+     "ir": "b",
+     "pts": 0,
+     "fb": "Las frases hablan de reconocimiento y de materiales: Q04 y Q02."
+    }
+   ]
+  },
+  "b": {
+   "titulo": "Por dónde empezar",
+   "texto": "<p>El gerente quiere empezar con un \"empleado del mes\".</p>",
+   "pregunta": "¿Qué le sugieres?",
+   "opciones": [
+    {
+     "t": "Empezar por la base (Q02): preguntar \"¿qué te impide ser productivo?\" y resolver báscula y charolas; luego reconocimiento frecuente y específico",
+     "ir": "c",
+     "pts": 10,
+     "fb": "La pirámide se construye desde la base, y el reconocimiento debe ser auténtico, significativo y frecuente."
+    },
+    {
+     "t": "Hacer el empleado del mes y ya",
+     "ir": "c",
+     "pts": 0,
+     "fb": "Un reconocimiento genérico y mensual no cumple la \"última semana\" ni es significativo."
+    }
+   ]
+  },
+  "c": {
+   "titulo": "El reconocimiento",
+   "texto": "<p>Ahora toca trabajar la Q04.</p>",
+   "pregunta": "¿Qué reconocimiento recomiendas?",
+   "opciones": [
+    {
+     "t": "Semanal, específico (\"hoy armaste 40 pedidos sin errores\") y como a cada quien le gusta, preguntándolo antes",
+     "ir": "finOk",
+     "pts": 10
+    },
+    {
+     "t": "Un correo general cada viernes felicitando a todos",
+     "ir": "finParcial",
+     "pts": 0
+    }
+   ]
+  },
+  "finOk": {
+   "fin": "ok",
+   "titulo": "Diagnóstico sólido",
+   "texto": "<p>Identificaste las Q que fallan, empezaste por la base de la pirámide y propusiste un reconocimiento auténtico, significativo y motivador.</p>"
+  },
+  "finParcial": {
+   "fin": "parcial",
+   "titulo": "Reconocimiento poco efectivo",
+   "texto": "<p>Un correo general \"por cumplir\" no es auténtico. El reconocimiento debe ser frecuente, específico y como le importa a cada persona.</p>"
+  }
+ }
+}

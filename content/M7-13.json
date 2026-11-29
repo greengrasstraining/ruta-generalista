@@ -1,0 +1,35 @@
+{
+ "id": "M7-13",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q08",
+ "puntos": 30,
+ "minutos": 31,
+ "src": "M7-Q08.m4a",
+ "intro": "\"La misión o propósito de la empresa hace que sienta que mi trabajo es importante\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "La misión o propósito de la empresa hace que sienta que mi trabajo es importante",
+    "Durante los últimos 6 meses alguien en el trabajo me ha hablado sobre mi progreso",
+    "Tengo el equipo y los materiales que necesito para hacer bien mi trabajo"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "¿Qué aprendió el obrero del \"tornillo número 7\"?",
+   "opciones": [
+    "Que su trabajo mantenía la integridad del auto y cuidaba vidas",
+    "Que debía apretar más rápido",
+    "Que su trabajo era aburrido",
+    "Que debía cambiar de puesto"
+   ],
+   "correcta": 0,
+   "explicacion": "Solo 1 de cada 3 está de acuerdo. Mejorarla da −34% de ausentismo y +19% de calidad. Historia del \"tornillo número 7\": el obrero que entendió que salvaba vidas.",
+   "t": 1723
+  }
+ ]
+}

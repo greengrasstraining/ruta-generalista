@@ -1,0 +1,49 @@
+{
+ "id": "M6-02",
+ "modulo": "Módulo 6 · Desarrollo de talento",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "El modelo de desarrollo",
+ "puntos": 50,
+ "minutos": 7,
+ "intro": "Certificación, desempeño, potencial y los tres niveles de dominio.",
+ "tarjetas": [
+  {
+   "titulo": "Tres piezas que trabajan juntas",
+   "html": "<ul><li><b>Certificación de roles:</b> cada rol tiene un perfil de éxito; certificarse confirma que domina lo básico con autonomía.</li><li><b>Evaluación de desempeño:</b> periódica, con autoevaluación y conversación de desarrollo con su gerente.</li><li><b>Evaluación de potencial:</b> el Gerente de Sucursal y el Supervisor de Zona evalúan la capacidad de crecer.</li></ul>"
+  },
+  {
+   "titulo": "Esquema de desarrollo en 5 pasos",
+   "html": "<ol><li><b>Función básica:</b> conocer lo clave para contribuir desde el inicio.</li><li><b>Perfil de éxito:</b> qué se espera para sobresalir.</li><li><b>Autoevaluación:</b> reflexionar e identificar brechas.</li><li><b>Conversación y guía de desarrollo:</b> plan personalizado y medible.</li><li><b>Criterios de promoción:</b> el camino al siguiente nivel.</li></ol>"
+  },
+  {
+   "titulo": "Progresión de carrera",
+   "html": "<p>La ruta inicia en las estaciones básicas (<b>Barra, Caja, Runner y Producción</b>) y avanza hacia <b>Salad Master, Delivery, Trainer, Subgerente y Gerente</b>, hasta <b>Supervisor</b>. En Casual Dining se agregan Hostess, Mesero y Loza, y existe la rama culinaria (Líder de Cocina, Sous Chef). Quien viene de Fast Food se valida en los roles que le faltan.</p><div class=\"clave\">El crecimiento depende del compromiso del colaborador y de su gerente, de cumplir las certificaciones y de mantener comunicación constante.</div>"
+  },
+  {
+   "pregunta": "¿Quiénes evalúan el potencial de un colaborador?",
+   "opciones": [
+    "El Gerente de Sucursal y el Supervisor de Zona, en conjunto",
+    "Solo el colaborador",
+    "Solo RH",
+    "El Entrenador"
+   ],
+   "correcta": 0
+  },
+  {
+   "titulo": "Los tres niveles de dominio",
+   "html": "<table><tr><th>Nivel</th><th>Qué significa</th></tr><tr><td>●○○ Aprendizaje</td><td>Aprende a realizar las tareas y los estándares. Es normal que alguien nuevo en el rol empiece aquí.</td></tr><tr><td>●●○ Apropiación</td><td>Domina las tareas con eficiencia y sin supervisión constante.</td></tr><tr><td>●●● Asesoramiento</td><td>Es experto, enseña a otros y lidera con el ejemplo. Abre la puerta a la promoción.</td></tr></table>"
+  },
+  {
+   "pregunta": "Un Greener domina la barra sin supervisión, pero todavía no entrena a nadie. ¿En qué nivel está?",
+   "opciones": [
+    "Apropiación",
+    "Aprendizaje",
+    "Asesoramiento",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "Apropiación es dominio completo sin supervisión; Asesoramiento ya implica enseñar a otros."
+  }
+ ]
+}

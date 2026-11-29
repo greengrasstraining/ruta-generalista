@@ -1,0 +1,79 @@
+{
+ "id": "M6-07",
+ "modulo": "Módulo 6 · Desarrollo de talento",
+ "tipo": "caso",
+ "etiqueta": "Caso práctico",
+ "titulo": "Caso: la conversación de desempeño de Raúl",
+ "puntos": 100,
+ "minutos": 6,
+ "maxPts": 30,
+ "pasos": 3,
+ "intro": "Acompañas a un Gerente de Sucursal en la conversación con su Subgerente.",
+ "inicio": "a",
+ "nodos": {
+  "a": {
+   "titulo": "Antes de la conversación",
+   "texto": "<p>El gerente te dice: \"Ya tengo lista la evaluación de Raúl, se la voy a leer y que la firme.\"</p>",
+   "pregunta": "¿Qué le recomiendas?",
+   "opciones": [
+    {
+     "t": "Que Raúl haga su autoevaluación una semana antes y que la conversación sea uno a uno para llegar a un acuerdo",
+     "ir": "b",
+     "pts": 10,
+     "fb": "Así marca el proceso: autoevaluación, conversación y evaluación de común acuerdo."
+    },
+    {
+     "t": "Que se la lea rápido para no quitarle tiempo a la operación",
+     "ir": "b",
+     "pts": 0,
+     "fb": "La evaluación se acuerda en conversación, no se impone."
+    }
+   ]
+  },
+  "b": {
+   "titulo": "La discrepancia",
+   "texto": "<p>Raúl se ubica en Asesoramiento en \"liderazgo\"; el gerente lo ve en Apropiación porque no ha entrenado a nadie.</p>",
+   "pregunta": "¿Cómo se resuelve?",
+   "opciones": [
+    {
+     "t": "Raúl argumenta con ejemplos, escucha al gerente y acuerdan la evaluación final con base en evidencia",
+     "ir": "c",
+     "pts": 10
+    },
+    {
+     "t": "Gana la opinión del gerente sin discutir",
+     "ir": "c",
+     "pts": 0,
+     "fb": "Se busca un acuerdo con base en ejemplos; puede coincidir o no con la autoevaluación."
+    }
+   ]
+  },
+  "c": {
+   "titulo": "El plan",
+   "texto": "<p>Acuerdan trabajar liderazgo.</p>",
+   "pregunta": "¿Qué plan cumple el modelo?",
+   "opciones": [
+    {
+     "t": "Entrenar a dos nuevos ingresos (70%), coaching quincenal con el gerente (20%) y un curso de liderazgo (10%), con seguimiento de 3 meses en el PID",
+     "ir": "finOk",
+     "pts": 10
+    },
+    {
+     "t": "Tomar tres cursos de liderazgo",
+     "ir": "finParcial",
+     "pts": 0
+    }
+   ]
+  },
+  "finOk": {
+   "fin": "ok",
+   "titulo": "Conversación bien llevada",
+   "texto": "<p>Autoevaluación previa, acuerdo con evidencia y un PID 70/20/10 con seguimiento: así se desarrolla el talento en Green Grass.</p>"
+  },
+  "finParcial": {
+   "fin": "parcial",
+   "titulo": "Plan incompleto",
+   "texto": "<p>Los cursos son solo el 10%. El 70% del desarrollo viene de la experiencia práctica y el 20% de la interacción con otros.</p>"
+  }
+ }
+}

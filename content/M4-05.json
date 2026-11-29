@@ -1,0 +1,19 @@
+{
+ "id": "M4-05",
+ "modulo": "Módulo 4 · Normas y disciplina",
+ "tipo": "ordenar",
+ "etiqueta": "Actividad",
+ "titulo": "Ordena el procedimiento de disciplina",
+ "puntos": 60,
+ "minutos": 4,
+ "intro": "Del momento en que ocurre la falta hasta el seguimiento.",
+ "items": [
+  "El jefe directo investiga: evidencias, testigos e indicadores",
+  "El jefe directo llena la Solicitud de Disciplina Progresiva",
+  "El generalista valida hechos, tema y medida contra la Matriz de Sanciones",
+  "Se obtiene la autorización del Supervisor de Zona, si es acta o rescisión",
+  "El generalista envía el documento en PDF al solicitante",
+  "Sesión privada con el colaborador y un testigo para firmar",
+  "Se archiva el documento firmado y se da seguimiento a la conducta"
+ ]
+}

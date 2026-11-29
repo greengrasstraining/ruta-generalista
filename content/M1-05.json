@@ -1,0 +1,39 @@
+{
+ "id": "M1-05",
+ "modulo": "Módulo 1 · Cultura Green Grass",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Las 5 formas de ser y el Decálogo del Greener",
+ "puntos": 50,
+ "minutos": 6,
+ "intro": "Cómo se ve la cultura en el día a día con clientes y equipo.",
+ "tarjetas": [
+  {
+   "titulo": "Nuestras 5 formas de ser",
+   "html": "<ol><li><b>Sé cálido:</b> ofrece pertenencia; saluda al cliente con contacto visual en cuanto entra y anticípate a sus necesidades.</li><li><b>Sé auténtico:</b> conecta, descubre necesidades y supera expectativas: ¡haz magia!</li><li><b>Aprende, comparte y diviértete:</b> si no sabes algo, investiga o pide ayuda; comparte lo que sabes.</li><li><b>Sé considerado:</b> si ves algo que hay que hacer, hazlo; reconoce a tus compañeros y sé puntual.</li><li><b>Comprométete:</b> refleja los valores y expresa tus puntos de vista.</li></ol>"
+  },
+  {
+   "pregunta": "Un colaborador llega tarde con frecuencia y no reconoce el trabajo de sus compañeros. ¿Qué forma de ser está incumpliendo?",
+   "opciones": [
+    "Sé considerado",
+    "Sé auténtico",
+    "Sé cálido",
+    "Aprende, comparte y diviértete"
+   ],
+   "correcta": 0,
+   "explicacion": "\"Sé considerado\" incluye reconocer el esfuerzo de los compañeros y ser puntual todos los días."
+  },
+  {
+   "titulo": "Decálogo del Greener (1 a 5)",
+   "html": "<ol><li><b>Vibra tu propósito:</b> ama lo que haces y recuerda por qué lo haces.</li><li><b>Fluye en el orden:</b> la limpieza empieza contigo.</li><li><b>Somos uno:</b> apoya, cubre y pasa el balón a tiempo.</li><li><b>Mejora continua:</b> ajustes pequeños y precisos que elevan la calidad.</li><li><b>Level Up:</b> micromejoras continuas generan cambios gigantes.</li></ol>"
+  },
+  {
+   "titulo": "Decálogo del Greener (6 a 10)",
+   "html": "<ol start=\"6\"><li><b>Enfócate:</b> responsable de tu área, imagen y tiempos.</li><li><b>Vibra bonito:</b> cuida la energía del lugar.</li><li><b>Sé auténtico:</b> lo que dices es lo que haces.</li><li><b>Conecta:</b> buena relación con compañeros, jefe y cliente.</li><li><b>Retroalimentación que nutre:</b> pide retro para realzar lo bueno y corregir lo mejorable.</li></ol><div class=\"clave\">Cierre del manual: \"Vibra tu propósito, fluye en el orden, y recuerda: somos uno.\"</div>"
+  },
+  {
+   "titulo": "El decálogo en la práctica",
+   "html": "<table><tr><th>Momento</th><th>Modelo a seguir</th></tr><tr><td>Apertura</td><td>Llega 15 minutos antes, con uniforme completo y estación lista.</td></tr><tr><td>Cierre</td><td>Tapa botes, limpia su área, cuelga trapos limpios.</td></tr><tr><td>Inventario</td><td>Revisa fecha y etiqueta, acomoda lo más reciente atrás (PEPS) y anota.</td></tr><tr><td>Porciones</td><td>Usa báscula, tara y sirve el gramaje exacto.</td></tr><tr><td>Higiene</td><td>Lavado de manos, cofia y mandil limpio; desinfecta con los tiempos correctos.</td></tr></table>"
+  }
+ ]
+}

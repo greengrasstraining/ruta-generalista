@@ -1,0 +1,156 @@
+{
+ "id": "M4-10",
+ "modulo": "Módulo 4 · Normas y disciplina",
+ "tipo": "examen",
+ "etiqueta": "Examen",
+ "titulo": "Examen Módulo 4: Normas y disciplina",
+ "puntos": 150,
+ "minutos": 12,
+ "aprobatorio": 80,
+ "intentos": 3,
+ "n": 12,
+ "retro": "final",
+ "intro": "12 preguntas aleatorias. Necesitas 80%.",
+ "banco": [
+  {
+   "pregunta": "¿Cuál es la escala oficial de disciplina progresiva?",
+   "opciones": [
+    "Amonestación verbal, reporte de hechos, acta administrativa, rescisión",
+    "Retroalimentación, amonestación escrita, acta, suspensión, rescisión",
+    "Amonestación verbal con reporte, acta, rescisión",
+    "Acta, suspensión, rescisión"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántos minutos de tolerancia hay para la entrada?",
+   "opciones": [
+    "10",
+    "5",
+    "15",
+    "0"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuántos retardos equivalen a una falta?",
+   "opciones": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué medidas requieren autorización del Supervisor de Zona en tiendas?",
+   "opciones": [
+    "Acta administrativa y rescisión",
+    "Todas",
+    "Solo la amonestación verbal",
+    "Ninguna"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuándo debe iniciarse el proceso de disciplina?",
+   "opciones": [
+    "El mismo día o máximo 3 días después de conocer la falta",
+    "Dentro del mes",
+    "Al acumular 3 faltas",
+    "Cuando lo decida RH"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Quién lleva el seguimiento del programa de disciplina progresiva?",
+   "opciones": [
+    "El Generalista de Recursos Humanos",
+    "El Supervisor de Zona",
+    "El Director General",
+    "El Entrenador"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué está prohibido respecto a familiares?",
+   "opciones": [
+    "Que familiares en 1er y 2º grado trabajen en la misma unidad",
+    "Que trabajen en la empresa",
+    "Que se refieran entre ellos",
+    "Nada, está permitido"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un colaborador se niega a firmar un reporte de hechos. ¿Qué procede?",
+   "opciones": [
+    "Firman los testigos y se le cita en oficinas con el generalista",
+    "Se le da de baja",
+    "Se rompe el documento",
+    "Se le suspende"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Robar producto la primera vez corresponde a…",
+   "opciones": [
+    "Rescisión (falta grave Art. 47)",
+    "Amonestación verbal",
+    "Reporte de hechos",
+    "Acta administrativa"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué uniforme corresponde a un Salad?",
+   "opciones": [
+    "Playera negra lisa sin logos, mandil verde, gorra, pantalón negro de vestir y zapatos antiderrapantes",
+    "Playera negra con logo y jeans negros",
+    "Camisa gris con cuello",
+    "Filipina blanca"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Dónde se reportan faltas al Código de Conducta?",
+   "opciones": [
+    "Línea Greener",
+    "Línea Green",
+    "Recepción",
+    "Redes sociales"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Una amonestación verbal…",
+   "opciones": [
+    "Se registra en el formulario para documentar la reincidencia",
+    "No se registra en ningún lado",
+    "Requiere autorización del Supervisor",
+    "Se firma ante notario"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Si la medida solicitada por el gerente no corresponde a la Matriz, el generalista…",
+   "opciones": [
+    "La ajusta y lo justifica con el solicitante",
+    "La aplica tal cual",
+    "Cancela todo el proceso",
+    "La envía al Director General"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Usar el celular en la barra durante la operación incumple la cláusula sobre…",
+   "opciones": [
+    "Uso de teléfono celular y dispositivos",
+    "Lugar de trabajo",
+    "Datos personales",
+    "Alimentos del personal"
+   ],
+   "correcta": 0
+  }
+ ]
+}

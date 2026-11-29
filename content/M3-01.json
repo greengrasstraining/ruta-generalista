@@ -1,0 +1,37 @@
+{
+ "id": "M3-01",
+ "modulo": "Módulo 3 · Integración y retención",
+ "tipo": "video",
+ "etiqueta": "Video",
+ "titulo": "Entendiendo la importancia de medir la rotación",
+ "puntos": 40,
+ "minutos": 4,
+ "src": "M3-rotacion.mp4",
+ "intro": "Video oficial de Green Grass sobre el rolling de 12 meses. <b>Nota de RH:</b> en el video, 10 ÷ 7 aparece como 142.57%; el resultado correcto es <b>142.86%</b>.",
+ "preguntas": [
+  {
+   "pregunta": "¿Cómo se calcula la rotación rolling de 12 meses de una tienda?",
+   "opciones": [
+    "Bajas de los últimos 12 meses ÷ plantilla ideal",
+    "Bajas del mes ÷ plantilla real",
+    "Altas del año ÷ bajas del año",
+    "Bajas del año calendario ÷ 12"
+   ],
+   "correcta": 0,
+   "explicacion": "Se suman las bajas de los 12 meses inmediatos anteriores y se dividen entre la plantilla ideal.",
+   "t": 150
+  },
+  {
+   "pregunta": "Una rotación de 128% en una tienda de 7 greeners significa que…",
+   "opciones": [
+    "Se renovó toda la plantilla y casi la mitad más en un año",
+    "Se fue el 28% del equipo",
+    "Entraron 128 personas",
+    "La tienda está sobre su plantilla ideal"
+   ],
+   "correcta": 0,
+   "explicacion": "9 bajas ÷ 7 = 1.28 vueltas a la plantilla en un año.",
+   "t": 205
+  }
+ ]
+}

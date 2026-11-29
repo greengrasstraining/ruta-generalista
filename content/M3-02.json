@@ -1,0 +1,41 @@
+{
+ "id": "M3-02",
+ "modulo": "Módulo 3 · Integración y retención",
+ "tipo": "simulador",
+ "sim": "rotacion",
+ "etiqueta": "Simulador",
+ "titulo": "Simulador: rotación rolling 12 meses",
+ "puntos": 80,
+ "minutos": 6,
+ "intro": "Captura la plantilla ideal y las bajas de cada mes. Resuelve los retos.",
+ "retos": [
+  {
+   "pregunta": "Tienda con plantilla ideal de 7 y 9 bajas en 12 meses. ¿Rotación rolling (%)?",
+   "respuesta": 128.57,
+   "tolerancia": 0.02,
+   "explicacion": "9 ÷ 7 × 100 = 128.57%."
+  },
+  {
+   "pregunta": "Al mes siguiente hay 1 baja más y salió del cálculo un mes con 0 bajas. ¿Nueva rotación (%)?",
+   "respuesta": 142.86,
+   "tolerancia": 0.02,
+   "explicacion": "10 ÷ 7 × 100 = 142.86% (el video dice 142.57%, pero el cálculo correcto es 142.86%)."
+  },
+  {
+   "pregunta": "Tienda con plantilla ideal de 12 y 6 bajas en los últimos 12 meses. ¿Rotación (%)?",
+   "respuesta": 50,
+   "tolerancia": 0.02,
+   "explicacion": "6 ÷ 12 × 100 = 50%: media vuelta a la plantilla."
+  },
+  {
+   "pregunta": "Si entra al cálculo un mes con 3 bajas y sale uno con 3 bajas, la rotación…",
+   "opciones": [
+    "Se mantiene igual",
+    "Sube",
+    "Baja"
+   ],
+   "respuesta": 0,
+   "explicacion": "El rolling se mueve según las bajas que entran y salen de la ventana de 12 meses."
+  }
+ ]
+}

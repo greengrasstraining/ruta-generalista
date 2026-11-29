@@ -1,0 +1,49 @@
+{
+ "id": "M6-05",
+ "modulo": "Módulo 6 · Desarrollo de talento",
+ "tipo": "clasificar",
+ "etiqueta": "Actividad",
+ "titulo": "Arma el PID: 70/20/10",
+ "puntos": 60,
+ "minutos": 4,
+ "intro": "Clasifica cada actividad de desarrollo.",
+ "categorias": [
+  "70% Experiencia",
+  "20% Social",
+  "10% Formal"
+ ],
+ "items": [
+  {
+   "t": "Encargarse de abrir la tienda dos veces por semana",
+   "c": "70% Experiencia"
+  },
+  {
+   "t": "Sesión quincenal de coaching con su gerente",
+   "c": "20% Social"
+  },
+  {
+   "t": "Tomar el curso en línea de servicio al cliente",
+   "c": "10% Formal"
+  },
+  {
+   "t": "Entrenar a un nuevo runner durante su primera semana",
+   "c": "70% Experiencia"
+  },
+  {
+   "t": "Acompañar un día al Gerente de otra sucursal como mentor",
+   "c": "20% Social"
+  },
+  {
+   "t": "Leer el Manual de Pedidos e Inventarios",
+   "c": "10% Formal"
+  },
+  {
+   "t": "Hacer el pedido semanal con supervisión",
+   "c": "70% Experiencia"
+  },
+  {
+   "t": "Pedir retroalimentación al Entrenador después de cada turno",
+   "c": "20% Social"
+  }
+ ]
+}

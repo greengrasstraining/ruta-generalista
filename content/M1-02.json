@@ -1,0 +1,54 @@
+{
+ "id": "M1-02",
+ "modulo": "Módulo 1 · Cultura Green Grass",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Quiénes somos",
+ "puntos": 50,
+ "minutos": 6,
+ "intro": "Historia, unidades de negocio, misión, visión y filosofía de Green Grass.",
+ "tarjetas": [
+  {
+   "titulo": "Bienvenido a la familia Green Grass",
+   "html": "<p>El <b>Manual de Cultura</b> es la fuente oficial de nuestra identidad: quiénes somos, en qué creemos y cómo trabajamos. Como generalista, eres quien la explica, la defiende y la hace cumplir en las sucursales.</p><div class=\"clave\">Cuando un documento de RH se contradiga con el Manual de Cultura, manda el Manual de Cultura.</div>"
+  },
+  {
+   "titulo": "Nuestra historia",
+   "html": "<div class=\"dato\"><b class=\"n\">2007</b><span>Nace Green Grass con su primera sucursal en Plaza Las Américas.</span></div><div class=\"dato\"><b class=\"n\">2011</b><span>Nos posicionamos como marca AAA en plazas como Lomas Plaza, Ciudad Jardín, Pabellón Polanco y Plaza Inn.</span></div><div class=\"dato\"><b class=\"n\">2015</b><span>Nace el <b>comisariato</b>: el corazón de Green Grass, donde se produce, almacena y distribuye lo que necesita cada tienda.</span></div><div class=\"dato\"><b class=\"n\">2017</b><span>Abrimos la tienda número 17 en la Ciudad de México.</span></div><div class=\"dato\"><b class=\"n\">2020</b><span>Primera tienda <b>Casual Dining</b>, en Condesa.</span></div><div class=\"dato\"><b class=\"n\">Hoy</b><span>Presencia en Ciudad de México, Querétaro, Puebla y Metepec.</span></div>"
+  },
+  {
+   "titulo": "Unidades de negocio",
+   "html": "<table><tr><th>Fast Food</th><th>Casual Dining</th><th>Comisariato</th></tr><tr><td><b>29 sucursales</b><br>Agilidad, consistencia y calidad en cada turno.</td><td><b>6 sucursales</b><br>Servicio más pausado, para quedarse.</td><td><b>1 unidad</b><br>Produce, almacena y distribuye.</td></tr></table><p>Cada sucursal, sin importar formato o ciudad, comparte la misma cultura y los mismos estándares.</p>"
+  },
+  {
+   "pregunta": "¿Cuántas sucursales tiene hoy Green Grass por segmento?",
+   "opciones": [
+    "29 Fast Food y 6 Casual Dining",
+    "28 Fast Food y 6 Casual Dining",
+    "34 Fast Food y 1 Casual Dining",
+    "17 Fast Food y 6 Casual Dining"
+   ],
+   "correcta": 0,
+   "explicacion": "Son 29 Fast Food, 6 Casual Dining y 1 comisariato."
+  },
+  {
+   "titulo": "Misión y visión",
+   "html": "<p><b>Misión:</b> Ser una marca referente en gastronomía y alimentación consciente y reconocida por promover e inspirar un estilo de vida pleno, auténtico y saludable.</p><p><b>Visión:</b> Inspirar una vida más plena, creando experiencias únicas con nuestros clientes que celebran el presente y conectan con lo esencial: disfrutar la vida.</p><div class=\"clave\">Cuando un Greener no sabe qué hacer, la pregunta correcta es: ¿qué decisión nos acerca más a esto?</div>"
+  },
+  {
+   "titulo": "Filosofía y Manifiesto Greener",
+   "html": "<p><b>Filosofía:</b> \"Creemos que las mejores cosas suceden cuando hacemos nuestro trabajo con pasión. Conectamos, colaboramos y aprendemos juntos, y compartimos lo que sabemos y disfrutamos el camino.\"</p><p>La misión dice <i>qué</i> buscamos, los valores dicen <i>qué es correcto</i> y la filosofía describe <i>con qué ánimo</i> lo hacemos. Por eso al evaluar a un Greener miramos <b>qué</b> hace y también <b>cómo</b> lo hace.</p><p><b>Ideas del Manifiesto Greener:</b> atrévete a crecer, vive el presente, comparte generosamente, contagia buena energía y predica con el ejemplo. \"Trascender es consecuencia de disfrutar la vida.\"</p>"
+  },
+  {
+   "pregunta": "Según la filosofía, al evaluar el desempeño de un Greener, ¿qué se considera?",
+   "opciones": [
+    "Qué tan bien ejecuta sus tareas y también cómo las ejecuta",
+    "Solo el cumplimiento de sus tareas",
+    "Solo su antigüedad",
+    "Solo la opinión de los clientes"
+   ],
+   "correcta": 0,
+   "explicacion": "La filosofía es el \"cómo\": se mira qué hace y con qué ánimo lo hace."
+  }
+ ]
+}

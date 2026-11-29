@@ -1,0 +1,43 @@
+{
+ "id": "M7-03",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "relacionar",
+ "etiqueta": "Actividad",
+ "titulo": "Relaciona cada Q con su necesidad emocional",
+ "puntos": 60,
+ "minutos": 4,
+ "pares": [
+  {
+   "a": "Q01 · Expectativas",
+   "b": "\"Enfócame\""
+  },
+  {
+   "a": "Q02 · Materiales y equipo",
+   "b": "\"Libérame de estrés innecesario\""
+  },
+  {
+   "a": "Q03 · Lo que mejor sé hacer",
+   "b": "\"Conóceme\""
+  },
+  {
+   "a": "Q05 · Interés en mí como persona",
+   "b": "\"Interésate en mí\""
+  },
+  {
+   "a": "Q09 · Compañeros comprometidos con la calidad",
+   "b": "\"Hazme sentir orgulloso\""
+  },
+  {
+   "a": "Q10 · Mejor amigo",
+   "b": "Confianza mutua"
+  },
+  {
+   "a": "Q11 · Progreso",
+   "b": "\"Ayúdame a revisar mis contribuciones\""
+  },
+  {
+   "a": "Q12 · Aprender y crecer",
+   "b": "\"Desafíame\""
+  }
+ ]
+}

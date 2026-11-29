@@ -1,0 +1,40 @@
+{
+ "id": "M1-04",
+ "modulo": "Módulo 1 · Cultura Green Grass",
+ "tipo": "relacionar",
+ "etiqueta": "Actividad",
+ "titulo": "Relaciona cada valor",
+ "puntos": 60,
+ "minutos": 4,
+ "intro": "Une cada valor con la conducta que mejor lo representa.",
+ "pares": [
+  {
+   "a": "Innovación",
+   "b": "Propone una forma más rápida de etiquetar y la prueba"
+  },
+  {
+   "a": "Ownership",
+   "b": "Se hace responsable de su estación sin esperar instrucciones"
+  },
+  {
+   "a": "Colaboración",
+   "b": "Cubre la barra mientras su compañero toma su comida"
+  },
+  {
+   "a": "Conexión",
+   "b": "Recuerda el nombre y la ensalada favorita de un cliente frecuente"
+  },
+  {
+   "a": "Integridad",
+   "b": "Registra una merma aunque nadie lo esté viendo"
+  },
+  {
+   "a": "Felicidad",
+   "b": "Contagia buena energía al equipo en hora pico"
+  },
+  {
+   "a": "Pasión",
+   "b": "Disfruta su trabajo y se nota en cada platillo que entrega"
+  }
+ ]
+}

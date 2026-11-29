@@ -1,0 +1,35 @@
+{
+ "id": "M7-12",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Q06",
+ "puntos": 30,
+ "minutos": 33,
+ "src": "M7-Q06.m4a",
+ "intro": "\"Hay alguien en mi trabajo que estimula mi desarrollo personal y profesional\". Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué afirmación de la Q12 se analiza en este episodio?",
+   "opciones": [
+    "Hay alguien en mi trabajo que estimula mi desarrollo personal y profesional",
+    "Mis compañeros están comprometidos a hacer un trabajo de calidad",
+    "Este último año he tenido oportunidades de aprender y crecer personal y profesionalmente en el trabajo"
+   ],
+   "correcta": 0,
+   "t": 300
+  },
+  {
+   "pregunta": "Según el episodio, ¿desarrollo es lo mismo que ascenso?",
+   "opciones": [
+    "No: es encontrar funciones y proyectos que aprovechen los talentos de la persona",
+    "Sí, siempre",
+    "Solo para gerentes",
+    "Solo si hay vacante"
+   ],
+   "correcta": 0,
+   "explicacion": "Solo 3 de cada 10 están de acuerdo. Mejorarla da −28% de ausentismo y +11% de rentabilidad. Desarrollo no es lo mismo que ascenso.",
+   "t": 1851
+  }
+ ]
+}

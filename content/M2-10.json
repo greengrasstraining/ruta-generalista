@@ -1,0 +1,156 @@
+{
+ "id": "M2-10",
+ "modulo": "Módulo 2 · Reclutamiento y selección",
+ "tipo": "examen",
+ "etiqueta": "Examen",
+ "titulo": "Examen Módulo 2: Reclutamiento y selección",
+ "puntos": 150,
+ "minutos": 10,
+ "aprobatorio": 80,
+ "intentos": 3,
+ "n": 10,
+ "retro": "final",
+ "intro": "10 preguntas aleatorias. Necesitas 80%.",
+ "banco": [
+  {
+   "pregunta": "¿A cuántos meses se proyectan las necesidades de personal?",
+   "opciones": [
+    "2 meses",
+    "6 meses",
+    "1 semana",
+    "12 meses"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuánto es el bono de referidos y cuándo se paga?",
+   "opciones": [
+    "$1,000 cuando el referido cumple 30 días laborados",
+    "$500 al contratarse",
+    "$1,000 al contratarse",
+    "$500 a los 30 días"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuánto debe durar el prefiltro?",
+   "opciones": [
+    "No más de 3 minutos",
+    "15 minutos",
+    "45 minutos",
+    "Una hora"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué identificador es el principal para detectar un reingreso?",
+   "opciones": [
+    "La CURP",
+    "El teléfono",
+    "El correo",
+    "El nombre"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Quién vuelve a validar el historial antes de generar el alta?",
+   "opciones": [
+    "Coordinación de Nóminas",
+    "El Gerente de Sucursal",
+    "El Supervisor de Zona",
+    "El candidato"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué significa la \"A\" en STAR?",
+   "opciones": [
+    "Acción: qué hizo el candidato",
+    "Actitud",
+    "Aprendizaje",
+    "Aptitud"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿En qué tiempo verbal se hacen las preguntas STAR?",
+   "opciones": [
+    "En pasado",
+    "En futuro",
+    "En condicional (\"¿qué harías?\")",
+    "Da igual"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "En la entrevista de Salads, ¿qué puntaje es \"contratable\"?",
+   "opciones": [
+    "22 a 27",
+    "17 a 21",
+    "16 o menos",
+    "27 exacto"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué competencia pesa más en la entrevista gerencial?",
+   "opciones": [
+    "Orientación a resultados (30%)",
+    "Liderazgo (25%)",
+    "Servicio (10%)",
+    "Manejo de presión (10%)"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Si dudas de la veracidad de lo que dice un candidato, ¿qué técnica usas?",
+   "opciones": [
+    "Hacer zoom con preguntas específicas: tienda, fecha, jefe, indicadores",
+    "Pedirle que lo jure",
+    "Descartarlo de inmediato",
+    "Preguntarle qué haría"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿A quién reporta un Coordinador de Delivery?",
+   "opciones": [
+    "Al Gerente de Sucursal",
+    "Al Supervisor de Zona",
+    "Al Entrenador",
+    "Al Director General"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un excolaborador con excelente desempeño quiere volver. ¿Qué aplica?",
+   "opciones": [
+    "No puede ser recontratado en ninguna razón social del grupo",
+    "Puede volver si salió en buenos términos",
+    "Puede volver después de un año",
+    "Puede volver por otra razón social"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Una competencia se compone de…",
+   "opciones": [
+    "Saber, querer y poder hacer",
+    "Edad, experiencia y escolaridad",
+    "Sueldo, horario y distancia",
+    "Solo conocimientos"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un promedio ponderado gerencial de 3.2 significa…",
+   "opciones": [
+    "Considerar solo si el mercado es limitado y hay plan de desarrollo",
+    "Altamente recomendado",
+    "Recomendado",
+    "No recomendado"
+   ],
+   "correcta": 0
+  }
+ ]
+}

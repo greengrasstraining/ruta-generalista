@@ -1,0 +1,20 @@
+{
+ "id": "M2-03",
+ "modulo": "Módulo 2 · Reclutamiento y selección",
+ "tipo": "ordenar",
+ "etiqueta": "Actividad",
+ "titulo": "Ordena el proceso de staffing",
+ "puntos": 60,
+ "minutos": 3,
+ "intro": "Acomoda las etapas en el orden correcto.",
+ "items": [
+  "Proyectar la necesidad de personal a 2 meses",
+  "Publicar vacantes y activar referidos y scouting",
+  "Hacer el prefiltro de 3 minutos",
+  "Recibir la solicitud de empleo firmada",
+  "Realizar la entrevista profunda con método STAR",
+  "Decidir la contratación",
+  "Integrar al nuevo Greener con su plan de 30 días"
+ ],
+ "explicacion": "Primero se proyecta, luego se atrae, se filtra, se entrevista, se decide y se integra."
+}

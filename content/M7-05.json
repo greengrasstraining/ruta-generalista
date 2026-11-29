@@ -1,0 +1,136 @@
+{
+ "id": "M7-05",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "examen",
+ "etiqueta": "Examen",
+ "titulo": "Examen Módulo 7: Compromiso Q12",
+ "puntos": 150,
+ "minutos": 10,
+ "aprobatorio": 80,
+ "intentos": 3,
+ "n": 10,
+ "retro": "final",
+ "intro": "10 preguntas aleatorias. Necesitas 80%. Los pódcast que siguen son bonus opcionales.",
+ "banco": [
+  {
+   "pregunta": "¿Qué porcentaje de personas en el mundo está comprometido según Gallup?",
+   "opciones": [
+    "21%",
+    "70%",
+    "50%",
+    "5%"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Cuáles preguntas forman la base de la pirámide?",
+   "opciones": [
+    "Q01 y Q02",
+    "Q11 y Q12",
+    "Q07 y Q10",
+    "Q03 y Q06"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "\"Sé lo que se espera de mí en el trabajo\" es la…",
+   "opciones": [
+    "Q01",
+    "Q04",
+    "Q11",
+    "Q08"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La Q04 se refiere al reconocimiento recibido en…",
+   "opciones": [
+    "La última semana",
+    "El último año",
+    "Los últimos 6 meses",
+    "El último mes"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué pregunta mide el progreso en los últimos 6 meses?",
+   "opciones": [
+    "Q11",
+    "Q12",
+    "Q06",
+    "Q01"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Según el episodio Q06, desarrollo es…",
+   "opciones": [
+    "Encontrar funciones y proyectos que aprovechen los talentos de la persona",
+    "Lo mismo que un ascenso",
+    "Solo tomar cursos",
+    "Subir el sueldo"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué recomienda Gallup sobre hablar de sueldo y progreso?",
+   "opciones": [
+    "Tenerlas en conversaciones separadas",
+    "Hablarlas juntas",
+    "No hablar de progreso",
+    "Hablar solo de sueldo"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La necesidad emocional de la Q12 es…",
+   "opciones": [
+    "\"Desafíame\"",
+    "\"Enfócame\"",
+    "\"Interésate en mí\"",
+    "\"Conóceme\""
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Quien tiene un mejor amigo en el trabajo tiene… más probabilidad de estar comprometido",
+   "opciones": [
+    "7 veces",
+    "2 veces",
+    "3 veces",
+    "Igual"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "La herramienta central para mover el compromiso es…",
+   "opciones": [
+    "Tener conversaciones significativas en las reuniones que ya existen",
+    "Hacer más reuniones",
+    "Subir sueldos",
+    "Hacer encuestas anuales"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "¿Qué pregunta habla de la misión o propósito de la empresa?",
+   "opciones": [
+    "Q08",
+    "Q03",
+    "Q09",
+    "Q02"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un reconocimiento efectivo es…",
+   "opciones": [
+    "Auténtico, significativo y motivador",
+    "Mensual y general",
+    "Siempre en dinero",
+    "Solo público"
+   ],
+   "correcta": 0
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "M4-08",
+ "modulo": "Módulo 4 · Normas y disciplina",
+ "tipo": "caso",
+ "etiqueta": "Caso práctico",
+ "titulo": "Caso: la solicitud de acta de la Sucursal Centro",
+ "puntos": 100,
+ "minutos": 7,
+ "maxPts": 40,
+ "pasos": 4,
+ "intro": "Te llega una solicitud de disciplina progresiva. Valídala.",
+ "inicio": "a",
+ "nodos": {
+  "a": {
+   "titulo": "La solicitud",
+   "texto": "<p>El Gerente de Sucursal Centro envía el formulario:</p>",
+   "doc": "<b>Solicitud de Disciplina Progresiva</b><br>Colaborador: Mario R., Salad<br>Tema: Retardos<br>Medida solicitada: <b>Acta administrativa</b><br>Reincidencia: \"Llega tarde muy seguido\"<br>Hechos: \"Llegó tarde hoy otra vez.\"",
+   "pregunta": "¿Qué haces?",
+   "opciones": [
+    {
+     "t": "Llamo al gerente para pedir la reincidencia documentada, fechas, horas y testigos",
+     "ir": "b",
+     "pts": 10,
+     "fb": "Correcto: \"muy seguido\" no es reincidencia documentada y los hechos están incompletos."
+    },
+    {
+     "t": "Genero el acta tal como la solicitó",
+     "ir": "finMal",
+     "pts": 0
+    }
+   ]
+  },
+  "b": {
+   "titulo": "La información adicional",
+   "texto": "<p>El gerente revisa el expediente: Mario tiene <b>una amonestación verbal registrada</b> por retardos hace tres semanas. Hoy llegó 25 minutos tarde, sin aviso; lo vio la subgerente.</p>",
+   "pregunta": "¿Qué medida corresponde?",
+   "opciones": [
+    {
+     "t": "Reporte de hechos (2ª vez)",
+     "ir": "c",
+     "pts": 10,
+     "fb": "Exacto. Es la segunda vez documentada: corresponde reporte de hechos, no acta."
+    },
+    {
+     "t": "Acta administrativa, como pidió el gerente",
+     "ir": "c2",
+     "pts": 0,
+     "fb": "La escala indica reporte de hechos en la 2ª vez. Debes ajustar la medida y justificarlo."
+    }
+   ]
+  },
+  "c": {
+   "titulo": "Autorización",
+   "texto": "<p>Ajustas la medida a reporte de hechos y se lo explicas al gerente.</p>",
+   "pregunta": "¿Necesitas autorización del Supervisor de Zona?",
+   "opciones": [
+    {
+     "t": "No: el reporte de hechos no requiere autorización adicional",
+     "ir": "d",
+     "pts": 10
+    },
+    {
+     "t": "Sí: toda medida requiere autorización",
+     "ir": "d",
+     "pts": 0,
+     "fb": "Solo actas y rescisiones en tienda requieren autorización del Supervisor de Zona."
+    }
+   ]
+  },
+  "c2": {
+   "titulo": "Revisión",
+   "texto": "<p>Al revisar la Matriz confirmas que la 2ª vez corresponde a reporte de hechos.</p>",
+   "pregunta": "¿Qué haces?",
+   "opciones": [
+    {
+     "t": "Ajusto la medida a reporte de hechos y se lo justifico al gerente",
+     "ir": "d",
+     "pts": 5
+    }
+   ]
+  },
+  "d": {
+   "titulo": "La firma",
+   "texto": "<p>El gerente cita a Mario con un testigo. Mario dice que no está de acuerdo y se niega a firmar.</p>",
+   "pregunta": "¿Qué indica el procedimiento?",
+   "opciones": [
+    {
+     "t": "Firman los testigos y se cita a Mario en oficinas para que el generalista le explique la decisión y recabe su firma",
+     "ir": "finOk",
+     "pts": 10
+    },
+    {
+     "t": "Se le da de baja por negarse a firmar",
+     "ir": "finMal",
+     "pts": 0
+    }
+   ]
+  },
+  "finOk": {
+   "fin": "ok",
+   "titulo": "Proceso correcto",
+   "texto": "<p>Pediste reincidencia documentada, ajustaste la medida a la escala oficial, supiste que no requería autorización y aplicaste el paso correcto cuando el colaborador no quiso firmar. Archiva el documento en el expediente y pide al gerente que dé seguimiento.</p>"
+  },
+  "finMal": {
+   "fin": "mal",
+   "titulo": "Proceso con errores",
+   "texto": "<p>Generar una medida sin reincidencia documentada o sancionar por no firmar expone a la empresa y rompe la justicia del programa. Valida siempre hechos, tema, reincidencia y autorización.</p>"
+  }
+ }
+}

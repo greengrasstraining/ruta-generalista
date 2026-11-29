@@ -1,0 +1,25 @@
+{
+ "id": "M7-06",
+ "modulo": "Módulo 7 · Compromiso (Q12 Gallup)",
+ "tipo": "audio",
+ "etiqueta": "Pódcast · Bonus",
+ "titulo": "Pódcast Gallup: Introducción al compromiso emocional",
+ "puntos": 40,
+ "minutos": 38,
+ "src": "M7-Q00-introduccion.m4a",
+ "intro": "Episodio completo de \"El llamado del Coach\" (Gallup). Puntos extra por escucharlo completo.",
+ "preguntas": [
+  {
+   "pregunta": "¿Qué porcentaje de la variación del compromiso depende del gerente?",
+   "opciones": [
+    "70%",
+    "21%",
+    "50%",
+    "10%"
+   ],
+   "correcta": 0,
+   "explicacion": "El 70% de la variación del compromiso depende de quien dirige al equipo.",
+   "t": 2090
+  }
+ ]
+}

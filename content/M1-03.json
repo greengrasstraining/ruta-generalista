@@ -1,0 +1,50 @@
+{
+ "id": "M1-03",
+ "modulo": "Módulo 1 · Cultura Green Grass",
+ "tipo": "tarjetas",
+ "etiqueta": "Lectura",
+ "titulo": "Nuestros 7 valores",
+ "puntos": 50,
+ "minutos": 6,
+ "intro": "Los valores oficiales del Manual de Cultura: los que se citan en reglamento, código y perfiles.",
+ "tarjetas": [
+  {
+   "titulo": "Los 7 valores",
+   "html": "<p>Los valores son la forma en la que decidimos actuar, incluso cuando nadie está viendo. Son el criterio que usamos para resolver un problema, tratar a un cliente o apoyar a un compañero.</p><div class=\"clave\">Innovación · Ownership · Colaboración · Conexión · Integridad · Felicidad · Pasión</div>"
+  },
+  {
+   "titulo": "Innovación y Ownership",
+   "html": "<p><b>Innovación:</b> buscamos la mejora continua en cada pequeña acción, proceso y hábito. <i>Importa porque si no mejoramos nosotros primero, alguien más lo hará por nosotros.</i></p><p><b>Ownership:</b> trabajar con conciencia, voluntad y el sentimiento de \"hacerme responsable\" de mis tareas y proyectos; autonomía y proactividad. <i>Un equipo con ownership no espera instrucciones para cada detalle.</i></p>"
+  },
+  {
+   "titulo": "Colaboración y Conexión",
+   "html": "<p><b>Colaboración:</b> trabajamos juntos, compartimos ideas y nos apoyamos para alcanzar objetivos comunes; el éxito de Green Grass es responsabilidad de todos. <i>Ningún turno se saca adelante solo.</i></p><p><b>Conexión:</b> somos una comunidad; conectamos con clientes, proveedores y compañeros desde la autenticidad y el respeto. <i>Las relaciones genuinas hacen que un cliente regrese y que un compañero quiera quedarse.</i></p>"
+  },
+  {
+   "pregunta": "Un Salad ve que se acabó la lechuga en barra y la repone sin que nadie se lo pida. ¿Qué valor está viviendo?",
+   "opciones": [
+    "Ownership",
+    "Conexión",
+    "Felicidad",
+    "Innovación"
+   ],
+   "correcta": 0,
+   "explicacion": "Ownership es hacerse responsable y actuar con proactividad, sin esperar instrucciones."
+  },
+  {
+   "titulo": "Integridad, Felicidad y Pasión",
+   "html": "<p><b>Integridad:</b> hacemos siempre lo correcto aun cuando nadie nos esté viendo; respeto a mí, a mis compañeros, a los clientes y al medio ambiente.</p><p><b>Felicidad:</b> nuestro motivo, guía y fin es promover un estilo de vida alegre y vibrante. <i>La actitud se contagia.</i></p><p><b>Pasión:</b> ponemos pasión, entusiasmo y compromiso en todo lo que hacemos. <i>El cliente recuerda la diferencia entre quien solo cumple su turno y quien disfruta lo que hace.</i></p>"
+  },
+  {
+   "pregunta": "¿Cuál de estas NO es uno de los 7 valores oficiales de Green Grass?",
+   "opciones": [
+    "Frescura",
+    "Conexión",
+    "Ownership",
+    "Integridad"
+   ],
+   "correcta": 0,
+   "explicacion": "\"Frescura\" aparecía en versiones anteriores del Código y el Reglamento. Los valores oficiales son los 7 del Manual de Cultura."
+  }
+ ]
+}
