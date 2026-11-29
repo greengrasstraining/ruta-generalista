@@ -1,6 +1,7 @@
 /* Tipografías de marca: coloca los archivos en la carpeta fonts/ (ver nombres abajo).
    Mientras no estén, se usa una tipografía del sistema parecida. */
 @font-face{font-family:'Heavitas';src:url('../fonts/Heavitas.woff2') format('woff2');font-weight:400 900;font-display:swap}
+@font-face{font-family:'Guillon';src:url('../fonts/Guillon-Thin.woff2') format('woff2');font-weight:100;font-display:swap}
 @font-face{font-family:'Guillon';src:url('../fonts/Guillon-Light.woff2') format('woff2');font-weight:300;font-display:swap}
 @font-face{font-family:'Guillon';src:url('../fonts/Guillon-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Guillon';src:url('../fonts/Guillon-Demi.woff2') format('woff2');font-weight:600;font-display:swap}
@@ -18,7 +19,7 @@
 html,body{margin:0;padding:0;background:var(--marfil);color:var(--negro);font-family:var(--texto);font-size:16px;line-height:1.5}
 h1,h2{font-family:var(--titulos);font-weight:800;letter-spacing:.3px}
 h3{font-family:var(--texto);font-weight:700}
-.marca{font-family:var(--texto);font-weight:800;font-size:18px;letter-spacing:-.3px}
+.marca{font-family:var(--texto);font-weight:100;font-size:22px;letter-spacing:-.2px}
 button,input,select,textarea{font-family:inherit}
 .app{max-width:860px;margin:0 auto;padding:20px 16px 60px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
