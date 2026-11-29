@@ -73,8 +73,14 @@ async function cargar() {
   if (!GGS.leer()) return sinAcceso('Inicia sesión para ver el portal');
   document.getElementById('gen').textContent = 'Cargando…';
   const [d, m] = await Promise.all([GGS.api('admin').catch(() => ({ ok: false, mensaje: 'No hay conexión.' })), fetch('mapa.json?v=4').then(r => r.json())]);
+  MAPA = m;
+  if (d.ok && !d.personas) {   // el Apps Script todavía no tiene el código del portal
+    document.getElementById('gen').textContent = '';
+    cuerpo.innerHTML = `<div class="pend" style="border-left:6px solid var(--acento)"><b>El resumen aún no está disponible.</b><p style="margin:6px 0 0">Falta actualizar el Apps Script con el Codigo.gs y el Acceso.gs nuevos y publicar una nueva versión. Mientras tanto ya puedes revisar todos los recursos abajo.</p></div>` + explorar();
+    return conectarExplorar();
+  }
   if (!d.ok) return sinAcceso(d.mensaje || 'Sin acceso');
-  D = d; MAPA = m; pinta();
+  D = d; pinta();
 }
 
 function pinta() {
@@ -122,17 +128,12 @@ function pinta() {
     <div style="display:flex;gap:8px;margin-top:8px"><button class="btnp" data-c="${k}" data-a="1">✓ Aprobar</button><button class="btns" data-c="${k}" data-a="0">No aprobar</button></div></div>`).join('')
     : '<div class="pend">No hay respuestas pendientes. 🎉</div>'}
 
-  <div class="sec"><h2>Explorar la ruta completa</h2><small class="aviso">Abre cualquier recurso en vista previa: sin candados, sin tiempos mínimos y sin registrar evidencia</small></div>
-  <div class="mods">${MAPA.modulos.map(m => `<div class="mod"><h3>${esc(m.nombre)}</h3>${m.recursos.map(r => `<div class="rr" data-r="${r.id}"><span><b>${r.orden}.</b> ${esc(r.titulo)} <small>· ${esc(r.etiqueta)} · ${r.minutos} min${r.obligatorio ? '' : ' · bonus'}</small></span><small>▶</small></div>`).join('')}</div>`).join('')}
-    <div class="mod"><h3>Insignias</h3><div class="rr" data-ins="1"><span>Ver la página de insignias como la ven los generalistas</span><small>▶</small></div></div></div>`;
+  ` + explorar();
 
   cuerpo.querySelectorAll('.fb').forEach(b => b.onclick = () => { filtro = b.dataset.f; pinta(); });
   const bus = document.getElementById('bus'); bus.oninput = () => { busca = bus.value.toLowerCase(); const pos = bus.selectionStart; pinta(); const b2 = document.getElementById('bus'); b2.focus(); b2.setSelectionRange(pos, pos); };
   cuerpo.querySelectorAll('th').forEach(th => th.onclick = () => { orden = [th.dataset.o, orden[0] === th.dataset.o ? -orden[1] : -1]; pinta(); });
-  cuerpo.querySelectorAll('.rr').forEach(el => el.onclick = () => {
-    if (el.dataset.ins) return abrir('Insignias', 'insignias.html');
-    const r = MAPA.modulos.flatMap(m => m.recursos).find(x => x.id === el.dataset.r); abrir(r.titulo, `player.html?r=${r.id}&preview=1`);
-  });
+  conectarExplorar();
   cuerpo.querySelectorAll('[data-c]').forEach(b => b.onclick = async () => {
     const r = D.pendientes[+b.dataset.c]; b.disabled = true; b.textContent = 'Guardando…';
     const res = await GGS.api('calificar', { correo: r.correo, recurso: r.recurso, aprobado: b.dataset.a === '1', comentario: document.getElementById('com' + b.dataset.c).value });
@@ -147,6 +148,17 @@ function pinta() {
   };
 }
 
+function explorar() {
+  return `<div class="sec"><h2>Explorar la ruta completa</h2><small class="aviso">Abre cualquier recurso en vista previa: sin candados, sin tiempos mínimos y sin registrar evidencia</small></div>
+  <div class="mods">${MAPA.modulos.map(m => `<div class="mod"><h3>${esc(m.nombre)}</h3>${m.recursos.map(r => `<div class="rr" data-r="${r.id}"><span><b>${r.orden}.</b> ${esc(r.titulo)} <small>· ${esc(r.etiqueta)} · ${r.minutos} min${r.obligatorio ? '' : ' · bonus'}</small></span><small>▶</small></div>`).join('')}</div>`).join('')}
+    <div class="mod"><h3>Insignias</h3><div class="rr" data-ins="1"><span>Ver la página de insignias como la ven los generalistas</span><small>▶</small></div></div></div>`;
+}
+function conectarExplorar() {
+  cuerpo.querySelectorAll('.rr').forEach(el => el.onclick = () => {
+    if (el.dataset.ins) return abrir('Insignias', 'insignias.html');
+    const r = MAPA.modulos.flatMap(m => m.recursos).find(x => x.id === el.dataset.r); abrir(r.titulo, `player.html?r=${r.id}&preview=1`);
+  });
+}
 function abrir(t, url) { document.getElementById('vt').textContent = t; document.getElementById('fr').src = url; document.getElementById('visor').style.display = 'flex'; }
 document.getElementById('cerrar').onclick = () => { document.getElementById('visor').style.display = 'none'; document.getElementById('fr').src = 'about:blank'; };
 window.addEventListener('message', e => { if (e.data && e.data.fuente === 'gg-lms' && e.data.verbo === 'siguiente') document.getElementById('cerrar').click(); });
