@@ -33,22 +33,22 @@
    "correcta": 0
   },
   {
-   "pregunta": "¿En qué plazo deben concederse las vacaciones?",
+   "pregunta": "¿Cuánto tiempo tiene el colaborador para tomar sus vacaciones?",
    "opciones": [
+    "Un año, antes de su siguiente aniversario",
     "6 meses después del aniversario",
-    "12 meses después",
     "1 mes después",
     "No hay plazo"
    ],
    "correcta": 0
   },
   {
-   "pregunta": "¿Qué pasa con los días de vacaciones no programados a tiempo?",
+   "pregunta": "¿Qué pasa con los días que no se tomaron cuando se acumula el siguiente periodo?",
    "opciones": [
-    "No se pierden: se programan de inmediato",
     "Se pierden",
+    "Se suman al nuevo periodo",
     "Se pagan en dinero",
-    "Pasan al siguiente año sin límite"
+    "Se respetan sin límite"
    ],
    "correcta": 0
   },

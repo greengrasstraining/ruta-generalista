@@ -3,7 +3,7 @@
  "modulo": "Módulo 4 · Normas y disciplina",
  "tipo": "caso",
  "etiqueta": "Caso práctico",
- "titulo": "Caso: la solicitud de acta de la Sucursal Centro",
+ "titulo": "Caso: la solicitud de acta de la Sucursal Perisur",
  "puntos": 100,
  "minutos": 7,
  "maxPts": 40,
@@ -13,7 +13,7 @@
  "nodos": {
   "a": {
    "titulo": "La solicitud",
-   "texto": "<p>El Gerente de Sucursal Centro envía el formulario:</p>",
+   "texto": "<p>El Gerente de Sucursal Perisur envía el formulario:</p>",
    "doc": "<b>Solicitud de Disciplina Progresiva</b><br>Colaborador: Mario R., Salad<br>Tema: Retardos<br>Medida solicitada: <b>Acta administrativa</b><br>Reincidencia: \"Llega tarde muy seguido\"<br>Hechos: \"Llegó tarde hoy otra vez.\"",
    "pregunta": "¿Qué haces?",
    "opciones": [

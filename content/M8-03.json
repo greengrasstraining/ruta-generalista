@@ -166,9 +166,9 @@
   {
    "pregunta": "¿Cuánto es el bono de referidos y cuándo se paga?",
    "opciones": [
-    "$1,000 cuando el referido cumple 30 días laborados",
+    "$1,000 en la siguiente quincena que se pague después del ingreso del referido",
+    "$1,000 cuando el referido cumple 30 días",
     "$500 al contratarse",
-    "$1,000 al contratarse",
     "$500 a los 30 días"
    ],
    "correcta": 0
@@ -184,7 +184,7 @@
    "correcta": 0
   },
   {
-   "pregunta": "¿Qué identificador es el principal para detectar un reingreso?",
+   "pregunta": "¿Qué identificador es el principal para revisar si alguien ya trabajó en el grupo?",
    "opciones": [
     "La CURP",
     "El teléfono",
@@ -264,12 +264,32 @@
    "correcta": 0
   },
   {
-   "pregunta": "Un excolaborador con excelente desempeño quiere volver. ¿Qué aplica?",
+   "pregunta": "Un excolaborador renunció sin actas y nunca ha reingresado. ¿Qué aplica?",
    "opciones": [
-    "No puede ser recontratado en ninguna razón social del grupo",
-    "Puede volver si salió en buenos términos",
-    "Puede volver después de un año",
-    "Puede volver por otra razón social"
+    "Puede reingresar una sola vez",
+    "No puede volver nunca",
+    "Puede reingresar las veces que quiera",
+    "Solo puede volver por otra razón social"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Un excolaborador salió por rescisión. ¿Puede reingresar?",
+   "opciones": [
+    "No, nunca: salió mal",
+    "Sí, después de un año",
+    "Sí, si el gerente lo autoriza",
+    "Sí, por otra razón social"
+   ],
+   "correcta": 0
+  },
+  {
+   "pregunta": "Alguien ya reingresó una vez y vuelve a renunciar en buenos términos. ¿Puede volver otra vez?",
+   "opciones": [
+    "No: solo se permite un reingreso",
+    "Sí, si salió bien",
+    "Sí, después de seis meses",
+    "Solo en otra sucursal"
    ],
    "correcta": 0
   },
@@ -574,22 +594,22 @@
    "correcta": 0
   },
   {
-   "pregunta": "¿En qué plazo deben concederse las vacaciones?",
+   "pregunta": "¿Cuánto tiempo tiene el colaborador para tomar sus vacaciones?",
    "opciones": [
+    "Un año, antes de su siguiente aniversario",
     "6 meses después del aniversario",
-    "12 meses después",
     "1 mes después",
     "No hay plazo"
    ],
    "correcta": 0
   },
   {
-   "pregunta": "¿Qué pasa con los días de vacaciones no programados a tiempo?",
+   "pregunta": "¿Qué pasa con los días que no se tomaron cuando se acumula el siguiente periodo?",
    "opciones": [
-    "No se pierden: se programan de inmediato",
     "Se pierden",
+    "Se suman al nuevo periodo",
     "Se pagan en dinero",
-    "Pasan al siguiente año sin límite"
+    "Se respetan sin límite"
    ],
    "correcta": 0
   },

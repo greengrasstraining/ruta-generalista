@@ -3,7 +3,7 @@
  "modulo": "Módulo 8 · Certificación final",
  "tipo": "caso",
  "etiqueta": "Caso integrador",
- "titulo": "Caso integrador: tu primera visita a Sucursal Reforma",
+ "titulo": "Caso integrador: tu primera visita a Sucursal Lindavista",
  "puntos": 200,
  "minutos": 12,
  "maxPts": 60,
@@ -59,7 +59,7 @@
    "pregunta": "¿Qué haces?",
    "opciones": [
     {
-     "t": "Valido su CURP; si ya laboró en el grupo, el proceso se cancela por la política de no reingresos",
+     "t": "Valido su CURP: si ya laboró en el grupo, reviso cómo salió y si ya reingresó antes; solo procede si salió bien y sería su primer reingreso",
      "ir": "d",
      "pts": 10
     },
@@ -67,7 +67,7 @@
      "t": "Lo contrato si la entrevista STAR sale bien",
      "ir": "d",
      "pts": 0,
-     "fb": "Ninguna calificación permite un reingreso."
+     "fb": "Antes de contratar hay que revisar su historial: solo se permite un reingreso y solo si salió bien."
     }
    ]
   },
@@ -127,7 +127,7 @@
   "finOk": {
    "fin": "ok",
    "titulo": "Visita de generalista certificado",
-   "texto": "<p>Cuidaste la integración, mediste la rotación, protegiste la política de no reingresos, aplicaste la escala de disciplina, validaste el justificante y diste una recomendación de compromiso desde la base de la pirámide.</p>"
+   "texto": "<p>Cuidaste la integración, mediste la rotación, aplicaste la política de reingresos, usaste la escala de disciplina, validaste el justificante y diste una recomendación de compromiso desde la base de la pirámide.</p>"
   },
   "finParcial": {
    "fin": "parcial",

@@ -15,15 +15,15 @@
    "explicacion": "Cumplió 3 años el 15 de marzo de 2026: 16 días."
   },
   {
-   "pregunta": "¿Hasta qué fecha deben otorgársele esos días?",
+   "pregunta": "¿Hasta cuándo tiene para tomar esos días?",
    "opciones": [
+    "Hasta el 14 de marzo de 2027, antes de su siguiente aniversario",
     "15 de septiembre de 2026",
-    "15 de marzo de 2027",
     "31 de diciembre de 2026",
-    "15 de abril de 2026"
+    "No tiene límite"
    ],
    "respuesta": 0,
-   "explicacion": "6 meses después del aniversario. Si ya pasó, deben programarse de inmediato: no se pierden."
+   "explicacion": "Tiene un año desde su aniversario. El 15 de marzo de 2027 se acumula el siguiente periodo y los días pendientes se pierden."
   },
   {
    "pregunta": "Con salario diario de $315.04, ¿cuánto es la prima vacacional (25%) de esos 16 días?",

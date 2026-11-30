@@ -310,11 +310,11 @@
           $('#calc').onclick = () => {
             const fi = new Date($('#fi').value + 'T00:00'), fc = new Date($('#fc').value + 'T00:00'); if (isNaN(fi) || isNaN(fc) || fc < fi) { $('#out').innerHTML = '<div class="fb neutro">Revisa las fechas.</div>'; return; }
             let a = fc.getFullYear() - fi.getFullYear(); const aniv = new Date(fi); aniv.setFullYear(fi.getFullYear() + a); if (aniv > fc) { a--; aniv.setFullYear(aniv.getFullYear() - 1); }
-            const d = dias(a); const lim = new Date(aniv); lim.setMonth(lim.getMonth() + 6);
+            const d = dias(a); const lim = new Date(aniv); lim.setFullYear(lim.getFullYear() + 1); lim.setDate(lim.getDate() - 1);
             const sig = dias(a + 1); const frac = (fc - aniv) / (365 * 864e5); const prop = sig * frac; const sd = parseFloat($('#sd').value) || 0;
             const f = x => x.toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric' });
             $('#out').innerHTML = `<div class="resultado">Antigüedad cumplida: <b>${a} año(s)</b><br>
-              ${a >= 1 ? `Días por su último aniversario (${f(aniv)}): <b>${d} días</b><br>Fecha límite para otorgarlos (6 meses): <b>${f(lim)}</b><br>` : 'Aún no cumple su primer año: todavía no tiene periodo vacacional.<br>'}
+              ${a >= 1 ? `Días por su último aniversario (${f(aniv)}): <b>${d} días</b><br>Fecha límite para tomarlos (antes de su siguiente aniversario): <b>${f(lim)}</b><br>` : 'Aún no cumple su primer año: todavía no tiene periodo vacacional.<br>'}
               ${a >= 1 && sd ? `Prima vacacional (25%) de esos días: <b>$${(d * sd * 0.25).toFixed(2)}</b><br>` : ''}
               Si la relación terminara hoy, proporcional del año en curso: <b>${prop.toFixed(2)} días</b> (más los días pendientes que no haya disfrutado)</div>`;
             enviar('uso_simulador', { sim: 'vacaciones', antiguedad: a });

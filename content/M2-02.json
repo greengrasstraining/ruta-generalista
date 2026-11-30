@@ -18,18 +18,18 @@
   },
   {
    "titulo": "2. Atracción",
-   "html": "<ul><li><b>Programa de referidos:</b> bono de <b>$1,000 pesos</b> por cada persona referida que sea contratada, cuando cumpla <b>30 días laborados</b>. El referido debe indicar el nombre de quien lo refirió al contratarse.</li><li><b>Scouting:</b> invitar a talento que trabaja en otras marcas cercanas; ya tiene experiencia y conoce la zona.</li><li><b>Redes sociales:</b> grupos de empleo de la industria restaurantera, con rango de ingresos (sueldo + propinas), contacto y zona.</li><li><b>Vínculos con otros gerentes</b> para compartir prácticas de reclutamiento.</li></ul>"
+   "html": "<ul><li><b>Programa de referidos:</b> bono de <b>$1,000 pesos</b> por cada persona referida que sea contratada. Se paga en la <b>primera quincena que se pague después del ingreso del referido</b>. El referido debe indicar el nombre de quien lo refirió al contratarse.</li><li><b>Scouting:</b> invitar a talento que trabaja en otras marcas cercanas; ya tiene experiencia y conoce la zona.</li><li><b>Redes sociales:</b> grupos de empleo de la industria restaurantera, con rango de ingresos (sueldo + propinas), contacto y zona.</li><li><b>Vínculos con otros gerentes</b> para compartir prácticas de reclutamiento.</li></ul>"
   },
   {
-   "pregunta": "Un Greener refirió a un amigo que fue contratado hace 2 semanas. ¿Ya procede el bono?",
+   "pregunta": "Un Greener refirió a un amigo que entró a trabajar el lunes. ¿Cuándo se le paga el bono?",
    "opciones": [
-    "No: el bono de $1,000 se paga cuando el referido cumple 30 días laborados",
-    "Sí: el bono de $500 se paga al contratarse",
-    "Sí: el bono de $1,000 se paga al firmar contrato",
-    "No: los referidos no tienen bono"
+    "En la siguiente quincena que se pague después del ingreso del referido: $1,000",
+    "Cuando el referido cumpla 30 días: $1,000",
+    "Al firmar el contrato: $500",
+    "Los referidos no tienen bono"
    ],
    "correcta": 0,
-   "explicacion": "El bono oficial es de $1,000 y se paga cuando el referido cumple 30 días laborados. Los $500 del video anterior ya no aplican."
+   "explicacion": "El bono oficial es de $1,000 y se paga en la quincena siguiente al ingreso del referido. Los $500 del video anterior ya no aplican."
   },
   {
    "titulo": "3. Prefiltro",

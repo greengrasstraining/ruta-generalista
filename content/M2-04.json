@@ -3,7 +3,7 @@
  "modulo": "Módulo 2 · Reclutamiento y selección",
  "tipo": "tarjetas",
  "etiqueta": "Lectura",
- "titulo": "Perfiles de puesto y política de no reingresos",
+ "titulo": "Perfiles de puesto y política de reingresos",
  "puntos": 50,
  "minutos": 6,
  "intro": "A quién reporta cada puesto y a quién no se puede volver a contratar.",
@@ -32,19 +32,19 @@
    "explicacion": "Operativos → Gerente de Sucursal; Gerente de Sucursal → Supervisor de Zona."
   },
   {
-   "titulo": "Política de no reingresos",
-   "html": "<p>Ninguna persona que haya laborado en <b>cualquiera de las razones sociales del grupo</b> puede ser contratada de nuevo, sin importar el motivo de su baja, el puesto ni el nivel jerárquico.</p><ul><li>La <b>CURP</b> es el identificador principal para detectar registros previos (también nombre, RFC, NSS, teléfono y correo).</li><li><b>Reclutamiento / Generalista de RH</b> valida durante la selección; <b>Coordinación de Nóminas</b> vuelve a validar antes del alta.</li><li>Si se detecta que trabajó antes, el proceso se <b>cancela de inmediato</b>.</li><li>Está prohibido recontratar a través de otra razón social o de terceros.</li></ul>"
+   "titulo": "Política de reingresos",
+   "html": "<p>Una persona que ya laboró en <b>cualquiera de las razones sociales del grupo</b> puede reingresar <b>una sola vez</b>, y <b>solo si su salida fue buena</b>.</p><ul><li><b>Salió bien:</b> renuncia voluntaria, sin actas ni rescisión y con buen desempeño. Puede reingresar <b>una vez</b>.</li><li><b>Salió mal:</b> rescisión, abandono de empleo, actas o baja por desempeño o conducta. <b>No puede reingresar nunca.</b></li><li>Quien <b>ya reingresó una vez</b> no puede volver a hacerlo, sin importar cómo salga.</li><li>La <b>CURP</b> es el identificador principal para revisar su historial (también nombre, RFC, NSS, teléfono y correo): motivo de baja y número de ingresos.</li><li><b>Reclutamiento / Generalista de RH</b> valida durante la selección; <b>Coordinación de Nóminas</b> vuelve a validar antes del alta.</li><li>Está prohibido usar otra razón social o terceros para evadir la política.</li></ul>"
   },
   {
-   "pregunta": "Un candidato excelente trabajó hace 3 años en otra razón social del grupo y salió en buenos términos. ¿Qué haces?",
+   "pregunta": "Un candidato trabajó hace 3 años en otra razón social del grupo, renunció sin actas y es su primer reingreso. ¿Qué haces?",
    "opciones": [
-    "Cancelo el proceso: la política no permite reingresos sin excepción",
-    "Lo contrato porque salió en buenos términos",
-    "Lo contrato en otra razón social",
-    "Pido autorización al gerente para hacer una excepción"
+    "Puede continuar en el proceso: salió bien y sería su único reingreso",
+    "Cancelo el proceso: nadie puede reingresar",
+    "Lo contrato en otra razón social para no dejar registro",
+    "Le permito reingresar las veces que quiera"
    ],
    "correcta": 0,
-   "explicacion": "La baja se considera definitiva dentro de la marca, independientemente del motivo, y aplica sin excepción."
+   "explicacion": "Se permite un solo reingreso y solo si la salida fue buena. Si hubiera salido mal o ya hubiera reingresado antes, no procede."
   }
  ]
 }

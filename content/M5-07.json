@@ -12,14 +12,14 @@
   {
    "pregunta": "Con lo que dijo Carlos, ¿qué le corresponde?",
    "opciones": [
-    "16 días, que deben programarse de inmediato porque ya venció el plazo de 6 meses",
-    "Perdió sus vacaciones por no tomarlas",
+    "16 días, que todavía puede tomar antes de su siguiente aniversario en marzo",
+    "Ya los perdió porque pasaron más de 6 meses",
     "12 días pagados en dinero",
-    "14 días que puede tomar el próximo año"
+    "14 días que se suman al próximo año"
    ],
    "correcta": 0,
-   "explicacion": "Tiene 3 años cumplidos: 16 días. Los días no se pierden y el gerente debe programarlos ya.",
-   "t": 49
+   "explicacion": "Tiene 3 años cumplidos: 16 días. Tiene un año desde su aniversario para tomarlos, así que no los ha perdido; el gerente debe programarlos.",
+   "t": 50
   }
  ]
 }

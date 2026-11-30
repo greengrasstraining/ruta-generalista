@@ -14,18 +14,18 @@
   },
   {
    "titulo": "Las reglas clave",
-   "html": "<ul><li><b>Al menos 12 días continuos</b>; el resto se distribuye como lo requiera el colaborador, programándolo con su Gerente de Sucursal (art. 78).</li><li>Se conceden <b>dentro de los 6 meses</b> siguientes al aniversario (art. 81). El gerente es responsable de programarlas a tiempo.</li><li>Los días <b>no se pierden</b> por no haberse programado: si quedan pendientes, se programan de inmediato.</li><li><b>Prima vacacional</b> de al menos 25%, pagada los días 5 y 20 conforme se toman.</li><li><b>No se pagan en dinero</b> mientras siga la relación laboral (art. 79).</li><li>Al terminar la relación se pagan las pendientes y la <b>parte proporcional</b>.</li></ul>"
+   "html": "<ul><li><b>Al menos 12 días continuos</b>; el resto se distribuye como lo requiera el colaborador, programándolo con su Gerente de Sucursal (art. 78).</li><li>El colaborador tiene <b>un año</b> a partir de su aniversario para tomarlas, es decir, <b>antes de que cumpla su siguiente aniversario</b>. El gerente es responsable de programarlas a tiempo.</li><li>Cuando se acumula el <b>siguiente periodo</b> (al cumplir otro año), los días que no tomó del periodo anterior <b>se pierden</b>.</li><li><b>Prima vacacional</b> de al menos 25%, pagada los días 5 y 20 conforme se toman.</li><li><b>No se pagan en dinero</b> mientras siga la relación laboral (art. 79).</li><li>Al terminar la relación se pagan las pendientes y la <b>parte proporcional</b>.</li></ul>"
   },
   {
-   "pregunta": "Un gerente dice: \"No le di sus vacaciones a tiempo, así que ya las perdió\". ¿Es correcto?",
+   "pregunta": "Un colaborador cumplió 2 años hace 8 meses y no ha tomado vacaciones. Su gerente dice que \"ya las perdió\". ¿Es correcto?",
    "opciones": [
-    "No: los días no se pierden; deben programarse de inmediato",
-    "Sí: si no las tomó en el año, se pierden",
+    "No: tiene hasta su siguiente aniversario para tomarlas; deben programarse ya",
+    "Sí: pasaron más de 6 meses",
     "Sí, pero se le pagan en dinero",
     "Depende del gerente"
    ],
    "correcta": 0,
-   "explicacion": "Conforme a la LFT y la política actualizada, los días no disfrutados no se pierden."
+   "explicacion": "Tiene un año desde su aniversario para tomarlas. Solo se pierden cuando se acumula el siguiente periodo."
   },
   {
    "titulo": "Solicitud y procedimiento",
@@ -36,15 +36,15 @@
    "html": "<ul><li><b>Incapacidad del IMSS</b> o permiso sin goce durante vacaciones: esos días no cuentan como vacaciones.</li><li><b>Sin días disponibles:</b> no hay vacaciones anticipadas salvo autorización de Dirección General; para fuerza mayor existe el permiso sin goce de sueldo (PSGS).</li><li><b>Propina:</b> los días de vacaciones no hay reparto de propina.</li></ul>"
   },
   {
-   "pregunta": "¿Dentro de qué plazo deben concederse las vacaciones?",
+   "pregunta": "¿Cuánto tiempo tiene un colaborador para tomar sus vacaciones?",
    "opciones": [
+    "Un año desde su aniversario, antes de que se acumule el siguiente periodo",
     "6 meses después del aniversario",
-    "12 meses después del aniversario",
-    "Cuando la operación lo permita, sin límite",
+    "Sin límite",
     "30 días después del aniversario"
    ],
    "correcta": 0,
-   "explicacion": "Art. 81 LFT: dentro de los 6 meses siguientes al cumplimiento del año de servicios."
+   "explicacion": "Política Green Grass: tiene un año. Al acumularse el siguiente periodo, los días pendientes se pierden."
   }
  ]
 }

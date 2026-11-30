@@ -196,7 +196,7 @@
     {
      "orden": 12,
      "id": "M2-04",
-     "titulo": "Perfiles de puesto y política de no reingresos",
+     "titulo": "Perfiles de puesto y política de reingresos",
      "tipo": "tarjetas",
      "etiqueta": "Lectura",
      "puntos": 50,
@@ -276,7 +276,7 @@
     {
      "orden": 17,
      "id": "M2-09",
-     "titulo": "Caso: la vacante urgente de Plaza Norte",
+     "titulo": "Caso: la vacante urgente de Perinorte",
      "tipo": "caso",
      "etiqueta": "Caso práctico",
      "puntos": 100,
@@ -544,7 +544,7 @@
     {
      "orden": 33,
      "id": "M4-08",
-     "titulo": "Caso: la solicitud de acta de la Sucursal Centro",
+     "titulo": "Caso: la solicitud de acta de la Sucursal Perisur",
      "tipo": "caso",
      "etiqueta": "Caso práctico",
      "puntos": 100,
@@ -914,7 +914,7 @@
     {
      "orden": 55,
      "id": "M7-04",
-     "titulo": "Caso: diagnóstico de compromiso en Sucursal Satélite",
+     "titulo": "Caso: diagnóstico de compromiso en Sucursal Plaza Satélite",
      "tipo": "caso",
      "etiqueta": "Caso práctico",
      "puntos": 100,
@@ -1144,7 +1144,7 @@
     {
      "orden": 69,
      "id": "M8-01",
-     "titulo": "Caso integrador: tu primera visita a Sucursal Reforma",
+     "titulo": "Caso integrador: tu primera visita a Sucursal Lindavista",
      "tipo": "caso",
      "etiqueta": "Caso integrador",
      "puntos": 200,
@@ -1160,7 +1160,7 @@
     {
      "orden": 70,
      "id": "M8-02",
-     "titulo": "Tu plan de acción para Sucursal Reforma",
+     "titulo": "Tu plan de acción para Sucursal Lindavista",
      "tipo": "abierta",
      "etiqueta": "Práctica escrita",
      "puntos": 100,
