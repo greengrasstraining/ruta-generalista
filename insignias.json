@@ -7,7 +7,7 @@
     { "nombre": "Raíz", "desde": 2700 },
     { "nombre": "Generalista Green", "desde": 3800 }
   ],
-  "config": { "fechaLimite": "" },
+  "config": { "fechaLimite": "2027-01-08" },
   "insignias": [
     { "id": "raices-green", "grupo": "Módulos", "nombre": "Raíces Green", "descripcion": "Aprobaste el Módulo 1: Cultura Green Grass.", "regla": { "tipo": "aprobar", "recurso": "M1-08" } },
     { "id": "cazatalento", "grupo": "Módulos", "nombre": "Cazatalento", "descripcion": "Aprobaste el Módulo 2: Reclutamiento y selección.", "regla": { "tipo": "aprobar", "recurso": "M2-10" } },
@@ -32,6 +32,6 @@
     { "id": "oyente-gallup", "grupo": "Hábitos", "nombre": "Oyente Gallup", "descripcion": "Escuchaste completos los 12 pódcast bonus de Gallup.", "regla": { "tipo": "todos", "recursos": ["M7-06", "M7-07", "M7-08", "M7-09", "M7-10", "M7-11", "M7-12", "M7-13", "M7-14", "M7-15", "M7-16", "M7-17"] } },
     { "id": "explorador", "grupo": "Hábitos", "nombre": "Explorador", "descripcion": "Abriste y confirmaste la lectura de todos los documentos oficiales.", "regla": { "tipo": "verbo", "recurso": "M4-02", "verbo": "confirmo_lectura" } },
     { "id": "sin-atajos", "grupo": "Hábitos", "nombre": "Sin atajos", "descripcion": "Terminaste todos los videos y audios obligatorios sin intentar adelantarlos.", "regla": { "tipo": "sinAtajos" } },
-    { "id": "madrugador", "grupo": "Hábitos", "nombre": "Madrugador", "descripcion": "Completaste toda la ruta antes de la fecha límite.", "regla": { "tipo": "antesDe" } }
+    { "id": "madrugador", "grupo": "Hábitos", "nombre": "Madrugador", "descripcion": "Completaste toda la ruta a más tardar el 8 de enero de 2027.", "regla": { "tipo": "antesDe" } }
   ]
 }
