@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mis insignias · Ruta del Generalista</title>
-<link rel="stylesheet" href="css/styles.css?v=4">
+<link rel="stylesheet" href="css/styles.css?v=5">
 <style>
   .app{max-width:1200px}
   .bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(140px,auto);gap:16px;margin-top:14px}
@@ -38,15 +38,16 @@
 </head>
 <body>
 <div class="app" id="app"><p>Cargando insignias…</p></div>
-<script src="js/config.js?v=4"></script>
-<script src="js/sesion.js?v=4"></script>
-<script src="js/insignias-motor.js?v=4"></script>
+<script src="js/config.js?v=5"></script>
+<script src="js/sesion.js?v=5"></script>
+<script src="js/insignias-motor.js?v=5"></script>
 <script>
 {
   const qs = new URLSearchParams(location.search);
   const SES = GGS.leer();
-  const U = (SES && SES.usuario.correo) || qs.get('u') || 'anonimo';
-  const NOMBRE = (SES && SES.usuario.nombre) || qs.get('n') || U;
+  const COMO = GGS.como || '';
+  const U = COMO || (SES && SES.usuario.correo) || qs.get('u') || 'anonimo';
+  let NOMBRE = COMO ? COMO : (SES && SES.usuario.nombre) || qs.get('n') || U;
   const ENDPOINT = (window.GG_CONFIG || {}).ENDPOINT || '';
   const app = document.getElementById('app');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
@@ -69,6 +70,7 @@
       if (!SES) throw new Error('Inicia sesión desde el mapa de la ruta para ver tus insignias.');
       const d = await GGS.api('insignias');
       if (!d.ok) throw new Error(d.mensaje || 'Tu sesión terminó.');
+      if (COMO && d.nombre) NOMBRE = d.nombre;
       return d;
     }
     const [def, mapa] = await Promise.all([fetch('insignias.json').then(r => r.json()), fetch('mapa.json').then(r => r.json())]);
@@ -84,7 +86,7 @@
     const prox = d.insignias.find(i => i.grupo === 'Módulos' && !i.ganada) || d.insignias.find(i => !i.ganada);
     const grupos = [...new Set(d.insignias.map(i => i.grupo))];
     const avance = d.siguienteNivel ? Math.max(4, 100 - Math.round(d.siguienteNivel.faltan / (d.siguienteNivel.faltan + d.puntos) * 100)) : 100;
-    app.innerHTML = `<div class="top"><span class="marca">greengrass.</span><button class="chip sec" id="volver" style="cursor:pointer;font:inherit;font-family:var(--titulos);font-size:12px">← Volver a mi ruta</button></div>
+    app.innerHTML = `<div class="top"><span class="marca">greengrass.</span><button class="chip sec" id="volver" style="cursor:pointer;font:inherit;font-family:var(--titulos);font-size:12px">${COMO ? '← Volver a su ruta' : '← Volver a mi ruta'}</button></div>
       <div class="bento">
         <div class="k dark s2 r2" style="display:flex;gap:20px;align-items:center">${ultima
           ? `<div style="flex:0 0 190px">${imagen(ultima)}</div><div><div class="l">Último sello</div><div class="big" style="font-size:26px;margin:6px 0">${esc(ultima.nombre)}</div><small>${esc(ultima.descripcion)} · ${fmt(ultima.fecha)}</small></div>`
@@ -102,7 +104,7 @@
     document.getElementById('volver').onclick = () => {
       if (window.parent !== window) window.parent.postMessage({ fuente: 'gg-lms', verbo: 'siguiente' }, '*'); else location.href = 'index.html';
     };
-    if (nuevas.length) celebrar(nuevas, vistas);
+    if (nuevas.length && !COMO) celebrar(nuevas, vistas);
   }
 
   function celebrar(nuevas, vistas) {

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Portal RH · Ruta del Generalista</title>
-<link rel="stylesheet" href="css/styles.css?v=4">
+<link rel="stylesheet" href="css/styles.css?v=5">
 <style>
   .app{max-width:1240px}
   .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:14px}
@@ -46,6 +46,7 @@
   #visor header{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-bottom:1px solid var(--linea)}
   #visor iframe{flex:1;border:0;width:100%}
   @media (max-width:860px){.bento{grid-template-columns:1fr 1fr}.mods{grid-template-columns:1fr}.embudo{grid-template-columns:repeat(4,1fr);height:auto}.tabla{overflow-x:auto}}
+.vcomo{display:inline-block;margin-top:6px;font-family:var(--titulos);font-size:11px;color:var(--acento);text-decoration:none;border:1.5px solid var(--acento);border-radius:99px;padding:2px 10px}.vcomo:hover{background:var(--acento);color:#fff}
 </style>
 </head>
 <body>
@@ -56,8 +57,8 @@
   <div id="cuerpo"></div>
 </div>
 <div id="visor"><header><b id="vt"></b><span style="display:flex;gap:10px;align-items:center"><span class="chip" style="background:var(--acento);color:#fff">Vista previa · no registra evidencia</span><button class="btn sec peq" id="cerrar">← Volver</button></span></header><iframe id="fr" allow="autoplay; fullscreen"></iframe></div>
-<script src="js/config.js?v=4"></script>
-<script src="js/sesion.js?v=4"></script>
+<script src="js/config.js?v=5"></script>
+<script src="js/sesion.js?v=5"></script>
 <script>
 const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
 const fmt = f => f ? new Date(f).toLocaleDateString('es-MX', { day: 'numeric', month: 'short' }) : '—';
@@ -72,7 +73,7 @@ function sinAcceso(msg) {
 async function cargar() {
   if (!GGS.leer()) return sinAcceso('Inicia sesión para ver el portal');
   document.getElementById('gen').textContent = 'Cargando…';
-  const [d, m] = await Promise.all([GGS.api('admin').catch(() => ({ ok: false, mensaje: 'No hay conexión.' })), fetch('mapa.json?v=4').then(r => r.json())]);
+  const [d, m] = await Promise.all([GGS.api('admin').catch(() => ({ ok: false, mensaje: 'No hay conexión.' })), fetch('mapa.json?v=5').then(r => r.json())]);
   MAPA = m;
   if (d.ok && !d.personas) {   // el Apps Script todavía no tiene el código del portal
     document.getElementById('gen').textContent = '';
@@ -112,7 +113,7 @@ function pinta() {
   <div class="tabla"><table><thead><tr>
     <th data-o="nombre">Generalista</th><th data-o="estado">Estado</th><th data-o="avance">Avance</th><th data-o="modulo">Módulo</th><th data-o="puntos">Puntos</th><th data-o="insignias">Insignias</th><th data-o="dias">Última actividad</th>
   </tr></thead><tbody>${lista.map(p => `<tr>
-    <td><b>${esc(p.nombre)}</b><small>${esc(p.sucursal)} · ${esc(p.correo)}</small></td>
+    <td><b>${esc(p.nombre)}</b><small>${esc(p.sucursal)} · ${esc(p.correo)}</small><a class="vcomo" href="index.html?como=${encodeURIComponent(p.correo)}" title="Ver la ruta como la ve esta persona">👁 Ver como</a></td>
     <td><span class="est e-${p.estado.split(' ')[0]}">${p.estado}</span></td>
     <td><div class="bar"><i style="width:${p.avance}%"></i></div><small>${p.avance}%</small></td>
     <td>M${p.modulo}<small>${esc((D.modulos[p.modulo - 1] || '').replace(/^Módulo \d+ · /, ''))}</small></td>

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ruta Generalista · Green Grass</title>
-<link rel="stylesheet" href="css/styles.css?v=4">
+<link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body>
 <div class="app" id="app"><p>Cargando recurso…</p></div>
 <div class="puntos-anim" id="pts"></div>
-<script src="js/config.js?v=4"></script>
+<script src="js/config.js?v=5"></script>
 <script>
   // Con el acceso por correo activo, solo se puede abrir un recurso con sesión iniciada
   (function () {
@@ -19,7 +19,7 @@
       return;
     }
     if (new URLSearchParams(location.search).get('preview') === '1') { var bn = document.createElement('div'); bn.textContent = 'Vista previa de RH · sin candados y sin registrar evidencia'; bn.style.cssText = 'background:#EE4129;color:#fff;text-align:center;font-weight:700;padding:6px;font-size:13px'; document.body.insertBefore(bn, document.body.firstChild); }
-    ['js/tracker.js?v=4', 'js/engine.js?v=4'].reduce(function (prev, src) {
+    ['js/tracker.js?v=5', 'js/engine.js?v=5'].reduce(function (prev, src) {
       return prev.then(function () { return new Promise(function (ok) { var s = document.createElement('script'); s.src = src; s.onload = ok; document.body.appendChild(s); }); });
     }, Promise.resolve());
   })();

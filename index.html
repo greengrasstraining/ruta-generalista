@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mapa de aprendizaje · Ruta del Generalista</title>
-<link rel="stylesheet" href="css/styles.css?v=4">
+<link rel="stylesheet" href="css/styles.css?v=5">
 <style>
   .app{max-width:1200px}
   #visor{position:fixed;inset:0;background:var(--marfil);display:none;flex-direction:column;z-index:20}
@@ -55,6 +55,7 @@
 </style>
 </head>
 <body>
+<div id="comoBar" style="display:none;position:sticky;top:0;z-index:15;background:var(--acento);color:#fff;padding:10px 18px;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--titulos);font-size:13px"><span>👁 Estás viendo la ruta como <b id="comoNom"></b> · solo lectura, no registra nada</span><a href="admin.html" style="color:#fff;border:2px solid #fff;border-radius:99px;padding:5px 14px;text-decoration:none">← Volver al Portal RH</a></div>
 <div class="app">
   <div class="top"><span class="marca">greengrass.</span><span style="display:flex;gap:8px;align-items:center"><a class="salir" id="portal" href="admin.html" style="display:none;text-decoration:none;background:var(--acento);border-color:var(--acento);color:#fff">Portal RH</a><button class="salir" id="verIns">Mis insignias</button><button class="salir" id="salir" style="display:none">Salir</button></span></div>
   <div id="login" style="display:none"></div>
@@ -73,16 +74,17 @@
 </div>
 <div id="visor"><header><b id="vt"></b><button class="btn sec peq" id="cerrar">← Volver</button></header><iframe id="fr" allow="autoplay; fullscreen"></iframe></div>
 <div class="puntos-anim" id="toast" style="cursor:pointer"></div>
-<script src="js/config.js?v=4"></script>
-<script src="js/sesion.js?v=4"></script>
-<script src="js/insignias-motor.js?v=4"></script>
+<script src="js/config.js?v=5"></script>
+<script src="js/sesion.js?v=5"></script>
+<script src="js/insignias-motor.js?v=5"></script>
 <script>
 const NIVELES = [[0,'Semilla'],[600,'Brote'],[1500,'Hoja'],[2700,'Raíz'],[3800,'Generalista Green']];
 let MAPA, prog = {};
 const CONECTADO = !!(window.GG_CONFIG||{}).ENDPOINT;
-const U = () => CONECTADO ? ((GGS.leer()||{usuario:{}}).usuario.correo||'') : (document.getElementById('u').value.trim() || 'prueba');
-function cargar(){ try{ prog = JSON.parse(localStorage.getItem('gg-mapa-'+U())||'{}'); }catch(e){ prog = {}; } }
-function guardar(){ try{ localStorage.setItem('gg-mapa-'+U(), JSON.stringify(prog)); }catch(e){} }
+const COMO = (window.GGS&&GGS.como)||''; let VU=null;
+const U = () => COMO ? COMO : CONECTADO ? ((GGS.leer()||{usuario:{}}).usuario.correo||'') : (document.getElementById('u').value.trim() || 'prueba');
+function cargar(){ if(COMO) return; try{ prog = JSON.parse(localStorage.getItem('gg-mapa-'+U())||'{}'); }catch(e){ prog = {}; } }
+function guardar(){ if(COMO) return; try{ localStorage.setItem('gg-mapa-'+U(), JSON.stringify(prog)); }catch(e){} }
 const escH = t => String(t==null?'':t).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const ICON={Video:'▶',Audio:'🎧',Lectura:'📖',Actividad:'🧩',Repaso:'🃏',Simulador:'🎛️','Caso práctico':'🗂️',Caso:'🗂️',Examen:'📝',Documentos:'📄',Reflexión:'✍️',Certificado:'🏅',Pódcast:'🎧'};
 let SEL=null, RACHA=0;
@@ -105,7 +107,7 @@ function estado(){
   return {mods, pts, hechos, sig};
 }
 function pinta(){
-  cargar(); const E=estado(), u=(CONECTADO?((GGS.leer()||{}).usuario||{}):{nombre:U(),pila:U()});
+  cargar(); const E=estado(), u=(COMO?(VU||{}):CONECTADO?((GGS.leer()||{}).usuario||{}):{nombre:U(),pila:U()});
   const niv=NIVELES.filter(n=>E.pts>=n[0]).slice(-1)[0], nx=NIVELES[NIVELES.indexOf(niv)+1];
   const pct=nx?Math.round((E.pts-niv[0])/(nx[0]-niv[0])*100):100;
   const actual=E.sig?E.sig.mi:E.mods.length-1; if(SEL===null) SEL=actual;
@@ -156,20 +158,21 @@ function pinta(){
 }
 function abrir(r){
   document.getElementById('vt').textContent=r.titulo;
-  document.getElementById('fr').src = CONECTADO ? `player.html?r=${r.id}` : `player.html?r=${r.id}&u=${encodeURIComponent(U())}&n=${encodeURIComponent(U())}`;
+  document.getElementById('fr').src = COMO ? `player.html?r=${r.id}&preview=1` : CONECTADO ? `player.html?r=${r.id}` : `player.html?r=${r.id}&u=${encodeURIComponent(U())}&n=${encodeURIComponent(U())}`;
   document.getElementById('visor').style.display='flex';
 }
 document.getElementById('cerrar').onclick=()=>{ document.getElementById('visor').style.display='none'; document.getElementById('fr').src='about:blank'; pinta(); if(CONECTADO) refrescar(); };
 document.getElementById('u').onchange=pinta;
 document.getElementById('verIns').onclick=()=>verInsignias();
-function verInsignias(){ document.getElementById('vt').textContent='Mis insignias'; document.getElementById('fr').src = CONECTADO ? 'insignias.html' : `insignias.html?u=${encodeURIComponent(U())}&n=${encodeURIComponent(U())}`; document.getElementById('visor').style.display='flex'; }
-let DEF=null; fetch('insignias.json?v=4').then(r=>r.json()).then(j=>{ DEF=j; if(MAPA && ruta.style.display==='block') pinta(); });
+function verInsignias(){ document.getElementById('vt').textContent=COMO?'Insignias de '+((VU||{}).nombre||COMO):'Mis insignias'; document.getElementById('fr').src = COMO ? 'insignias.html?como='+encodeURIComponent(COMO) : CONECTADO ? 'insignias.html' : `insignias.html?u=${encodeURIComponent(U())}&n=${encodeURIComponent(U())}`; document.getElementById('visor').style.display='flex'; }
+let DEF=null; fetch('insignias.json?v=5').then(r=>r.json()).then(j=>{ DEF=j; if(MAPA && ruta.style.display==='block') pinta(); });
 function avisar(nuevas){
   const t=document.getElementById('toast'); t.textContent='🏅 ¡Ganaste '+(nuevas.length>1?nuevas.length+' insignias':'la insignia '+nuevas[0].nombre)+'! Toca para verla';
   t.classList.add('ver'); t.onclick=()=>{ t.classList.remove('ver'); document.getElementById('cerrar').click(); verInsignias(); };
   setTimeout(()=>t.classList.remove('ver'),8000);
 }
 async function revisarInsignias(){
+  if(COMO) return;
   if(CONECTADO){
     const k='gg-insignias-vistas-'+U(); let vistas=null; try{ vistas=JSON.parse(localStorage.getItem(k)||'null'); }catch(e){}
     const d=await GGS.api('insignias'); if(!d.ok) return;
@@ -185,6 +188,7 @@ async function revisarInsignias(){
 // Así recibe el LMS la evidencia de cada recurso:
 window.addEventListener('message', e=>{
   const d=e.data; if(!d||d.fuente!=='gg-lms') return;
+  if(COMO){ if(d.verbo==='siguiente') document.getElementById('cerrar').click(); return; }
   if(d.verbo==='completado'){ cargar(); prog[d.recurso]={aprobado:d.datos.aprobado, puntos:d.datos.puntos, puntaje:d.datos.puntaje, fecha:d.fecha}; guardar(); setTimeout(revisarInsignias, CONECTADO?2500:300); }
   if(d.verbo==='confirmo_lectura'){ setTimeout(revisarInsignias, CONECTADO?2500:300); }
   if(d.verbo==='siguiente'){ document.getElementById('cerrar').click(); }
@@ -194,16 +198,17 @@ const login=document.getElementById('login'), ruta=document.getElementById('ruta
 function mostrarRuta(){
   login.style.display='none'; ruta.style.display='block';
   if(CONECTADO){
-        document.getElementById('salir').style.display='';
-    if(((GGS.leer()||{}).usuario||{}).admin) document.getElementById('portal').style.display='';
+    if(COMO){ document.getElementById('comoBar').style.display='flex'; document.getElementById('comoNom').textContent=(VU||{}).nombre||COMO; document.getElementById('verIns').textContent='Sus insignias'; }
+    else { document.getElementById('salir').style.display='';
+    if(((GGS.leer()||{}).usuario||{}).admin) document.getElementById('portal').style.display=''; }
   } else document.getElementById('campoU').style.display='';
   pinta();
 }
 async function refrescar(){
   const d=await GGS.api('sesion').catch(()=>null);
   if(!d) return; // sin conexión: se queda con lo local
-  if(!d.ok){ pedirCorreo(d.mensaje); return; }
-  const s=GGS.leer(); s.usuario=d.usuario; GGS.guardar(s);
+  if(!d.ok){ if(COMO){ ruta.style.display='none'; login.style.display='block'; login.innerHTML=`<h1>Ver como</h1><div class="panel">${escH(d.mensaje)}</div><a class="btn" href="admin.html">← Volver al Portal RH</a>`; return; } pedirCorreo(d.mensaje); return; }
+  if(COMO) VU=d.usuario; else { const s=GGS.leer(); s.usuario=d.usuario; GGS.guardar(s); }
   prog=d.progreso||{}; RACHA=d.racha||0; SEL=null; guardar(); mostrarRuta();
 }
 function pedirCorreo(aviso, correo){
@@ -232,8 +237,9 @@ function pedirCodigo(correo, msg){
 }
 document.getElementById('salir').onclick=async()=>{ await GGS.api('salir').catch(()=>{}); GGS.borrar(); pedirCorreo('Cerraste tu sesión.'); };
 
-fetch('mapa.json?v=4').then(r=>r.json()).then(j=>{ MAPA=j;
+fetch('mapa.json?v=5').then(r=>r.json()).then(j=>{ MAPA=j;
   if(!CONECTADO) return mostrarRuta();
+  if(COMO){ if(!GGS.leer()){ location.href='index.html?volver=admin'; return; } refrescar(); return; }
   if(GGS.leer()){ mostrarRuta(); refrescar(); } else pedirCorreo();
 });
 </script>
